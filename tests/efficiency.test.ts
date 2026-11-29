@@ -18,7 +18,8 @@ describe('日次処理のコンテキスト効率', () => {
       expect(Buffer.byteLength(readFileSync(resolve(file)))).toBeLessThanOrEqual(12_000);
     }
     expect(Buffer.byteLength(prompt)).toBeLessThanOrEqual(40_000);
-    expect(prompt).toContain('npm run candidates:collect');
+    expect(prompt).toContain('evidence bundle');
+    expect(prompt).toContain('Stage 0');
     expect(prompt).toContain('npm run media:audit-bundle');
     expect(prompt).toContain('npm run check:all');
     expect(prompt).toContain('レビューの入力はVM生成の`reviews/`だけ');
@@ -27,10 +28,10 @@ describe('日次処理のコンテキスト効率', () => {
     expect(prompt).toContain('全ツール定義を表示しない');
     expect(prompt).toContain('採用記事は必ず1件ずつ完結させる');
     expect(prompt).toContain('生成スクリプトで作ってはいけない');
-    expect(prompt).toContain('model: "gpt-6-sol"');
-    expect(prompt).toContain('主担当で使えるモデル名とサブエージェントへ指定できるモデル名は別');
-    expect(prompt).toContain('対象記事の台帳行、一次資料、アンカーだけを');
-    expect(prompt).toContain('版全体レビューを再依頼しない');
+    expect(prompt).not.toContain('gpt-6-sol');
+    expect(prompt).toContain('サブエージェントを起動することはしない');
+    expect(prompt).toContain('対象記事の確定台帳行、evidence bundle 内の一次資料抜粋、アンカー事実だけとする');
+    expect(prompt).toContain('版全体の独立編集レビューは行わない');
     expect(prompt).toContain('版全体の事実確認不能へ拡大してはいけません');
     expect(prompt).toContain('代替経路を1巡→候補差し替え→記事数を18件、なお必要なら15件まで縮小');
     expect(prompt).toContain('403の件数や取得不能な媒体名だけでは停止根拠になりません');

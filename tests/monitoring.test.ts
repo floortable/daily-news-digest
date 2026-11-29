@@ -58,7 +58,7 @@ function registryWithStart(enforcementStartDate: string): MonitoringRegistry {
 }
 
 describe('監視証跡の検証', () => {
-  it('reviews入力と独立編集レビューを停止ゲートにせず修正へ使う', () => {
+  it('reviews入力を停止ゲートにせず、意味監査はStage Cが担い内蔵レビューは置かない', () => {
     const prompt = [
       'automation/daily-news-digest.prompt.md',
       'automation/rules/selection.md',
@@ -70,29 +70,23 @@ describe('監視証跡の検証', () => {
     expect(prompt).toContain('レビューの入力はVM生成の`reviews/`だけ');
     expect(prompt).not.toContain('is:issue is:open in:title "[Museレビュー]"');
     expect(prompt).toContain('指摘を鵜呑みにせず');
-    expect(prompt).toContain('最新レビューや主担当の評価を渡さず');
-    expect(prompt).toContain('独立編集レビュー');
     expect(prompt).toContain('レビューの文章、数値、評価をニュースの事実や記事材料として転記してはいけません');
+    expect(prompt).toContain('外部レビューを取得できないことだけを理由に生成を停止しない');
+    // トークン再設計（2026-11-29試験版）：内蔵の記事単位監査・版全体レビューは廃止し、意味監査はStage Cへ一本化
+    expect(prompt).toContain('記事単位の独立監査と版全体の独立編集レビューは行わない');
+    expect(prompt).toContain('意味面の監査は公開前チェック（Stage C）が担い');
+    expect(prompt).toContain('主担当がこれらのためにサブエージェントを起動することはしない');
+    expect(prompt).not.toContain('gpt-6-sol');
+    expect(prompt).not.toContain('fork_turns');
+    expect(prompt).toContain('evidence bundle');
     expect(prompt).toContain('npm run media:script -- --date YYYY-MM-DD --audit-only');
-    expect(prompt.indexOf('npm run media:script -- --date YYYY-MM-DD --audit-only')).toBeLessThan(prompt.indexOf('独立編集レビューの指摘を反映し'));
-    expect(prompt.indexOf('独立編集レビューの指摘を反映し')).toBeLessThan(prompt.indexOf('npm run media:voicevox -- --date YYYY-MM-DD'));
+    expect(prompt.indexOf('npm run media:script -- --date YYYY-MM-DD --audit-only')).toBeLessThan(prompt.indexOf('機械検査と差分確認を終えたら'));
+    expect(prompt.indexOf('機械検査と差分確認を終えたら')).toBeLessThan(prompt.indexOf('npm run media:voicevox -- --date YYYY-MM-DD'));
     expect(prompt.indexOf('npm run media:voicevox -- --date YYYY-MM-DD')).toBeLessThan(prompt.indexOf('commit、push、CI、Pages公開'));
     expect(prompt).toContain('VOICEVOXが停止中ならローカルアプリを一度起動');
-    expect(prompt).toContain('fork_turns: "none"');
     expect(prompt).toContain('model: "gpt-5.6-terra"');
-    expect(prompt).toContain('model: "gpt-6-sol"');
     expect(prompt).toContain('reasoning_effort: "medium"');
-    expect(prompt).toContain('reasoning_effort: "low"');
-    expect(prompt).toContain('これらのためにサブエージェントを起動しません');
-    expect(prompt).toContain('記事単位の独立監査');
-    expect(prompt).toContain('版全体レビューは1回だけ');
-    expect(prompt).toContain('合否判定や公開停止権を持たせない');
-    expect(prompt).toContain('指定モデルが利用不能な場合は該当レビューを省略');
-    expect(prompt).toContain('記事本文やログ全文をルートへ再掲させません');
     expect(prompt).toContain('候補台帳を先に完成させる');
-    expect(prompt).toContain('非Top 5の5件サンプル');
-    expect(prompt).toContain('版全体レビューを再依頼しない');
-    expect(prompt).toContain('docs/editorial-audit-rubric.md');
     expect(prompt).toContain('廃止済みのGitHub Issue確認やMac生成は行わない');
   });
 

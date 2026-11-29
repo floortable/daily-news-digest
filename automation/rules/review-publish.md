@@ -1,28 +1,30 @@
 # 監査・音声・公開工程
 
-読むタイミング: 版の監査、音声生成、公開を行うとき。共通核`automation/daily-news-digest.prompt.md`と併せて読む。
+読むタイミング: 版の最終化、音声生成、公開を行うとき。共通核`automation/daily-news-digest.prompt.md`と併せて読む。
 
-## 監査、音声、公開
+## 最終化はスクリプトで行う（内蔵レビューは置かない）
 
-復旧と差し戻しでも執筆工程の完了ゲートは省略しない。各記事を素材抽出、執筆、単体検証、記事単位監査まで完結して凍結してから次の記事へ進み、版全体のassembleへ進むための一括執筆は行わない。
+最終化（assemble、監視スタンプ、監査バンドルの生成、complete-check）は、LLM セッションを介さず、監督側がスクリプトを直接実行して行う。版全体の独立編集レビューは行わない。意味面の監査は公開前チェック（Stage C）が担う。不整合が見つかった場合は、該当する個別記事だけを対象にした差分セッションで直し、最終化のスクリプトを再実行する。
 
-全記事の単体検証と記事単位監査が通過したら、`npm run edition:assemble -- --date YYYY-MM-DD`で版JSONを結合し、`npm run validate:data`を通す。主担当は版JSONを直接編集しない。レビュー指摘の修正は該当する個別記事ファイルだけに行い、assembleと検証を再実行する。続けて`npm run media:script -- --date YYYY-MM-DD --audit-only`を実行する。レビュー専用モードではVOICEVOX設定と発音辞書を読まず、内容確認用の仮話者だけで台本を作る。続けて`npm run media:audit-bundle -- --date YYYY-MM-DD`を実行する。レビューバンドルは全記事の概要と結論を含み、全文精査はTop 5、機械的なリスク記事、その日の年月日から決める非Top 5の5件サンプルに限定する。独立編集レビューは`docs/editorial-audit-rubric.md`だけを基準にする。
+復旧と差し戻しでも執筆工程の完了ゲートは省略しない。各記事を素材抽出、執筆、単体検証まで完結して凍結してから次の記事へ進み、版全体のassembleへ進むための一括執筆は行わない。
+
+全記事の単体検証が通過したら、監督側が`npm run edition:assemble -- --date YYYY-MM-DD`で版JSONを結合し、`npm run validate:data`を通す（これらのスクリプト実行は監督側が直接行い、Codex セッション内では実行しない）。版JSONを直接編集しない。修正が必要な場合は生成側が該当する個別記事ファイルだけを差分セッションで直し、監督側が assemble と検証を再実行する。続けて監督側が`npm run media:script -- --date YYYY-MM-DD --audit-only`を実行する。レビュー専用モードではVOICEVOX設定と発音辞書を読まず、内容確認用の仮話者だけで台本を作る。続けて監督側が`npm run media:audit-bundle -- --date YYYY-MM-DD`を実行する。監査バンドルは Stage C が使う材料であり、生成側がそれを材料にしたレビューセッションを起こすことはない。
 
 assembleの後、公開前に`npm run edition:verify-published-at -- --date YYYY-MM-DD`を実行する。mismatchは一次資料の時刻に合わせて個別記事を修正し、assembleからやり直す。unverifiableはその旨をレビュー記録に残す。
 
 assemble後に`npm run edition:frame-stats -- --date YYYY-MM-DD`を実行し、一般枠件数、仕事枠件数、一般枠のテクノロジー＋セキュリティ比率、Top 5の仕事枠件数をレビューの機械チェック結果へ記録する。
 
-監視元を再確認したら、`npm run edition:stamp-monitoring -- --date YYYY-MM-DD --source SOURCE_ID`（全件なら`--all`）で実測時刻を記録し、`checkedAt`を手書きしない。
+監視元を再確認したら、`npm run edition:stamp-monitoring -- --date YYYY-MM-DD --source SOURCE_ID`（全件なら`--all`）で実測時刻を記録し、`checkedAt`を手書きしない。なお監視記録の正本は Stage 0 の evidence bundle であり、最終化で監視元へ再巡回することはしない。再確認が必要になった場合も、対象を絞って監督側が行う。
 
 監査側が差し戻し等の指示にCVE／VU／KEV期限の事実主張を含める場合は、発行前に`npm run advisory:verify -- --claims claims.json`で一次情報と照合する。
 
-独立編集レビューの指摘を反映し、機械検査と主担当の差分確認を終えたら、`docs/media-production-policy.md`、`config/voicevox.json`、`config/pronunciations.json`を読み、正式な`npm run media:script -- --date YYYY-MM-DD`、`npm run media:voicevox -- --date YYYY-MM-DD`、`npm run media:render -- --date YYYY-MM-DD`を実行する。VOICEVOXが停止中ならローカルアプリを一度起動してAPI応答を待ち、起動不能、未登録読み、音声検証失敗の場合だけ音声を公開せず既存公開版を維持する。完成M4Aのデコード、約-16 LUFS、クレジット、メタデータ、Range再生を確認し、Releaseと`config/published-media.json`を更新する。
+機械検査と差分確認を終えたら、`docs/media-production-policy.md`、`config/voicevox.json`、`config/pronunciations.json`を読み、正式な`npm run media:script -- --date YYYY-MM-DD`、`npm run media:voicevox -- --date YYYY-MM-DD`、`npm run media:render -- --date YYYY-MM-DD`を実行する。VOICEVOXが停止中ならローカルアプリを一度起動してAPI応答を待ち、起動不能、未登録読み、音声検証失敗の場合だけ音声を公開せず既存公開版を維持する。完成M4Aのデコード、約-16 LUFS、クレジット、メタデータ、Range再生を確認し、Releaseと`config/published-media.json`を更新する。
 
 `npm run check:all`を1回実行し、すべて成功した場合だけ意図したファイルを選択的にcommit、push、CI、Pages公開へ進む。個別コマンドを成功確認のため繰り返さない。Git authorとcommitterは`floortable <floortable@users.noreply.github.com>`を使う。公開ページ、RSS、Release音声まで確認する。
 
 ## 生成完了ゲート
 
-生成担当は最終応答の前に必ず`npm run edition:complete-check -- --date YYYY-MM-DD`を実行する。`complete`でない場合は`missing`の不足分を続けて仕上げ、仕上げられない場合は最終応答で`missing`をそのまま明示する。`complete`でないのに完了と報告しない。
+最終化の最後に、監督側が`npm run edition:complete-check -- --date YYYY-MM-DD`をスクリプトとして直接実行する。`complete`でない場合は`missing`の内容だけを生成側の差分セッション（新規セッション）へ差し戻して仕上げ、再度ゲートで確認する。仕上げられない場合は報告で`missing`をそのまま明示する。`complete`でないのに完了と報告しない。
 
 CIとPagesの失敗だけでなく警告と注釈も確認する。廃止日、強制移行、セキュリティ、互換性に関わる新しい警告は、CI成功だけを理由に放置せず、公式の移行先が利用可能なら対応する。将来のホストイメージ変更など利用者側の変更が不要な通知は月次保守の監視対象へ回す。
 
