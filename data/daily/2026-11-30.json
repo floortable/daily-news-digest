@@ -1,0 +1,2106 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T08:42:35+09:00",
+  "selectionShortfallReason": "bundle・supplement・findingsの59候補を全件分類し、前日掲載済み9件を再掲せず、未掲載のCacti修正、Erlang/OTP、PolinRider続報、ZOZO侵害をlateInclusion/followUpとして評価した。一般枠20件のうち技術・セキュリティは12件（60%）で40%の目安を超える。一般報道・文化・科学の素材は補完候補に多いが、個別URL・公開時刻・抜粋不足により保留となったため、一般分野（国際・文化・暮らし）の不足を記録する。追加巡回は行わない。",
+  "contentCompliance": {
+    "policyVersion": 2,
+    "summariesAreOriginal": true,
+    "copiedBody": false,
+    "copiedImages": false,
+    "quotationsReviewed": true,
+    "sourceTermsReviewed": true,
+    "explanationsReviewed": true
+  },
+  "monitoringReview": {
+    "policyVersion": 1,
+    "checkedAt": "2026-11-30T08:42:35+09:00",
+    "entries": [
+      {
+        "sourceId": "discovery-global-social",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:58:39.784Z",
+        "note": "Hacker News newest から候補20件を抽出。Reddit、Lobsters、Bluesky、Mastodon のトレンドも確認し、期間内の新規候補は台帳へ反映した。",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/",
+          "https://www.reddit.com/",
+          "https://lobste.rs/",
+          "https://bsky.app/",
+          "https://mastodon.social/explore"
+        ]
+      },
+      {
+        "sourceId": "discovery-japan-social",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:58:42.662Z",
+        "note": "はてなブックマーク5件と GIGAZINE 5件を確認し、うち個別URL付きのものを候補化した。Togetter 当日分は取得できなかった。",
+        "evidenceUrls": [
+          "https://b.hatena.ne.jp/hotentry/all",
+          "https://togetter.com/",
+          "https://gigazine.net/"
+        ]
+      },
+      {
+        "sourceId": "discovery-video-culture",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:58:47.017Z",
+        "note": "YouTube 日本急上昇4件と世界2件、TikTok トレンドを確認した。個別動画URL・日時が未確認のため候補化せず記録のみとした。",
+        "evidenceUrls": [
+          "https://www.youtube.com/feed/trending",
+          "https://www.tiktok.com/",
+          "https://www.nicovideo.jp/ranking/genre/all"
+        ]
+      },
+      {
+        "sourceId": "discovery-general-reporting",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:58:49.562Z",
+        "note": "Reuters 5件、AP 5件、BBC 5件を確認し、うち個別URL付きのものを候補化した。神舟23号は Reuters から採用した。",
+        "evidenceUrls": [
+          "https://www.bbc.com/news"
+        ]
+      },
+      {
+        "sourceId": "ai-openai",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:58:52.922Z",
+        "note": "OpenAI 公式ブログ一覧を確認した。期間内の公式新規発表はなく、コスト削減の分析記事は二次報道経由で候補化した。",
+        "evidenceUrls": [
+          "https://openai.com/news/",
+          "https://platform.openai.com/docs/changelog",
+          "https://status.openai.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-anthropic",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:58:54.717Z",
+        "note": "Anthropic 公式を確認した。期間内の公式新規発表はなく、TechCrunch の否定報道は前日版に既掲載のため対象外とした。",
+        "evidenceUrls": [
+          "https://www.anthropic.com/news",
+          "https://status.anthropic.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-google",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:58:58.942Z",
+        "note": "Google・DeepMind 公式を確認した。新規は DeepMind 幹部インタビュー（二次報道経由）1件のみで、他に期間内の発表はなかった。",
+        "evidenceUrls": [
+          "https://deepmind.google/discover/blog/",
+          "https://blog.google/technology/ai/",
+          "https://status.cloud.google.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-microsoft-meta-nvidia",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:03.995Z",
+        "note": "Microsoft、Meta、NVIDIA の公式 AI 更新を確認した。期間内の新規発表はなかった。",
+        "evidenceUrls": [
+          "https://blogs.microsoft.com/ai/",
+          "https://ai.meta.com/blog/",
+          "https://blogs.nvidia.com/blog/category/deep-learning/"
+        ]
+      },
+      {
+        "sourceId": "ai-industry-operations",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:05.429Z",
+        "note": "Meta Newsroom と TechCrunch AI を照合した。Rocket 閉鎖とスマートコンタクトレンズ記事を TechCrunch AI から採用した。",
+        "evidenceUrls": [
+          "https://about.fb.com/news/",
+          "https://techcrunch.com/category/artificial-intelligence/"
+        ]
+      },
+      {
+        "sourceId": "vuln-cisa-nvd",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:06.984Z",
+        "note": "CISA KEV 一次JSONを確認した。窓内の新規追加はなく、11月27日追加3件の対応期限は本日で、11月28版に掲載済みである。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://nvd.nist.gov/vuln"
+        ]
+      },
+      {
+        "sourceId": "vuln-cert-japan",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:10.107Z",
+        "note": "CERT/CC、JPCERT/CC、IPA を確認した。窓内の新規公表はなかった。",
+        "evidenceUrls": [
+          "https://www.kb.cert.org/vuls/",
+          "https://www.jpcert.or.jp/at/",
+          "https://www.ipa.go.jp/security/security-alert/"
+        ]
+      },
+      {
+        "sourceId": "vuln-oss-cloud-vendors",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:14.671Z",
+        "note": "OSS・クラウドベンダーの勧告を確認した。窓内の採用候補となる新規勧告はなかった。",
+        "evidenceUrls": [
+          "https://github.com/advisories",
+          "https://msrc.microsoft.com/update-guide/",
+          "https://security.googleblog.com/",
+          "https://support.apple.com/en-us/100100"
+        ]
+      },
+      {
+        "sourceId": "vuln-machine-readable-feeds",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:17.298Z",
+        "note": "機械可読フィードを確認した。KEV・NVD の窓内新規追加はなく、対応期限が本日の項目は前版掲載済みである。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+          "https://jvn.jp/en/"
+        ]
+      },
+      {
+        "sourceId": "vuln-public-research-feeds",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:21.290Z",
+        "note": "脆弱性・研究フィードを確認した。Cacti 4HTTP2SHELL の勧告と PolinRider 続報を候補化した。",
+        "evidenceUrls": [
+          "https://blog.sekoia.io/",
+          "https://www.welivesecurity.com/en/",
+          "https://www.bleepingcomputer.com/feed/"
+        ]
+      },
+      {
+        "sourceId": "vuln-project-vendor-advisories",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:23.178Z",
+        "note": "プロジェクト・ベンダーのアドバイザリを確認した。Cacti の公式 GHSA と Erlang/OTP の公式アドバイザリを採用した。",
+        "evidenceUrls": [
+          "https://discuss.rubyonrails.org/c/security-announcements/9",
+          "https://github.com/airbytehq/airbyte/security/advisories",
+          "https://www.zyxel.com/global/en/support/security-advisories"
+        ]
+      },
+      {
+        "sourceId": "vuln-synology",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:26.867Z",
+        "note": "Synology のセキュリティ情報を確認した。窓内の新規勧告はなかった。",
+        "evidenceUrls": [
+          "https://www.synology.com/en-global/security/advisory"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:27.659Z",
+        "note": "VMSA Cloud Foundation 分野を確認した。新規発行はなく、最新は 2026-11-24 公表の VMSA-2026-0011 のままである。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VC"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-app-network-security",
+        "status": "checked",
+        "checkedAt": "2026-11-29T22:07:00.000Z",
+        "note": "Bundle 巡回は失敗したが、監督側の補完巡回で検索による代替確認を実施し、VMSA-2026-0012 以降の新規発行・改訂がないことを確認した。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VA"
+        ]
+      },
+      {
+        "sourceId": "vcf-kb-release-notes",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:29.466Z",
+        "note": "Broadcom KB は取得制限のため、公開 TechDocs と製品ブログで代替確認した。窓内の重要変更はなかった。",
+        "evidenceUrls": [
+          "https://techdocs.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-product-portfolio",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:30.245Z",
+        "note": "VMware Cloud Foundation 公式ブログを確認した。窓内の新規製品発表はなかった。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/cloud-foundation/"
+        ]
+      },
+      {
+        "sourceId": "jp-gov-cyber-policy",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:33.072Z",
+        "note": "国家サイバー統括室・サイバーセキュリティ戦略本部・IPA を確認した。窓内の新規公表はなかった。",
+        "evidenceUrls": [
+          "https://www.cyber.go.jp/news/press/index.html",
+          "https://www.cyber.go.jp/council/cs/index.html",
+          "https://www.ipa.go.jp/pressrelease/index.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-status",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:33.820Z",
+        "note": "Broadcom Status を確認した。新規の重大障害はなかった。",
+        "evidenceUrls": [
+          "https://status.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-compatibility-lifecycle",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:35.768Z",
+        "note": "相互運用性・ライフサイクル情報を確認した。窓内の重要変更はなかった。",
+        "evidenceUrls": [
+          "https://interopmatrix.vmware.com/Interoperability",
+          "https://compatibilityguide.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-avi",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:37.851Z",
+        "note": "Avi リリースノートを確認した。窓内の新規重要変更はなかった。",
+        "evidenceUrls": [
+          "https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-vdefend",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:38.126Z",
+        "note": "vDefend 公式情報を確認した。窓内の新規重要変更はなかった。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/security/"
+        ]
+      },
+      {
+        "sourceId": "vcf-engineers-william-duncan",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:40.468Z",
+        "note": "William Lam（最新 11-26）と Duncan Epping（最新 11-24）を確認した。窓内の新規投稿はなかった。",
+        "evidenceUrls": [
+          "https://williamlam.com/",
+          "https://x.com/lamw",
+          "https://www.yellow-bricks.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-community-engineers",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:42.654Z",
+        "note": "Broadcom コミュニティと VCF エンジニア（Lam・Epping 以外）を確認した。窓内の新規投稿はなかった。",
+        "evidenceUrls": [
+          "https://community.broadcom.com/vmware-cloud-foundation/home",
+          "https://www.reddit.com/r/vmware/",
+          "https://blogs.vmware.com/code/"
+        ]
+      },
+      {
+        "sourceId": "vcf-partners",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:49.951Z",
+        "note": "パートナー更新を確認した。窓内の採用候補はなかった。",
+        "evidenceUrls": [
+          "https://www.veeam.com/blog/",
+          "https://docs.nvidia.com/datacenter/tesla/drivers/",
+          "https://www.dell.com/support/product-details/en-us/product/vmware-esxi-8.x/overview",
+          "https://support.hpe.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-competitors-migration",
+        "status": "checked",
+        "checkedAt": "2026-11-29T21:59:55.085Z",
+        "note": "競合・移行情報を確認した。窓内の採用候補はなかった。",
+        "evidenceUrls": [
+          "https://www.nutanix.com/blog",
+          "https://azure.microsoft.com/en-us/updates/",
+          "https://www.proxmox.com/en/about/press-releases"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "title": "KEV 窓内新規追加なし（対応期限は本日）",
+        "area": "security",
+        "sourceId": "vuln-machine-readable-feeds",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+        "severity": "medium",
+        "disposition": "deferred",
+        "articleId": null,
+        "reason": "KEV一次JSONを確認し、窓内の新規追加はなかった。11月27日追加3件の対応期限は本日だが、11月28版に掲載済みのため本版では記事化しない。"
+      },
+      {
+        "title": "VMSA 新規発行なし（最新は VMSA-2026-0011）",
+        "area": "vcf",
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "url": "https://support.broadcom.com/web/ecx/security-advisory?segment=VC",
+        "severity": "low",
+        "disposition": "deferred",
+        "articleId": null,
+        "reason": "VMSA の新規発行・改訂はなく、最新は 2026-11-24 公表の VMSA-2026-0011 のままである。VCF 公式ブログにも窓内の新規発表はなかった。"
+      },
+      {
+        "title": "Cacti 4HTTP2SHELL の公式勧告と修正マージ",
+        "area": "security",
+        "sourceId": "vuln-project-vendor-advisories",
+        "url": "https://blog.ostorlab.co/cacti-4http2shell-unauthenticated-rce.html",
+        "severity": "high",
+        "disposition": "included",
+        "articleId": "2026-11-30-cacti-4http2shell-rce",
+        "reason": "11月28版のゼロデイ記事の followUp。公式 GHSA（CVE 未採番・CVSS 8.8）と 11月27日の悪用報告、1.2.31ブランチへの修正マージを採用した。"
+      },
+      {
+        "title": "Erlang/OTP CVE-2026-124286（CVSS 9.1）",
+        "area": "security",
+        "sourceId": "vuln-project-vendor-advisories",
+        "url": "https://www.cryptika.com/critical-erlang-otp-flaw-could-let-hackers-impersonate-tls-servers-and-intercept-encrypted-traffic/",
+        "severity": "high",
+        "disposition": "included",
+        "articleId": "2026-11-30-erlang-otp-cve-2026-124286",
+        "reason": "前日レビューの未掲載候補。公式アドバイザリで影響版・修正版・CVSS 9.1 を確認し、TLSサーバーなりすましの仕事枠として採用した。"
+      },
+      {
+        "title": "PolinRider 続報：CircuitVerse の CI で感染",
+        "area": "security",
+        "sourceId": "vuln-public-research-feeds",
+        "url": "https://techscurrent.com/2026/11/polinrider-github-pull-requests-ci-release-workflow/",
+        "severity": "high",
+        "disposition": "included",
+        "articleId": "2026-11-30-polinrider-circuitverse-followup",
+        "reason": "11月27版の followUp。CircuitVerse の CI が感染インストーラーを公開し、40件のインストーラーが削除された続報を採用した。"
+      },
+      {
+        "title": "Gemini 利用による Google アカウント停止の報告",
+        "area": "general",
+        "sourceId": "discovery-global-social",
+        "url": "https://news.ycombinator.com/item?id=50687973",
+        "severity": "medium",
+        "disposition": "not-relevant",
+        "articleId": null,
+        "reason": "選定時は Top 5 第4位だったが、元報告者本人の更新で停止は Gemini 利用に直接起因しないことが判明し、中心事実が否定されたため採用を取り消した。"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "2026-11-30-zozo-breach",
+      "title": "ZOZO、開発環境経由の侵入で最大約594万人分に漏えいの恐れ",
+      "sourceUrl": "https://corp.zozo.com/information/20261127-029115/",
+      "sourceName": "株式会社ZOZO",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "general",
+      "top5Rank": 1,
+      "lateInclusion": {
+        "discoveredAt": "2026-11-30T00:00:00.000Z",
+        "reason": "2026年11月27日公表の公式発表を確認し、前日版未掲載の重大な国内消費者向け侵害として追加した。",
+        "currentNewsValue": "最大約594万人分の情報が漏えいしたおそれがあるという、利用者に直接関わる大規模侵害である。"
+      },
+      "summary": [
+        "ZOZOは、ZOZOTOWNの開発環境の脆弱性を起点に、本番環境の一部とWEAR by ZOZOの検証環境まで第三者に不正アクセスされたと公表しました。2026年10月21日の異常検知後に調査を始め、11月27日に、最大約594万人分の情報が漏えいしたおそれがあると発表しています。",
+        "攻撃者は、開発環境のデータベースを閲覧・取得した後、管理ページから本番クラウドの認証情報を入手し、さらに別の認証情報を使って自社サーバー上の本番データベースの一部にもアクセスしました。確認済みの漏えいは本番DBの1人分ですが、過去時点の会員情報を複製した開発環境では最大約594万人分、WEARの検証環境では最大2,020人分が対象となる可能性があります。",
+        "対象情報には、会員の利用状況に応じた情報が含まれ得る一方、ZOZOはクレジットカード情報、口座情報、パスワードは含まれないとしています。開発・検証環境で実際に取得された情報の範囲は特定できておらず、同社は対象者への個別連絡と原因・影響範囲の調査を続けています。"
+      ],
+      "comment": "この事案は、開発環境を本番から切り離していても、そこに残る複製データと認証情報の到達可能性が連鎖すると、境界が実質的に崩れることを示している。ZOZOの説明では、開発環境の脆弱性からデータベースの閲覧・取得に至り、管理ページで得た本番クラウドの認証情報を足掛かりに、さらに本番の別の認証情報へ進んだ。個別の侵入経路だけでなく、環境間で参照できるシークレット、管理画面の露出、複製データの保持が一つの攻撃経路としてつながった構図である。\n\n被害規模を読む際には、漏えいを確認した本番DBの1人と、実取得の事実・範囲を特定できないため「おそれ」とされた最大約594万人を区別する必要がある。ただし、開発環境には過去の会員情報が複製され、退会済み利用者を含み得るため、確認済み件数だけで運用上の影響を小さく見積もることはできない。カード情報やパスワードが含まれないという限定は重要だが、連絡先や注文・利用に関わる情報の組み合わせは標的型の連絡をもっともらしく見せる材料になり得る。\n\n防御側では、本番相当のデータを開発・検証へ持ち込む必要性、マスキングの再識別可能性、環境をまたぐ認証情報の権限と失効手順を同じ脅威モデルで点検する判断が要る。ZOZOは10月21日に認証情報の無効化・再設定、通信遮断、管理ページ削除、外部経路遮断、脆弱性修正を行ったとしている。今後の焦点は、調査で実取得範囲がどこまで確定するかと、侵入の起点となった脆弱性や統制上の条件が追加開示されるかにある。",
+      "articleDetail": {
+        "conclusion": "ZOZOは開発環境の脆弱性を起点とする不正アクセスで、最大約594万人分を含む情報の漏えいのおそれを公表した。",
+        "facts": [
+          "ZOZOは2026年10月21日に監視システムの異常を検知した。",
+          "11月27日の公表では、ZOZOTOWNの開発環境・本番環境の一部、WEAR by ZOZOの検証環境への不正アクセスを説明し、本番DBの1人分の漏えいと、最大約594万人分および最大2,020人分の漏えいのおそれを示した。"
+        ],
+        "background": [
+          "開発環境にはシステム開発のため、過去時点の本番会員情報を複製し、氏名や連絡先をマスクしたデータを保存していた。",
+          "WEARの検証環境にも2019年4月時点の会員情報が複製されていた。"
+        ],
+        "explanation": [
+          "第三者は開発環境の脆弱性を悪用してDBを閲覧・取得し、管理ページから本番クラウド用認証情報を取得した。",
+          "その認証情報でクラウド本番環境に入り、そこで得た別の認証情報によって自社サーバーの本番DBの一部へもアクセスしたとZOZOは説明している。"
+        ],
+        "implications": [
+          "過去のZOZOTOWN会員情報が複製された開発環境の対象者と、WEARの2019年4月時点の検証用会員情報の対象者が影響を受け得る。",
+          "対象者には順次個別連絡を行うとしており、退会済み利用者も含まれる可能性がある。"
+        ],
+        "caveats": [
+          "最大約594万人分と最大2,020人分は、第三者に閲覧・取得された可能性はあるものの、実際の取得事実と範囲を特定できない情報である。",
+          "クレジットカード情報、口座情報、パスワードは対象外で、二次被害は公表時点で確認されていない。"
+        ],
+        "nextChecks": [
+          "ZOZOによる原因と影響範囲の調査で、開発・検証環境の実際の取得範囲、対象者への連絡の進捗、侵入の起点となった脆弱性の詳細が公表されれば、対象範囲の判断が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ZOZOTOWNとWEAR by ZOZOの利用者は、対象者への個別連絡で自分の情報が影響範囲に含まれるかを確認し、ZOZOの調査で実際の取得範囲が確定するまで不審な連絡への対応を変える必要があります。",
+        "currentReaction": "ZOZOの公式発表では、対象者への個別連絡を進め、本件に起因する二次被害は確認されていないとしています。反応件数を示す公表値は確認できません。",
+        "assessment": "妥当",
+        "assessmentComment": "最大約594万人分という対象可能性と、開発環境から認証情報を経由して本番の一部に到達した経路が、利用者対応と開発環境の統制の双方に関わるため注目度は高いと判断しました。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-11-29T23:23:33Z",
+        "script": [
+          "第1位です。ZOZOは、ZOZOTOWNの開発環境への侵入を起点に本番環境の一部とWEAR by ZOZOの検証環境にも不正アクセスが及び、最大およそ594万人分の情報が漏えいしたおそれがあると公表しました。対象者への個別連絡を進めており、現時点でこの事案による二次被害は確認していないとしています。",
+          "ZOZOが確認した本番データベースの漏えいは1人分ですが、開発環境には過去の会員情報が複製されていました。氏名や連絡先はマスクされていた一方で、他の保有情報と照合して個人を識別できる情報として扱われています。",
+          "ZOZOの追加公表では、2018年8月から2026年10月までのギフトラッピング用メッセージカードの添付画像も、最大およそ45万6千人分で漏えいのおそれがあるとされました。カード情報、口座情報、パスワードは対象外ですが、開発用の複製データと環境をまたぐ認証情報が連鎖した点が焦点です。"
+        ]
+      },
+      "englishVersion": {
+        "title": "ZOZO says breach via development environment may affect up to 5.94 million records",
+        "summary": [
+          "ZOZO said a third party gained unauthorized access to a ZOZOTOWN development environment and then reached part of its production environment as well as a WEAR by ZOZO test environment. After detecting an anomaly on October 21, 2026, the company disclosed on November 27 that information for up to about 5.94 million people may have been exposed.",
+          "According to ZOZO, the attacker accessed a development database, obtained cloud credentials for the production environment from an administrative page, and then used another credential to access part of a production database on company servers. The company confirmed exposure for one person in that database; possible exposure covers up to about 5.94 million records in the development environment and up to 2,020 people in the WEAR test environment.",
+          "ZOZO says the affected information does not include payment-card data, bank-account data, or passwords. It has not determined what information was actually obtained in the development and test environments, and says it is continuing its investigation and direct notifications to affected people."
+        ],
+        "comment": "The incident illustrates how a development environment can become a route into production when replicated data and reachable credentials connect what are meant to be separate boundaries. In ZOZO's account, exploitation of a development-environment vulnerability led to database access, credentials from an administrative page, production-cloud access, and then another credential used against part of a production database. The relevant attack surface is therefore not just the original vulnerability, but the path formed by secrets, administrative exposure, and copied data across environments.\n\nThe confirmed exposure of one person and the possible exposure of up to about 5.94 million people should not be treated as the same category. Still, the latter includes historical member data that may cover people who had already left the service, so operational impact cannot be inferred from the confirmed count alone. The absence of card data and passwords is consequential, but combinations of contact and transaction-related data can make targeted messages more convincing.\n\nFor defenders, the decision point is whether development and test copies of production data, re-identification risk after masking, and cross-environment credential privileges are evaluated in one threat model. ZOZO says it invalidated and reset credentials, blocked traffic, removed the administrative page, closed external access paths, and fixed the vulnerability on October 21. The key updates will be the confirmed acquisition scope and any further disclosure about the initial vulnerability or control conditions."
+      }
+    },
+    {
+      "id": "2026-11-30-microplastics-in-household-dust",
+      "title": "家庭のほこりを105世帯で測定、PETは99.5%の試料から検出",
+      "sourceUrl": "https://idw-online.de/en/news881452",
+      "sourceName": "Informationsdienst Wissenschaft",
+      "publishedAt": "2026-11-29T17:48:42.000Z",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "科学・医療"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "general",
+      "top5Rank": 2,
+      "summary": [
+        "オランダ・ユトレヒト周辺の105世帯を対象にした研究で、家庭内のほこりから微小・ナノプラスチックが一貫して検出されました。208試料ではPETが99.5%に存在し、家庭の室内環境がプラスチック粒子への日常的な曝露源になり得ることを示しています。",
+        "参加者は呼吸する高さに直径12cmのシャーレを4週間置き、沈着したほこりを回収しました。研究チームは試料を精製後、熱分解ガスクロマトグラフィー質量分析で調べ、沈着量の平均を1平方メートル・1日当たり35マイクログラム、一部では500マイクログラム超と報告しました。",
+        "対象は18〜45歳の女性が住む105世帯で、ほとんどは3か月後に再採取も行われました。研究は室内濃度と生活条件の関連を探った観察研究であり、健康影響や吸入量、特定の素材が原因だという因果関係はまだ確定していません。"
+      ],
+      "comment": "この研究の価値は、家庭のほこりを大規模に受動採取し、粒子を目視で数えるのではなく熱分解GC-MSでポリマー別に測った点にある。PETが99.5%、ポリスチレンが98.5%、ポリプロピレンが約83%で検出された結果は、海洋プラスチックのような遠い環境問題としてではなく、繊維や包装材を含む室内素材の循環として曝露を捉える必要を示す。4週間の沈着量が平均35マイクログラム/平方メートル/日という数字は、短時間の空気測定ではなく、居住空間に積み上がる負荷を示す尺度でもある。\n\n一方で、濃度の高さをそのまま健康リスクの大きさに置き換えることはできない。参加者はユトレヒト周辺の105世帯、18〜45歳の女性に限られ、対象者の行動や住居条件との関連は観察されただけである。研究者が今後、血液・尿試料や妊娠期を含む影響を調べる計画だという点は、今回の測定が曝露の入口であり、毒性や疾患の結論ではないことを明確にする。\n\n実務上は、室内の粒子問題を屋外汚染だけで説明せず、布製品、カーテン、衣服、空気ろ過といった室内側の変数を分けて考える材料になる。研究では屋外のブレーキ・タイヤ摩耗粒子との関連は観察されず、複数人世帯で高く、居住面積当たりの人数が少ないほど低い傾向も出た。次の判断軸は、別地域・別集団でも同じ分布が再現され、個人の吸入・体内指標とどの程度結び付くかである。",
+      "articleDetail": {
+        "conclusion": "105世帯のほこり分析で、PETを含む微小・ナノプラスチックが広く検出された。",
+        "facts": [
+          "ユトレヒト周辺の105世帯から得た208試料を分析した。",
+          "PETは99.5%、ポリスチレンは98.5%、ポリプロピレンは約83%の試料から検出された。"
+        ],
+        "background": [
+          "微小プラスチックの室内ほこり中の量と健康影響については研究が限られている。"
+        ],
+        "explanation": [
+          "直径12cmのシャーレを呼吸する高さに4週間置き、沈着ほこりを回収した。",
+          "精製した試料を熱分解GC-MSで分析し、ポリマー別に測定した。"
+        ],
+        "implications": [
+          "室内で長時間過ごす人にとって、ほこりはプラスチック粒子への曝露経路になり得る。"
+        ],
+        "caveats": [
+          "観察研究であり、健康影響や特定の室内素材との因果関係は示していない。",
+          "対象はユトレヒト周辺の105世帯に限られる。"
+        ],
+        "nextChecks": [
+          "血液・尿試料との関係や、妊娠期を含む健康影響を調べる後続研究で判断が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "家庭で暮らす人は、室内素材と空気ろ過の選択を考える際、健康影響と体内曝露の後続研究が示される条件で判断を更新することになります。",
+        "currentReaction": "idwの掲載ページでは反応件数を示す数値は確認できません。研究チームは、室内ほこりへの曝露が身近な問題だと説明し、健康影響の結論は今後の研究に委ねられるとしています。",
+        "assessment": "妥当",
+        "assessmentComment": "対象数、採取期間、分析手法と検出率が示され、室内曝露を定量した研究として注目に値します。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-11-29T23:23:33Z",
+        "script": [
+          "第2位です。オランダ・ユトレヒト周辺の105世帯で家庭のほこりを調べた研究は、208試料の99.5パーセントからPETを検出しました。掲載元では反応件数を示す数値は確認できませんが、研究チームは室内ほこりへの曝露を身近な問題として説明しています。",
+          "参加者は呼吸する高さにシャーレを4週間置き、PETを含む集まった粒子をpyrolysis GC-MSでポリマー別に測定しました。平均の沈着量は1平方メートル、1日当たり35マイクログラムで、短時間の空気測定とは異なり、室内に積み上がる量を捉えています。",
+          "PETが多く検出されたこの研究発表は、平均を年換算でほぼ13グラムとしており、一部の住居では年200グラムに達する計算です。ただし観察研究であり、健康影響や特定の室内素材が原因だという結論は出していません。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Household-dust study finds PET in 99.5% of samples from 105 homes",
+        "summary": [
+          "A study of 105 households around Utrecht, the Netherlands, found micro- and nanoplastics consistently in household dust. PET appeared in 99.5% of 208 samples, indicating that indoor environments can be a routine source of exposure to plastic particles.",
+          "Participants placed 12-centimetre Petri dishes at breathing height for four weeks. After purification, researchers used pyrolysis gas chromatography-mass spectrometry and reported average deposition of 35 micrograms per square metre per day, exceeding 500 micrograms in some cases.",
+          "The study covered homes of women aged 18 to 45, with most sampled again after three months. It is observational: it does not establish health effects, inhaled dose, or that any one indoor material caused the measured levels."
+        ],
+        "comment": "The study matters because it combines passive household-dust collection at scale with polymer-specific measurement by pyrolysis GC-MS. PET appeared in 99.5% of samples, polystyrene in 98.5%, and polypropylene in about 83%, framing exposure as part of the materials circulating indoors rather than only as a distant marine-plastics issue.\n\nHigh concentration should not be equated directly with high health risk. The participants came from 105 households around Utrecht and were women aged 18 to 45; associations with homes and behaviour are observational. The planned work on blood, urine, and pregnancy-related risk makes clear that this is an exposure measurement, not a disease conclusion.\n\nFor practical interpretation, indoor textiles, curtains, clothing, and filtration are variables distinct from outdoor pollution. The next decision point is whether the pattern is reproduced in other regions and populations, and how closely it is associated with individual inhalation and internal-dose measures."
+      }
+    },
+    {
+      "id": "2026-11-30-netflix-viewers-to-pay-bbc-license-fee-even-if-they-don-t-watch-bbc",
+      "title": "英国、Netflix視聴者にもBBC受信料を課す案を検討と報道",
+      "sourceUrl": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "sourceName": "The Guardian",
+      "publishedAt": "2026-11-29T12:02:57.000Z",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "国内・国際"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "general",
+      "top5Rank": 3,
+      "summary": [
+        "英国政府は、Netflixなどのストリーミングサービスを視聴する人にもBBC受信料を負担させる制度を検討しているとGuardianが報じました。これは決定済みの制度ではなく、文化相Lisa Nandyが次のBBCチャーターに向けて準備する複数の資金調達案の一つとされています。",
+        "現在の受信料はライブTVまたはBBC iPlayerを見る人が対象で、年額は180ポンドです。報道された案はNetflix、Amazon Prime、Disney+、YouTubeなどの利用者まで負担を広げ、視聴習慣の変化で揺らぐBBC財源を支える狙いです。",
+        "教育相Lucy Powellは決定はまだないと明言しました。年内の提案公表、早ければ2028年の適用という報道はあるものの、対象範囲、徴収方法、例外は未公表で、法制化の可否もこれからです。"
+      ],
+      "comment": "この提案は、公共放送を実際に使った人が払うという従来の受信料の接続を、映像ストリーミングに接続できる世帯一般へ移す試みになる。ライブTVやiPlayerを見ないNetflix加入者にも年180ポンドを求めるなら、BBCの利用料ではなく、映像視聴に関わる広い負担金として制度の性格が変わる。制作費上昇と視聴行動の移行でBBCの財源が圧迫されるという背景はあるが、負担の根拠と受益の対応をどう説明するかが最大の論点になる。\n\n制度設計では、サービス単位で誰を把握するのか、無料のYouTube視聴をどう扱うのか、テレビを持たない世帯や既存の免除をどう接続するのかが実装上の難所になる。加入料に上乗せする方式ならプラットフォーム事業者の請求・離脱率にも影響し、世帯単位の賦課ならストリーミング契約との結び付きは弱まる。どちらも現行制度より検証と説明のコストが増える。\n\n現時点で重要なのは、Guardianの報道が検討案であり、政府決定ではないことだ。Powellは『まだ決定はない』と述べており、年内公表や2028年適用も確定日程ではない。次の判断は、Nandyが公表する制度案が対象者、徴収主体、免除、BBCの編集上の独立性をどう具体化するかで行うべきである。",
+      "articleDetail": {
+        "conclusion": "英国でストリーミング利用者にもBBC受信料を広げる案が検討されているが、政府決定ではない。",
+        "facts": [
+          "現行の受信料はライブTVまたはBBC iPlayer視聴者が支払う年180ポンドである。",
+          "Guardianはストリーミング利用者への拡張案を報じた。"
+        ],
+        "background": [
+          "BBCは制作費上昇とストリーミング普及による視聴行動の変化に直面している。"
+        ],
+        "explanation": [
+          "案は次期10年チャーター向けの資金調達モデルとして、受信料の対象をストリーミング利用者へ広げるものだ。"
+        ],
+        "implications": [
+          "Netflixなどの加入者は、BBCを利用しなくても負担対象になる可能性がある。"
+        ],
+        "caveats": [
+          "Powellは決定はないと述べた。対象、徴収方法、例外は未公表である。"
+        ],
+        "nextChecks": [
+          "年内とされるNandyの提案公表で、対象範囲と2028年適用の実現性が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "英国のストリーミング利用者は、政府案が対象サービスと徴収方法を示す時点で、年180ポンドの負担見通しを判断することになります。",
+        "currentReaction": "Guardianの掲載ページでは反応件数を示す数値は確認できません。教育相Lucy Powellは決定はまだないと説明しており、検討段階です。",
+        "assessment": "妥当",
+        "assessmentComment": "公共放送の財源とストリーミング利用者の負担を直接変え得る制度検討です。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-11-29T23:23:33Z",
+        "script": [
+          "第3位です。イギリス政府が、Netflixなどのストリーミングサービスを見る人にもBBC受信料を負担させる案を検討しているとGuardianが報じました。Guardianの掲載ページでは反応件数を示す数値は確認できず、教育相Lucy Powellは決定はまだないと説明しています。",
+          "現行の受信料はライブTVまたはBBC iPlayerを見る人が対象で、年額は180ポンドです。報じられた案はNetflix、Amazon Prime、Disney+、YouTubeなどへ対象を広げるもので、年内の案の公表と早ければ2028年の適用が見込まれる段階です。",
+          "Guardianは、昨年はイギリスの世帯のおよそ23パーセントが受信料を支払っていなかった一方、BBCは93パーセント超の世帯に届いていると伝えています。Netflixを含む対象サービスや徴収方法、免除はまだ示されておらず、制度化は決まっていません。"
+        ]
+      },
+      "englishVersion": {
+        "title": "UK reportedly considers BBC licence fee for Netflix viewers",
+        "summary": [
+          "The UK government is reportedly considering making viewers of streaming services such as Netflix contribute to the BBC licence fee. It is not a settled policy, but one of several funding options Culture Secretary Lisa Nandy is said to be preparing for the next BBC charter.",
+          "The current £180 annual fee applies to people who watch live TV or BBC iPlayer. The reported proposal would extend liability to users of Netflix, Amazon Prime, Disney+, and YouTube as a response to changing viewing habits and BBC funding pressure.",
+          "Education Secretary Lucy Powell said no decisions had been made. The reported year-end publication and possible 2028 start do not settle the scope, collection method, exemptions, or legislative path."
+        ],
+        "comment": "The proposal would shift the licence fee from a charge linked to BBC viewing toward a broader levy on access to video streaming. That changes the relationship between payment and use, even if the policy aim is to stabilise BBC funding.\n\nImplementation would turn on who is identified, how free services are treated, and whether the charge sits with platforms or households. Those choices would have different consequences for platform billing and for users.\n\nThe key fact is that this remains a reported option, not a government decision. The next assessment should wait for Nandy's proposal to specify the population, collection body, exemptions, and timing."
+      }
+    },
+    {
+      "id": "2026-11-30-china-s-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-to-earth",
+      "title": "神舟23号が天宮を離脱、3人乗員の帰還段階へ",
+      "sourceUrl": "https://www.reuters.com/science/chinas-shenzhou-23-spacecraft-carrying-pakistani-astronaut-begins-journey-back-2026-11-29/",
+      "sourceName": "Reuters",
+      "publishedAt": "2026-11-29T16:25:03Z",
+      "collectedAt": "2026-11-30T07:52:08+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "科学・医療",
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 4,
+      "summary": [
+        "中国の有人宇宙船・神舟23号は11月29日23時42分（中国時間）に宇宙ステーション「天宮」から離脱し、地球への帰還を始めた。搭乗者はパキスタン人宇宙飛行士Muhammad Zeeshan Aliと、中国のZhang Zhiyuan、Lai Ka-yingの3人である。",
+        "Aliは11月25日に神舟24号で天宮へ到着して約5日間滞在し、帰路では神舟23号へ移る。帰還機は3周回の高速帰還プロファイルで独立飛行し、分離から内モンゴルの東風着陸場での着陸まで約5.5時間を見込む段階だった。",
+        "これはAliを含む短期の共同飛行の帰還フェーズであり、離脱の時点では制御再突入と着陸の完了はまだ報じられていない。帰還後の乗員の状態や、滞在中に行った実験の結果についても、この報道には記載がない。"
+      ],
+      "comment": "今回の移動は単に地球方向へ進み始めたという意味ではなく、天宮から分離した帰還機が独立飛行、制御再突入、東風着陸場での着陸を順に実施する段階に入ったことを指す。Aliは神舟24号で到着し、神舟23号で戻るため、宇宙ステーションにおける乗員交代の一部でもある。報道時点で確認されているのは3人を乗せた離脱までで、約5.5時間の帰還プロファイルの完了や帰還後の状態は未確定だった。\n\nこのような乗員の引き継ぎでは、帰還する宇宙船、ステーションに残る乗員、到着した新しい乗員の状態を分けて追う必要がある。到着便と帰還便が異なることで、Aliの短期滞在は長期滞在中の23号乗員の帰還と同じ便に組み込まれる。したがって、離脱の報道は任務の完了そのものではなく、着陸が確認されるまで帰還手順の途中を伝える更新として読むべきである。",
+      "articleDetail": {
+        "conclusion": "神舟23号は3人を乗せて天宮を離脱し、制御再突入と東風着陸場への着陸を含む帰還手順に入った。",
+        "facts": [
+          "神舟23号は11月29日23時42分の中国時間に天宮から分離し、地球への帰還を開始した。",
+          "帰還する3人はMuhammad Zeeshan Ali、Zhang Zhiyuan、Lai Ka-yingである。",
+          "Aliは11月25日に神舟24号で天宮へ到着し、約5日後に神舟23号で帰還する。"
+        ],
+        "background": [
+          "Aliはパキスタン人として初めて中国の宇宙ステーションを訪れた宇宙飛行士で、短期の共同飛行のために神舟24号で到着していた。"
+        ],
+        "explanation": [
+          "帰還機は天宮から分離後に3周回する高速帰還プロファイルを飛行し、その後に制御再突入と着陸のシーケンスへ移る。"
+        ],
+        "implications": [
+          "Aliと神舟23号の2人の乗員は、着陸が完了するまで同じ帰還プロファイルに従い、共同飛行の帰還結果はその成否に左右される。"
+        ],
+        "caveats": [
+          "報道は離脱時点の内容で、東風着陸場への到着、乗員の状態、実験成果は確認していない。"
+        ],
+        "nextChecks": [
+          "中国当局が東風着陸場への着陸と3人の乗員の状態を発表すれば、帰還手順が完了したかを確認できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Muhammad Zeeshan Aliら3人の乗員は、3周回の高速帰還プロファイルを終え東風着陸場へ着陸して初めて帰還を完了する。",
+        "currentReaction": "中国有人宇宙飛行工程の公式発表では、神舟23号の帰還カプセルは11月30日5時21分に東風着陸場へ着陸し、3人は6時13分に安全に出舱したとしています。反響件数を示す公表値は確認できません。",
+        "assessment": "妥当",
+        "assessmentComment": "パキスタン人宇宙飛行士を含む3人の実際の乗員数と、離脱から着陸へ至る帰還段階が具体的に示された有人宇宙飛行の更新です。"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-11-29T23:23:33Z",
+        "script": [
+          "第4位です。中国の有人宇宙船Shenzhou 23は、Muhammad Zeeshan Aliら3人を乗せて11月29日23時42分に宇宙ステーションTiangongから分離し、地球への帰還を始めました。公式発表によると、帰還カプセルは11月30日5時21分（中国時間）に東風着陸場へ着陸し、3人は6時13分（中国時間）に安全にカプセルから出ています。",
+          "Aliは11月25日にShenzhou 24でTiangongへ到着し、およそ5日間の短期滞在を終えて別の宇宙船で戻る形です。これは単独の往復ではなく、宇宙ステーションでの乗員交代の一部に当たります。",
+          "ReutersがShenzhou 23の分離時点で示した帰還計画は、3周回しておよそ5.5時間で着陸する高速プロファイルでした。公式発表で着陸と出舱まで確認されたことで、報道時点では未確定だった帰還フェーズは完了しています。"
+        ]
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:52:08+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:52:08+09:00",
+        "httpStatus": 200,
+        "note": "Reuters配信記事の本文と公開時刻を確認"
+      },
+      "englishVersion": {
+        "title": "Shenzhou 23 departs Tiangong with three astronauts for Earth return",
+        "summary": [
+          "China's crewed spacecraft Shenzhou 23 separated from the Tiangong space station at 23:42 China time on November 29 to begin its return to Earth. The three people aboard are Pakistani astronaut Muhammad Zeeshan Ali and Chinese astronauts Zhang Zhiyuan and Lai Ka-ying.",
+          "Ali arrived at Tiangong aboard Shenzhou 24 on November 25 and spent about five days there before transferring to Shenzhou 23 for the return journey. The vehicle was expected to fly independently on a three-orbit fast-return profile, taking about 5.5 hours from separation to the Dongfeng landing site in Inner Mongolia.",
+          "At the time of the Reuters report, separation had occurred but controlled re-entry and landing had not yet been reported as complete. The report did not state the astronauts' post-landing condition or results from their stay."
+        ],
+        "comment": "The departure meant that the return vehicle had entered the sequence of independent flight, controlled re-entry, and landing at Dongfeng, rather than merely starting toward Earth. Because Ali arrived on Shenzhou 24 and returned on Shenzhou 23, the flight was also part of a crew handover at Tiangong.\n\nThe reporting at that stage confirmed the departure with three astronauts, not a completed landing. The approximately 5.5-hour return profile, the astronauts' condition after landing, and results from their stay were still outside what Reuters had reported."
+      }
+    },
+    {
+      "id": "2026-11-30-borland-s-dos-compilers-rebuilt-from-their-own-binaries",
+      "title": "Borland C++ 2.0を元バイナリと同一に再構築する復元プロジェクト",
+      "sourceUrl": "https://github.com/abedegno/borland-reborn",
+      "sourceName": "borland-reborn README",
+      "publishedAt": "2026-11-29T12:51:39.000Z",
+      "collectedAt": "2026-11-29T22:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": 5,
+      "summary": [
+        "borland-reborn は、Borland の公開済み DOS 実行ファイルから復元したソースを使い、Borland C++ 2.0 のコンパイラ BCC.EXE を元のバイナリとバイト単位で同一に再構築するプロジェクトを公開した。単なる逆アセンブル結果ではなく、元の Borland ツールチェーンで再ビルドできる形にした点が変化である。",
+        "対象の bc20 には BCC.EXE、CPP、TLINK、TASM、TLIB、MAKE、保護モード用ツールなど22個の実行ファイルとランタイムモジュールがある。検証では DOS 内で298ソースをコンパイルし、関数ごとのバイト一致、再配置、名前を確認して BCC.EXE をリンクする。変更可能なビルドでは1836件のコンパイル出力も比較する。",
+        "README が同一再構築を説明する範囲は現時点で Borland C++ 2.0 であり、Turbo C などは今後の追加予定にとどまる。元の Borland プログラムは同梱されず、復元ソースは著作権のあるプログラムに由来するため、利用条件はプロジェクトの NOTICE を確認する必要がある。"
+      ],
+      "comment": "DOS時代のコンパイラを読むための資料は、逆アセンブルの断片だけでは、どこまで元の振る舞いを再現したかを判定しにくい。borland-reborn は、関数のバイト一致だけで終わらせず、再配置と名前を検証し、TLINK で全体をリンクして BCC.EXE が同一になることをゲートにしている。298ソースを対象にする通常ビルドと、レイアウトを変えられる改変用ビルドを分け、後者では1836件のコンパイル結果を比較する構成である。したがって成果物は、1991年の Borland C++ 2.0 の22実行ファイルを可読化した資料であると同時に、復元されたソースを変更した際に元のコンパイラとの差分を測る検証基盤でもある。ただし README が確認する対象はこの版に限られ、将来版や著作権上の利用可能範囲を同じ結論に広げることはできない。",
+      "articleDetail": {
+        "conclusion": "Borland C++ 2.0 の DOS ツール群を、元バイナリと同一になるまで再構築し、変更時にも比較検証できるソースとして公開した。",
+        "facts": [
+          "bc20 には BCC.EXE、CPP、TLINK、TASM、TLIB、MAKE、保護モード用ツールを含む22個の実行ファイルとランタイムライブラリのモジュールがある。",
+          "通常の検証は298個のソースを DOS 内でコンパイルし、全関数のバイト一致、再配置、名前を確認して元と同一の BCC.EXE をリンクする。",
+          "改変用ビルドは1836件のコンパイルを両コンパイラで実行し、出力を比較する。"
+        ],
+        "background": [
+          "対象は1991年の Borland C++ 2.0 で、元の Borland プログラムはリポジトリに含まれず、利用者が別途入手してセットアップする。"
+        ],
+        "explanation": [
+          "プロジェクトは正確なコンパイラとスイッチを特定し、関数単位の一致、追加検証、TLINK による全体リンクを同じバイト一致ゲートで確認する。復元後は実名、フィールド名、コメントを加えてソースを可読化する。"
+        ],
+        "implications": [
+          "保存研究者や既存ツールを調べる開発者は、22実行ファイルについて、元バイナリへの一致を検証しながらソースを参照・改変できるが、元プログラムを別途用意する条件がある。"
+        ],
+        "caveats": [
+          "byte-identical の説明は現時点では Borland C++ 2.0 の範囲であり、他の Borland／Turbo 系バージョンは将来の追加予定とされる。復元ソースは著作権のある Borland プログラムに由来する。"
+        ],
+        "nextChecks": [
+          "プロジェクトが tc201 など次のトップレベルディレクトリを追加した時点で、同じバイト一致検証がどの製品・実行ファイルまで拡張されたかを確認する。"
+        ]
+      },
+      "englishVersion": {
+        "title": "A reconstruction project that rebuilds Borland C++ 2.0 byte-for-byte",
+        "summary": [
+          "borland-reborn has published reconstructed source for Borland DOS executables that rebuilds Borland C++ 2.0's BCC.EXE byte-for-byte with the original Borland toolchain. The project is presented as a rebuildable recovery, not merely a disassembly output.",
+          "Its bc20 tree covers 22 executables, including BCC.EXE, CPP, TLINK, TASM, TLIB, MAKE, and protected-mode tools, plus run-time modules. The normal gate compiles 298 sources in DOS, checks each function against the original, verifies relocations and names, and links BCC.EXE; the modding build compares results from 1,836 compilations.",
+          "The README's byte-identical claim currently applies to Borland C++ 2.0. Turbo C and other versions are planned additions, while the original programs are not included and the recovered source derives from copyrighted Borland programs under the repository's NOTICE."
+        ],
+        "comment": "Reverse-engineered compiler material is difficult to assess when it consists only of isolated disassembly. borland-reborn connects function-level byte matching with relocation and name checks, then uses TLINK to produce a whole BCC.EXE identical to the original. It also separates a fixed-layout rebuild from a modding build, where changed layouts and sources are tested through 1,836 compilation comparisons. That makes the result both readable source for the 22 Borland C++ 2.0 executables and a regression-checking basis for modifications. The README does not extend this evidence to later Borland or Turbo versions, and it explicitly treats the recovered source as derived from copyrighted programs."
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Borland C++ 2.0 を保存・調査する開発者は、22実行ファイルを元バイナリと照合できるようになり、他製品版については追加公開時に対象範囲の判断が変わります。",
+        "currentReaction": "GitHubの確認時点でborland-rebornは326スター、29フォークを表示しています。Hacker Newsで紹介されていますが、ここではGitHubの公開値を反応の基準にしています。",
+        "assessment": "妥当",
+        "assessmentComment": "22実行ファイル、298ソース、1836件の比較という具体的な検証範囲がREADMEに示されており、ソフトウェア保存と逆解析の双方に関係する成果として反応が生じています。"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-11-29T23:23:33Z",
+        "script": [
+          "第5位です。borland-rebornは、Borland C++ 2.0のコンパイラBCC.EXEを公開済みのDOS実行ファイルから復元したソースで、元のツールチェーンを使いバイト単位で同一に再構築するプロジェクトです。GitHubの確認時点で326スター、29フォークを表示しており、Hacker Newsでも紹介されています。",
+          "Borlandのbc20にはBCC.EXE、TLINK、TASMなど22個のDOS実行ファイルとランタイムのモジュールが含まれます。通常の検証では298のソースをDOS上でコンパイルし、関数ごとの一致に加えて再配置と名前を確かめ、最終的に同一のBCC.EXEをリンクします。",
+          "GitHub上では122件のコミットが表示されており、DOS向けの復元物を読みやすくするため、実名、構造体フィールド名、各ファイルのコメントも加える方針です。同一再構築の主張は現時点でBorland C++ 2.0に限られ、Turbo Cなどは今後の追加予定です。"
+        ]
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-29T22:00:00.000Z",
+        "httpStatus": 200,
+        "note": "README本文を確認"
+      }
+    },
+    {
+      "id": "2026-11-30-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token",
+      "title": "Antigravity CLI 1.5.17、カスタムエージェントのクォータ消費4倍との報告",
+      "sourceUrl": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "sourceName": "GitHub Issue #1890",
+      "publishedAt": "2026-11-26T05:49:44Z",
+      "collectedAt": "2026-11-30T07:33:33+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Antigravity CLIのGitHub Issueで、投稿者が1.5.17ではACP経由のカスタムエージェントだけがGeminiクォータをトークン当たり約4倍消費すると報告した。比較対象の1.5.16と既定エージェントでは同じ挙動を示さなかったという。",
+        "報告はGemini 4 Neon (XHigh)、consumer OAuthプラン、Linux上のヘッドレスstdioクライアントで測定したものだ。週間クォータの減少は1.5.16で0.006470ポイント、1.5.17で0.032133ポイントとなり、セッションDBの入力・出力トークン数で正規化すると4.001倍になったとしている。",
+        "再現はツールなしの最小カスタムエージェント、空のGitリポジトリー、MCPサーバーなしという条件で行われた。これは個人のIssue報告であり、Googleや開発側が4倍の係数を公式仕様として認めたか、原因・修正予定を示したかは本文から確認できない。"
+      ],
+      "comment": "この報告は、モデル出力そのものの料金ではなく、OAuthプランの残量表示をセッションのネイティブトークン数と突き合わせた比較である。投稿者は実行前後の`/usage`を連続して読み、同一のプロンプトとモデルで1.5.16、1.5.17、既定エージェントを比較した。したがって示されているのは、少なくともそのACP実行経路とカスタムエージェント設定に限った回帰の疑いであり、全利用者または全モデルの公式なクォータ規則を確定する資料ではない。",
+      "articleDetail": {
+        "conclusion": "カスタムエージェントをACPで使う場合に限り、1.5.17でクォータ消費が4倍になったという再現報告が出ているが、公式仕様か不具合かは未確定だ。",
+        "facts": [
+          "Issue #1890の投稿者は、Antigravity CLI 1.5.17で`--agent notools-custom`を使うと、1.5.16比でGeminiの週間・5時間クォータ消費がトークン当たり4.00倍になったと記録した。",
+          "測定表ではGemini 4 Neon (XHigh) の週間クォータ減少が1.5.16で0.006470ポイント、1.5.17で0.032133ポイントであり、相対消費量は1.00倍と4.001倍だった。",
+          "同じ投稿は、`--agent`なしの既定エージェントでは1.5.16と1.5.17の消費量が同じだったとしている。"
+        ],
+        "background": [
+          "投稿者の環境はFedora 45、consumer OAuthプラン、単一の隔離プロセスで、実行ごとに新しいUUIDを含む同一プロンプトを使う設計だった。"
+        ],
+        "explanation": [
+          "空のGitリポジトリーにツールなしのカスタムエージェントを置き、MCPサーバーなしのACPセッションで実行する。前後の`/usage`差分を、保存されたセッションDBの入力・出力トークン数で割って版間と既定エージェント対照を比較した。"
+        ],
+        "implications": [
+          "consumer OAuthプランでGemini 4 NeonをACPのカスタムエージェントとして動かす利用者は、報告と同じ条件なら、1.5.17への更新後に週間枠と5時間枠を従来より速く消費する可能性がある。"
+        ],
+        "caveats": [
+          "数値はIssue投稿者1人が示した測定で、提示本文にはGoogleまたはAntigravity CLI開発側による原因確認、仕様説明、修正の表明はない。"
+        ],
+        "nextChecks": [
+          "開発側がIssue #1890で再現可否、カスタムエージェント向け係数の有無、修正版または回避策を示せば、この挙動が回帰か仕様かの判断を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ACPでカスタムエージェントを運用するGemini利用者は、1.5.17で`--agent`を付ける実行時に週間・5時間クォータの消費量が変わる条件を確認する必要がある。",
+        "currentReaction": "2026年11月30日07時33分（JST）時点で、提示されたGitHub Issue本文では投稿者による再現結果が中心で、開発側の回答は確認できません。",
+        "assessment": "判断には早い",
+        "assessmentComment": "4.001倍という具体的な比較値と最小再現手順はある一方、単一投稿の測定であり、公式の原因説明や修正状況が示されていません。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:33:33+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:33:33+09:00",
+        "httpStatus": 200
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T10:46:31.000Z",
+        "reason": "GitHub Issue は2026年11月26日作成で対象期間より前だが、Hacker Newsで11月29日に取り上げられたため追加した。",
+        "currentNewsValue": "Antigravity のカスタムエージェント利用時のクォータ消費が4倍になるという、利用者が料金・割当を見直す判断材料になる。"
+      }
+    },
+    {
+      "id": "2026-11-30-why-i-can-t-sell-you-a-1-email-inbox",
+      "title": "月1ユーロのメール受信箱が25か国の登録問題になるまで",
+      "sourceUrl": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "sourceName": "Jannis Fedoruk-Betschki",
+      "publishedAt": "2026-11-29T14:04:12.000Z",
+      "collectedAt": "2026-11-30T07:33:33+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Magic PagesのJannis Fedoruk-Betschkiは、月額1ユーロの欧州ホスト型メール受信箱を試作したものの販売を見送った。著者の解釈では、最初の1件を売った時点でNIS2により事業全体が規制対象となり、顧客を持つEU 25か国で登録が必要になるためだ。",
+        "需要調査では23人が月1〜3ユーロの支払い意向を示し、多数は1ユーロを選んだ。著者は、この規模の売上ではインフラ費用をかろうじて賄う程度と記す。サービス自体はHetzner上のStalwartで、Webメール、IMAP、POP3、スパム対策、バックアップまで実装済みで、外部テストは10点満点だった。",
+        "通常のNIS2適用目安は従業員50人または売上高1,000万ユーロだが、公開電子通信サービスは規模にかかわらない例外とされる。著者の法解釈には商工会議所への照会が残り、国別適用や既存事業者の登録状況は未確定だが、オーストリア法が定める上限700万ユーロまたは売上高1.4%の罰金も販売を見送る材料になっている。"
+      ],
+      "comment": "費用構造として本文が数値で示すのは、月額1ユーロを希望した顧客が多数を占め、23人の支払い意向ではインフラ費をほぼ埋めるだけという規模である。一方で、サービスの運用機能は既存のHetzner環境に載せられ、新たな委託先も増えない設計だった。著者が問題にする追加負担はメールサーバーの原価ではなく、販売開始によって発生するとみる25の登録、国別の更新・報告であり、罰金上限の存在が小規模な個人事業主の判断に接続している。",
+      "articleDetail": {
+        "conclusion": "月1ユーロの受信箱は技術的には完成しているが、著者はNIS2の国別登録負担と罰金リスクを理由に販売できないと判断した。",
+        "facts": [
+          "顧客ポータルでの調査では23人が月1〜3ユーロの受信箱に支払うと答え、多数は月1ユーロを希望した。著者はその売上ではインフラ費をかろうじて賄う程度だとした。",
+          "試作サービスはHetznerのFalkensteinでStalwartを動かし、専用送信IP、Webメール、IMAP、POP3、スパム対策、バックアップを備え、mail-tester.comでは10点満点だった。",
+          "著者は販売すると顧客のいるEU 25か国で25回登録する必要があるとし、オーストリア法の重要主体への罰金は最大700万ユーロまたは売上高の1.4%だと記した。"
+        ],
+        "background": [
+          "著者によれば、NIS2は通常、従業員50人または売上高1,000万ユーロを適用目安にする一方、公開電子通信サービスの提供者は規模を問わない例外に含まれる。"
+        ],
+        "explanation": [
+          "欧州電子通信コードがメールを電子通信サービスに含め、オーストリアのNISG 2026第24条はその提供者を重要主体とする、というのが著者の法的な接続である。顧客所在国ごとの国内法に従う結果、登録、登録情報更新、影響国へのインシデント報告が増えると説明する。"
+        ],
+        "implications": [
+          "Magic Pagesのように複数EU加盟国の顧客へ受信箱を提供する小規模事業者は、著者の解釈どおりなら、低価格サービス1件の販売でも事業全体について国別のコンプライアンス運用を負う。"
+        ],
+        "caveats": [
+          "これは著者自身の法解釈で、商工会議所に確認を依頼中である。各国の適用判断、既存のメール事業者がどこまで登録済みか、今後のEU提案で登録が一元化されるかは本文だけでは確定しない。"
+        ],
+        "nextChecks": [
+          "商工会議所または各国の所管当局が、オーストリアの小規模事業者が国境を越えてメール受信箱を提供する際の登録範囲を明示すれば、25回登録という前提を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "EU 25か国の顧客にメール受信箱を提供する小規模事業者は、最初の月1ユーロ契約を販売する時点で国別登録と報告の運用が変わる可能性がある。",
+        "currentReaction": "2026年11月30日07時33分（JST）時点で、著者は販売を見送り、法解釈について商工会議所への確認を求めています。",
+        "assessment": "判断には早い",
+        "assessmentComment": "販売見送りの根拠は著者が示した条文の読み方と事業条件であり、国別の適用判断や登録実務の確認はまだ示されていません。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:33:33+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:33:33+09:00",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "2026-11-30-your-family-should-have-a-shared-two-factor-authentication-code",
+      "title": "家族の本人確認に共有TOTPを使うという提案",
+      "sourceUrl": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "sourceName": "Terence Eden’s Blog",
+      "publishedAt": "2026-11-29T13:02:00.000Z",
+      "collectedAt": "2026-11-30T07:33:33+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Terence Edenは、家族を名乗る電話やメッセージへの本人確認として、家族全員が同じTOTPを持つ方法を提案した。番号変更を装う詐欺や、AIで模倣される声・映像だけに頼らず、現在のコードを双方で確認するというものだ。",
+        "TOTPのQRコードを全員の認証アプリへ登録し、30秒ごとに変わる同じコードを表示させる。例では連絡を受けた側が最初の3桁を尋ね、相手が後半3桁を尋ね返す。片方が全コードを言うのではなく相互確認にすることで、正解を知らない詐欺者が確認役を装うだけでは成立しない。",
+        "ただし、コードを持つ端末の盗難・侵害、強要、中間者による転送、家族内のなりすまし、時計ずれは防げない。著者の個人提案であり、初回QR共有の安全性や実際の詐欺防止効果は検証されていない。"
+      ],
+      "comment": "この方式はログイン用の二要素認証を、連絡相手の確認へ転用するものだ。共有秘密鍵を入れた各端末が同じ時刻に同じTOTPを出すため、事前に鍵を持たない相手はその場で答えを作れない。一方、共有範囲が家族全体なので、コードが正しいことは示せても、誰がコードを読んでいるかや、その人が自由に話しているかまでは示さない。著者自身も端末侵害、強要、傍受、家族内の代理を限界として明記している。",
+      "articleDetail": {
+        "conclusion": "共有TOTPは家族を装う連絡への追加確認になるが、本人や行為そのものを保証する仕組みではない。",
+        "facts": [
+          "著者は家族全員が同じTOTP QRコードを認証アプリに登録し、連絡時にコードの前半と後半を相互に尋ねる方法を示した。",
+          "TOTPコードは30秒ごとに変わり、例ではAliceが最初の3桁、Bobが後半3桁を答える。"
+        ],
+        "background": [
+          "提案の出発点は、子どもを装って新しい電話番号を知らせる『Hi mum』型の詐欺と、AIによる声・映像の模倣である。"
+        ],
+        "explanation": [
+          "同じ秘密鍵と時刻から各アプリが同じコードを生成する。双方が別の半分を提示するため、相手の確認を肯定するだけの詐欺者は全コードを知る必要がある。"
+        ],
+        "implications": [
+          "共有QRを安全に登録した家族は、番号変更などを名乗る連絡で現在コードを相互確認できるが、端末が侵害・盗難されていない場合に限られる。"
+        ],
+        "caveats": [
+          "端末侵害、強要、中間者によるコード転送、複数人が同じコードを持つことによる家族内なりすまし、時計ずれは防げない。"
+        ],
+        "nextChecks": [
+          "家族が別々の場所で初回QRをどう安全に配るか、利用する認証アプリ間で同じ周期のコードを表示できるかが運用可否を左右する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "電話詐欺の対象になり得る家族は、番号変更を名乗る連絡で共有TOTPの相互確認を使う場合に、端末侵害や強要では本人確認にならない条件を知る必要がある。",
+        "currentReaction": "2026年11月30日07時33分（JST）時点で、著者は実装例と失敗モードを公開しており、本文には実地での防止件数は示されていません。",
+        "assessment": "判断には早い",
+        "assessmentComment": "コード生成と相互確認の手順は具体的ですが、提案は個人ブログ上のもので、詐欺抑止の実測結果は記されていません。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:33:33+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:33:33+09:00",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "2026-11-30-nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege",
+      "title": "NVIDIAのBitTorrent配布とAdobe共有を著者側が修正訴状で主張",
+      "sourceUrl": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+      "sourceName": "TorrentFreak",
+      "publishedAt": "2026-11-25T08:57:04+00:00",
+      "collectedAt": "2026-11-30T07:33:33+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "書籍著者らは修正訴状で、NVIDIAが海賊版書籍をBitTorrentでシードし、Adobeを含む事業パートナーと共有したと主張した。これは著者側の申し立てであり、NVIDIAが事実として認めた内容ではない。",
+        "著者側によれば、NVIDIAはAnna's ArchiveやLibGenからaria2c、put.ioなどで書籍を取得し、開示されたコードではアップロードを完全に止めていなかった。AdobeとのPDF Extraction Projectでは2億5,000万ページが扱われ、その一部は影の図書館由来だとする。",
+        "著者らは直接侵害と侵害幇助の請求に配布の主張を加えた。自著が実際にアップロード・共有されたという点は『information and belief』に基づき、NVIDIAの修正訴状への回答は12月期限で、事実認定や抗弁の成否は未確定である。"
+      ],
+      "comment": "BitTorrentでは、ダウンロード中にも取得済みピースを他者へ送信でき、完了後にはシードとして全体を提供できる。このため著者側は、単に書籍を入手したという主張から、設定上アップロードを止めなかったため第三者への配布が起きたという主張へ焦点を移している。報道によるとNVIDIAが一定のシード抑制措置を取ったとの記述もあるが、完全に防いだかが争点とされる。Adobe等への共有も著者側の推認であり、NVIDIAの答弁前に確定事実としては扱えない。",
+      "articleDetail": {
+        "conclusion": "著者側はNVIDIAのBitTorrent利用を配布行為と位置付け直したが、実際の共有範囲とNVIDIAの反論はまだ確定していない。",
+        "facts": [
+          "著者らは、NVIDIAがAnna's ArchiveやLibGenから入手した海賊版書籍をBitTorrentでアップロード・シードしたと修正訴状で主張した。",
+          "訴状はAdobeとのPDF Extraction Projectで2億5,000万ページを扱い、その一部が影の図書館由来だと主張する。",
+          "Judge Jon Tigarは著者側の修正を許可し、NVIDIAの回答期限は12月と報じられた。"
+        ],
+        "background": [
+          "BitTorrentはファイル取得中のピース送信と完了後のシードを行えるため、アップロードの有無はクライアント設定に左右される。"
+        ],
+        "explanation": [
+          "著者側はNVIDIA開示のトレント用コードを根拠に、アップロードが無効化されていなかったと述べ、ダウンロード過程と完了後の双方で配布があったと構成している。"
+        ],
+        "implications": [
+          "訴状の主張が認められる場合、NVIDIAは学習データ取得だけでなく著作物の配布と侵害幇助でも争うことになり、商業的配布はフェアユースの検討に影響し得る。"
+        ],
+        "caveats": [
+          "著者らの書籍が実際に第三者へアップロードされたことやAdobe、Cohere、Imbueへ共有されたことは、著者側が直接知識を持たない『information and belief』の主張である。"
+        ],
+        "nextChecks": [
+          "12月期限のNVIDIA答弁が、トレント設定、実際のアップロード記録、Adobe等とのデータ共有について何を認否するかで争点の確度が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "NVIDIAの学習データ利用を争う著者らは、12月の答弁でBitTorrentのアップロード設定とAdobe等への共有に対する反論が示される時点を待つことになる。",
+        "currentReaction": "2026年11月30日07時33分（JST）時点で、修正訴状の主張が報じられており、NVIDIA側の修正訴状への見解は本文では示されていません。",
+        "assessment": "判断には早い",
+        "assessmentComment": "2億5,000万ページという具体的な訴状上の主張はある一方、共有の核心部分には推認を含み、被告の答弁が未提出です。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:33:33+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:33:33+09:00",
+        "httpStatus": 200
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T16:24:27.000Z",
+        "reason": "TorrentFreak の記事は2026年11月25日付で対象期間より前だが、Hacker Newsで11月29日に取り上げられたため追加した。",
+        "currentNewsValue": "NVIDIA が海賊版書籍をシードしたという著者側の主張であり、AI 学習データ訴訟の展開として関心が高い。"
+      }
+    },
+    {
+      "id": "2026-11-30-if-you-want-failover-to-work-well-use-it-often",
+      "title": "フェイルオーバーを非常時だけの手順にしない",
+      "sourceUrl": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "sourceName": "Benjamin Cane",
+      "publishedAt": "2026-11-25T13:00:00.000Z",
+      "collectedAt": "2026-11-29T17:02:54.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "work",
+      "top5Rank": null,
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T17:02:54.000Z",
+        "reason": "記事自体は11月25日公開だが、Hacker Newsで11月29日に取り上げられ、対象窓内で注目を集めた。",
+        "currentNewsValue": "待機系を含む障害切替を通常のリリース運用に組み込む具体的な実践を示している。"
+      },
+      "summary": [
+        "Benjamin Caneは、フェイルオーバーを非常時だけに使う手順にせず、日常の変更作業で繰り返し使うべきだと提案しました。ウォームスタンバイは起動済みでヘルスチェックが正常でも、数か月使われなければ接続、資格情報、ネットワーク規則の変化を抱えたまま、本番トラフィックを移す瞬間まで問題が表面化しないことがあります。",
+        "記事では、リリース時に一つの環境からトラフィックを退避させ、デプロイと検証を行ってから戻す流れを、計画的フェイルオーバーとして使います。active-active構成でも通常時の分散負荷だけでは、1環境の離脱後に残った環境が増加分を処理できるとは確認できません。3環境から2環境、さらに1環境で動かす局面を本番条件で試すことで、容量、複製遅延、処理中リクエストの扱いを明らかにできます。",
+        "この方法が直接確認するのは、計画的にトラフィックを動かす能力です。予期しない障害での自動検知・自動復旧まで保証するものではなく、その機構は別に試験する必要があります。許容できる切替時間やデータ整合性は構成ごとに異なるため、通常運用へ組み込む範囲も各サービスの依存関係と負荷条件に左右されます。"
+      ],
+      "comment": "待機系の確認で見落とされやすいのは、起動直後に通ることと、実トラフィックを受けられることの差です。記事が挙げる永続DB接続の陳腐化、資格情報の期限切れ、ファイアウォール規則の変更は、待機環境がアイドルであるほど実際の依存経路を通さずに残りやすい条件です。ヘルスチェックが実トラフィックと異なる依存先や認証を使うなら、正常表示でも切替時の確認にはなりません。\n\nまた、active-activeは待機環境の停止を避けますが、故障後の集約負荷を検証したことにはなりません。リリースに伴う退避・デプロイ・復帰を繰り返すと、切替の手順だけでなく、担当者が実行する作業と自動化が必要な部分を通常の変更頻度で確認できます。一方、計画的な移動と、検知から始まる想定外障害は異なるため、後者の検知・復旧経路は別の試験対象として残ります。",
+      "articleDetail": {
+        "conclusion": "フェイルオーバーは、通常のリリースでトラフィックを移動する運用に組み込むことで、非常時にだけ現れる接続・容量・手順の不整合を早く表面化させられる。",
+        "facts": [
+          "ウォームスタンバイは、アプリケーションが起動しヘルスチェックが通っていても、長期のアイドル状態で依存先との接続や資格情報が変化し得る。",
+          "著者は、変更時にトラフィックを退避させ、デプロイと検証をして戻す手順を計画的フェイルオーバーとして使うことを提案した。"
+        ],
+        "background": [
+          "通常時に複数環境へ負荷を配分するactive-activeでも、1環境を失った後の残存環境の処理能力は、通常時の結果だけでは分からない。"
+        ],
+        "explanation": [
+          "ヘルスチェックが実トラフィックと同じ依存先、ネットワーク経路、資格情報を通らなければ、待機中に生じた不整合を検出できない。",
+          "リリースに合わせて実トラフィックを移動すると、切替手順、残存容量、複製遅延、処理中リクエストの挙動を本番条件で観測できる。"
+        ],
+        "implications": [
+          "待機系を数か月使わない運用では、切替時に初めて古い接続や失効資格情報が露見する可能性がある。",
+          "複数環境のサービスでは、1環境を離脱させたときの負荷を処理できるかが切替の条件になる。"
+        ],
+        "caveats": [
+          "計画的なトラフィック移動の成功は、予期しない障害での自動検知・自動復旧の成功を意味しない。"
+        ],
+        "nextChecks": [
+          "各サービスで、通常の切替時に計測した切替時間、複製遅延、再試行の結果と、別途試験する自動障害検知・復旧の結果がそろえば、非常時に適用できる範囲を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "待機系または複数環境を運用するチームは、通常のリリースで実トラフィックを切り替える条件を設けると、障害時ではなく変更時に接続・資格情報・容量の不整合を扱うことになります。",
+        "currentReaction": "Benjamin Caneは2026年11月25日に記事を公開し、11月29日にHacker Newsで取り上げられました。記事では、計画的な切替と予期しない障害の検知・復旧を別の検証対象として説明しています。",
+        "assessment": "妥当",
+        "assessmentComment": "待機系の健康状態と実トラフィック切替の差、active-activeで残存容量を確認する条件、計画切替では自動復旧を検証し切れない境界が、同じ運用テーマの中で具体化されているためです。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-11-30-trojanmaxxing-one-shotting-vlm-backdoors-with-weight-space-programming",
+      "title": "TrojanMaxxing、VLM重みを直接編集する学習不要のバックドア研究",
+      "sourceUrl": "https://arxiv.org/abs/2611.27425",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-11-29T17:12:02.000Z",
+      "collectedAt": "2026-11-30T07:33:33+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Dabholkarらは、視覚言語モデル（VLM）の重みをエージェントに直接編集させることで、追加学習なしにバックドアを入れるTrojanMaxxingを提案した。論文は、自然言語で目標を与えるだけでエージェントが攻撃を構成できると主張する。",
+        "手法はweight-space programmingとして、Claude Opus 5.5とMythos 5.2のエージェントが重みを解析し、標的編集と知覚不能な視覚トリガーを共同設計する。概要ではコンテンツモデレーションで93〜100%、OCRで78〜100%の攻撃成功率を報告し、クリーン精度は維持したとしている。",
+        "これは2026年11月20日に投稿された14ページのarXivプレプリントで、査読前である。二つのエージェントと著者らのベンチマークによる結果であり、別のVLM、実サービス、検出・防御への一般化は概要から確定しない。"
+      ],
+      "comment": "従来のバックドア注入では学習や最適化を用いる場面が多いのに対し、この論文が扱うのは、既存重みを読めるエージェントが編集箇所を選ぶ経路である。視覚トリガーは通常入力では発火せず、特定の画像条件で標的出力を誘導する役割を持つ。著者らは通常精度を保ったと報告しており、評価時にクリーン性能だけを見ると見逃す可能性を示す結果だが、成功率と保持精度は査読前の論文概要に記された著者らの測定値である。",
+      "articleDetail": {
+        "conclusion": "学習済みVLMへの直接編集だけでバックドアを構成できるという研究報告だが、査読前の限定的な実験結果である。",
+        "facts": [
+          "論文はClaude Opus 5.5とMythos 5.2のエージェントを使い、最適化・追加学習なしでVLMのバックドアを構成したとする。",
+          "概要はコンテンツモデレーションで93〜100%、OCRで78〜100%の攻撃成功率と、クリーン精度の維持を報告した。",
+          "arXiv:2611.27425は2026年11月20日投稿の14ページ、図8枚のプレプリントである。"
+        ],
+        "background": [
+          "weight-space programmingは、LLMが別のニューラルネットワークの重みを調べ、勾配ベース最適化なしで直接編集できるという研究上の能力として説明されている。"
+        ],
+        "explanation": [
+          "エージェントは自然言語の攻撃目標から重みを解析し、標的挙動につながる編集と知覚不能な視覚トリガーを組み合わせる。トリガーがある入力でのみバックドアを発火させる構成である。"
+        ],
+        "implications": [
+          "VLMを配布または評価する主体は、著者らの条件では通常精度を維持したまま、重みの一回の直接編集でモデレーションとOCRの標的挙動を変えられるという報告を検討対象にする。"
+        ],
+        "caveats": [
+          "結果は査読前で、二つのエージェントと著者らが選んだベンチマークに基づく。概要だけでは他モデル・実サービスでの再現性や防御への耐性は分からない。"
+        ],
+        "nextChecks": [
+          "査読、第三者によるコード・重み編集手順の再現、異なるVLMと検出・防御策を含む評価が出れば、報告された成功率の適用範囲を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "VLMを配布・評価する開発者は、重みを一回直接編集できる環境で、視覚トリガーがある入力時に通常精度を保った攻撃が発火する条件を評価する必要がある。",
+        "currentReaction": "2026年11月30日07時33分（JST）時点で、この研究はarXivの査読前プレプリントとして公開され、第三者による再現結果は概要には示されていません。",
+        "assessment": "判断には早い",
+        "assessmentComment": "93〜100%と78〜100%の結果は具体的ですが、著者らの評価範囲に限られ、査読と独立検証がまだありません。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:33:33+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:33:33+09:00",
+        "httpStatus": 200
+      }
+    },
+    {
+      "id": "2026-11-30-crowdsourcing-ai-agents-to-solve-p-equals-np",
+      "title": "P vs NPへ、公開タスクとLean検査を組み合わせたAIエージェント群",
+      "sourceUrl": "https://pequalnp.com/pnp",
+      "sourceName": "pequalnp.com",
+      "publishedAt": "2026-11-29T13:43:04.000Z",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー",
+        "科学・医療"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "general",
+      "top5Rank": null,
+      "summary": [
+        "pequalnp.com は、計算量理論の未解決問題である P vs NP の証明または反証に、公開参加型の AI エージェント群で取り組むサイトを立ち上げています。研究の進行をライブ表示し、現時点で問題が解かれたとは主張していません。",
+        "作業は研究プログラム内の単位に分けられ、各単位の状態と依存関係をボードとマップで追える構成です。外部参加者も1行の設定で自分のエージェントを接続でき、得られた結果は Lean で検査する方針を示しています。人間向けの論文、既存の著者へ送った書簡、失敗した手法を残す「Graveyard」も公開対象です。",
+        "これは証明済みの研究成果の発表ではなく、証明探索と検査の運用を公開する試みです。サイトには作業中のセッション数などの動的な表示がありますが、取得時点の抜粋には確定値がなく、P vs NP は依然として未解決であるため、検証済みの証明・反証が提示されるかが次の判断材料になります。"
+      ],
+      "comment": "P vs NP は、問題を解く速さと、候補解を検証する速さの関係を問う計算量理論の未解決問題である。この取り組みは、AI に一つの答えを出させる形式ではなく、研究を細かな作業単位にして依存関係と状態を公開し、複数のエージェントと参加者が扱う。結果を Lean で検査するという設計は、探索で出た主張と形式的に確認できた主張を分けるためのものになる。\n\nサイトが論文や書簡だけでなく、行き詰まったアプローチも記録対象にしている点から、公開されるのは完成した証明だけではない。スポンサー料は推論・計算コストに充て、成果への賞金ではないとされる。したがって現在確認できる事実は、公開された探索・検査の運用が始まっていることまでであり、P vs NP 自体が解決されたことではない。",
+      "articleDetail": {
+        "conclusion": "pequalnp.com は、P vs NP が未解決のまま、公開タスクとLean検査を使ってAIエージェント群による証明探索を運用している。",
+        "facts": [
+          "サイトは P vs NP の証明または反証を目的に掲げ、問題を「Still unsolved」と表示している。",
+          "作業単位のボード、依存関係のマップ、日ごとのカレンダー、参加者一覧を公開している。"
+        ],
+        "background": [
+          "P vs NP はサイト自身が「コンピュータ科学で最も著名な未解決問題」と位置付ける問題である。",
+          "プロジェクトは結果を人間向けの論文として書き、既存研究の著者への書簡も残す方針を示している。"
+        ],
+        "explanation": [
+          "研究プログラムの作業を単位化し、状態と依存関係を公開して、リード役と外部参加のエージェントが並行して扱う。",
+          "外部参加者は自分のエージェントを接続でき、結果は Lean で検査する設計を掲げている。"
+        ],
+        "implications": [
+          "参加者は公開された作業単位を選んで自分のエージェントを接続できる。",
+          "スポンサーは推論と計算の費用を支えるが、スポンサー料は結果への賞金ではないとサイトは説明している。"
+        ],
+        "caveats": [
+          "検証済みの証明または反証は、このサイトの取得内容には示されていない。",
+          "動的に表示される作業中のエージェント数・セッション数は取得抜粋で確定できない。"
+        ],
+        "nextChecks": [
+          "サイトが Lean で検査済みの証明または反証を公開し、P vs NP の状態表示を更新した場合に、この試みの到達点を判断できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "P vs NP の研究参加者は、公開された作業単位へエージェントを接続でき、Leanで検査済みの証明または反証が公表されるまで結論を保留する必要があります。",
+        "currentReaction": "サイトは公開のボード、マップ、参加者一覧を提供し、P vs NP を未解決として表示しています。",
+        "assessment": "妥当",
+        "assessmentComment": "未解決問題そのものの解決発表ではなく、探索の単位化、外部エージェント参加、Lean検査を同時に公開する運用として注目されます。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-11-30-so-you-want-to-build-a-mainstream-formally-verifiable-language",
+      "title": "検証可能な主流言語で先に問うべき、仕様とメタ言語の境界",
+      "sourceUrl": "https://danilafe.com/blog/verifiable_language/",
+      "sourceName": "Daniel's Blog",
+      "publishedAt": "2026-11-28T17:18:04.000Z",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "general",
+      "top5Rank": null,
+      "summary": [
+        "Daniel's Blog の Daniel は、形式検証可能な主流言語を構想する際、まず『何を作る言語か』と、検証の対象となる仕様を分けて考えるべきだと論じています。コードが仕様に適合すると証明できても、その仕様が本来必要だったものかは別の問題である、というのが記事の中心です。",
+        "著者は、証明対象のプログラミング言語を object language、それを説明・証明する側を metalanguage と呼び分けます。新しい C のような対象言語、TLA+ や Alloy のようなメタ言語、あるいは両方を作るのかで設計の問題が異なるとします。基盤候補として時相論理、分離論理、高階依存型論理を挙げ、Lean と Agda も後者の例に置いています。",
+        "これは実装や性能評価を発表するものではなく、著者が設計者に投げる論点の整理です。仕様の忠実さは外部世界との相互作用に関わり、言語技術だけでは直接解けないと著者は留保します。したがって、どの論理・メタ言語を採るかと、仕様を誰がどう確かめるかが具体化されない限り、『形式的に検証できる』ことだけから実際の目的への適合は判断できません。"
+      ],
+      "comment": "形式検証の成果を読むとき、証明された性質と、その性質を選んだ仕様を同じものとして扱わないことが必要になる。この論考は、プログラムが仕様に従う証明と、仕様が現実に求める振る舞いを表しているかを明確に分離する。後者は外部世界との相互作用に根ざすため、著者はプログラミング言語だけで完結する技術課題ではないと位置付けている。\n\nまた、対象言語とメタ言語の区別は、検証機能を主流言語へ持ち込むときの実装上の境界でもある。著者が挙げる TLA+、Alloy、Lean、Agda は同じ役割ではなく、時相論理、分離論理、高階依存型論理という異なる基盤にも接続する。記事は一つの方式を採用する提案ではなく、設計を始める前に対象、記述体系、仕様の根拠を分けて決めるための論点集として読める。",
+      "articleDetail": {
+        "conclusion": "Daniel は、形式検証可能な主流言語では、証明対象・メタ言語・仕様の正しさを別々に設計する必要があると論じる。",
+        "facts": [
+          "論考は2026年11月28日に公開され、形式検証言語を作ろうとするソフトウェアエンジニア向けの出発点を掲げる。",
+          "著者は時相論理、分離論理、高階依存型論理の三系統を、プログラミング言語に関係する論理の候補として挙げた。"
+        ],
+        "background": [
+          "形式検証はプログラムが特定の仕様に従うことを証明する。",
+          "著者は、仕様への適合と、その仕様が本来意図したものかという忠実さを別の問いとしている。"
+        ],
+        "explanation": [
+          "object language は記述・証明の対象となるプログラミング言語、metalanguage は対象言語を記述するための言語である。",
+          "新たな対象言語、新たなメタ言語、両者を兼ねる体系のどれを作るかで設計上の問いが異なると著者は述べる。"
+        ],
+        "implications": [
+          "言語設計者は、証明可能性に加えて、仕様を誰が定め、現実の目的への忠実さをどう扱うかを決める必要がある。",
+          "TLA+やAlloyをメタ言語として使う場合と、Leanのように対象と記述の区別をあまり要しない場合では、利用者に見せる境界が変わる。"
+        ],
+        "caveats": [
+          "記事は著者の視点からのオープンクエスチョンであり、処方箋の網羅性や規範性を主張していない。",
+          "仕様の忠実さは外部世界との相互作用に根ざすため、プログラミング言語だけによる直接的な技術解決は難しいというのが著者の留保である。"
+        ],
+        "nextChecks": [
+          "具体的な言語提案が示される場合は、採用する論理、object language と metalanguage の分担、仕様の忠実さを扱う方法が明示されるかで、この論考の論点への回答を確認できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "形式検証可能な言語を設計する開発者は、対象言語とメタ言語の役割、そして仕様の根拠を決めるまで、証明可能性だけで実際の目的への適合を判断できません。",
+        "currentReaction": "著者はこの文章を、自身にとっての未解決問を含む設計上の出発点として公開しています。",
+        "assessment": "妥当",
+        "assessmentComment": "仕様ギャップとobject language／metalanguageの区別を具体例と論理体系に結び付け、形式検証を言語設計へ適用する際の前提を明示しているためです。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T11:37:24.000Z",
+        "reason": "論考は2026年11月28日に公開され対象期間より前だが、Hacker Newsで11月29日に取り上げられたため追加した。",
+        "currentNewsValue": "形式検証可能な主流言語の設計論として、LLM時代の言語設計を考える材料になる。"
+      }
+    },
+    {
+      "id": "2026-11-30-new-balance-japan-suffers-breach-exposing-3-7-million-customer-records",
+      "title": "ニューバランスジャパン、KARTE経由で最大約374万件の会員情報に影響",
+      "sourceUrl": "https://company.newbalance.jp/press/2026/p-74134",
+      "sourceName": "ニューバランスジャパン",
+      "publishedAt": "2026-11-26T00:30:00+00:00",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "general",
+      "top5Rank": null,
+      "summary": [
+        "ニューバランスジャパンは、委託先の株式会社プレイドが提供する KARTE への第三者の不正アクセスにより、公式オンラインストア会員の情報の一部が影響を受けたと公表しました。自社サイトへの直接侵入ではなく、連携先サービスを経由した事案です。これは同じKARTE事案で報じられたZOZOの侵害とは、対象企業・対象顧客が異なる別の事案です。",
+        "影響対象は、顧客番号、性別、生年月日、最終購入商品名が最大約374万件、復元できない特殊な文字列へハッシュ化したメールアドレスが約12万件です。氏名、電話番号、クレジットカード情報、ログインパスワードは含まれないとしています。プレイドからKARTEの不正アクセスを知らされた後、同社が連携していたデータへの影響を調査したという順序です。",
+        "ニューバランスジャパンは、情報流出の可能性がある顧客へ順次メールで連絡するとしています。公表内容は項目別の最大件数を示す一方、個々の顧客で実際に取得された項目や悪用の有無、KARTE側での技術的な侵入経路は示していません。対象者の確認は個別連絡に依存し、同社を装う連絡への注意が必要な期間は連絡と調査の進行に左右されます。"
+      ],
+      "comment": "この件は、顧客データを外部の分析・マーケティング基盤へ連携する運用で、サービス提供者側の侵害が利用企業の会員情報へ波及した構図である。ニューバランスジャパンが挙げた最大約374万件は、顧客番号、性別、生年月日、最終購入商品名の件数であり、メールアドレスは約12万件で別に示されている。全情報が一律に同じ人数へ漏れたという意味ではない。\n\n氏名、電話番号、カード情報、ログインパスワードが対象外という限定と、ハッシュ化メールアドレスが復元できないという説明は、影響範囲を読むための重要な条件である。一方、購入商品名や生年月日を含む情報がどの顧客にどこまで及んだか、実際の取得・悪用の有無は未公表だ。ZOZOもKARTEを巡る別事案として報じられているが、本件はニューバランス公式オンラインストアの会員データに関する発表として区別する必要がある。",
+      "articleDetail": {
+        "conclusion": "ニューバランスジャパンは、委託先プレイドのKARTEへの不正アクセスで、公式オンラインストア会員の最大約374万件を含む情報に影響があったと公表した。",
+        "facts": [
+          "顧客番号、性別、生年月日、最終購入商品名は最大約374万件、ハッシュ化メールアドレスは約12万件が影響を受けた。",
+          "氏名、電話番号、クレジットカード情報、ログインパスワードは対象情報に含まれないと同社は説明した。"
+        ],
+        "background": [
+          "KARTEは株式会社プレイドが提供するサービスで、ニューバランスジャパンは業務委託先として利用していた。",
+          "ニューバランスジャパンは、プレイドからKARTEが第三者の不正アクセスを受けたとの報告を受けて調査した。"
+        ],
+        "explanation": [
+          "第三者によるKARTEへの不正アクセスの後、ニューバランスジャパンが当該サービスへ連携していた顧客情報の一部に影響があったことが判明した。",
+          "これはニューバランスの公式オンラインストア会員に関するデータの事案であり、同じKARTE関連で報じられたZOZOの事案とは別の対象企業・対象顧客である。"
+        ],
+        "implications": [
+          "情報流出の可能性がある公式オンラインストア会員には、ニューバランスジャパンが順次メールで連絡する。",
+          "同社は口座情報、カード情報、暗証番号、認証コード、パスワードを電話・メール・SMSで尋ねないとして、不審な連絡への注意を求めている。"
+        ],
+        "caveats": [
+          "最大約374万件と約12万件は情報項目別の件数であり、個々の顧客に実際にどの項目が取得されたかは公表されていない。",
+          "プレイド側への侵入の技術的な経路や、第三者による情報悪用の有無はこの発表にない。"
+        ],
+        "nextChecks": [
+          "ニューバランスジャパンまたはプレイドが、影響を受けた情報の実取得範囲、悪用の確認、KARTEへの侵入経路を公表した場合に、対象者の判断を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ニューバランス公式オンラインストアの会員は、同社からの個別メールで影響の可能性を確認し、調査結果が更新されるまで同社を装う連絡への対応を変える必要があります。",
+        "currentReaction": "ニューバランスジャパンは情報流出の可能性がある顧客へ順次メールで連絡し、不審なメール、SMS、電話への注意を呼びかけています。",
+        "assessment": "妥当",
+        "assessmentComment": "委託先KARTEを経由した侵害で、項目別に最大約374万件と約12万件の顧客情報が影響対象になり得ることを公式発表で確認できるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T15:16:42.000Z",
+        "reason": "2026年11月26日公表の公式発表をBleepingComputer経由で発見し、前日版未掲載の国内消費者向け侵害として追加した。",
+        "currentNewsValue": "最大約374万件の会員情報に影響する可能性があり、KARTE経由というZOZO事案と共通する構図の国内侵害である。"
+      },
+      "relatedArticleIds": [
+        "2026-11-30-zozo-breach"
+      ]
+    },
+    {
+      "id": "2026-11-30-webz-io-launches-self-service-dark-web-apis-with-free-monthly-credits",
+      "title": "Webz.io、侵害アカウントから盗難セッションまでをAPIでセルフサービス提供",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "sourceName": "BleepingComputer / Webz.io",
+      "publishedAt": "2026-11-29T14:20:29.000Z",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ",
+        "テクノロジー"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "work",
+      "top5Rank": null,
+      "summary": [
+        "Webz.io は、ダークウェブ上の露出を調べる5種類のセルフサービスAPIを提供開始しました。侵害済みアカウント、盗まれたセッションCookie、APIキーなどの非人間ID、ドメインへの言及、引用付きの質問応答を対象にし、チームが既存の調査フローへ組み込むことを想定しています。",
+        "アカウントには毎月5米ドル分の無料APIクレジットが付き、クレジットカードは不要です。追加利用は従量課金です。Data Breach Monitoring API は、検証済みドメインについて侵害DB、認証情報リスト、インフォスティーラーログを検索し、メールドメインとログインドメインを分けて照会できます。MFA Bypass Monitoring API は盗難Cookie、Non-Human Identity API はAPIキーやトークンを扱います。",
+        "APIはHTTPSで構造化結果を返し、利用側がSIEMやケース管理へ送る条件を決めます。ただし、メールアドレスの一致だけで自社侵害は確定せず、Cookieの有効期限だけでも再利用可能性は分かりません。無料枠が各APIで何回・どの量まで使えるかは示されておらず、結果の範囲はWebz.ioが収集済みのコンテンツとアカウントのソースアクセスに依存します。"
+      ],
+      "comment": "5つのAPIは一つの検出結果を返す製品ではなく、侵害アカウント、セッションCookie、マシン資格情報、投稿監視、引用付きの調査回答を分けている。たとえばメールドメイン検索は社員のメールアドレスが外部サービスで露出した記録を拾い得る一方、ログインドメイン検索は自社アプリケーションへ使われた資格情報を探す。この区別があるため、結果をそのまま自社システムの侵害認定には使えない。\n\n盗難Cookieやトークンも同様に、露出記録は調査の入口である。セッションの失効・再ログインの強制は顧客側のIDプロバイダーやアプリケーションで行い、APIはその実行を代行しない。Dark Web Answers API は投稿を引用して自然言語で返すが、引用は投稿の裏付けであって、投稿中の主張が真実だという確認ではない。無料枠は月5米ドルのクレジットであり、消費量の条件は個別に確認する必要がある。",
+      "articleDetail": {
+        "conclusion": "Webz.io は、ダークウェブ上のアカウント、盗難セッション、秘密情報、投稿を調査フローへ取り込む5種類のセルフサービスAPIを、月5米ドル分の無料クレジット付きで提供する。",
+        "facts": [
+          "提供対象はData Breach Monitoring、MFA Bypass Monitoring、Non-Human Identity、Dark Web Monitoring、Dark Web Answersの5 APIである。",
+          "アカウントには毎月5米ドル分の無料APIクレジットが付き、クレジットカード不要で始められ、追加利用は従量課金となる。"
+        ],
+        "background": [
+          "インフォスティーラーは、有効なセッションCookieやローカル設定ファイル内のAPIキーを盗むことがある。",
+          "パスワード変更後も、同じ端末から盗まれたAPIキーやトークンは別のライフサイクルで有効な場合がある。"
+        ],
+        "explanation": [
+          "利用者はHTTPSでAPIを照会し、構造化結果を受け取る。自社アプリケーションが問い合わせ時期とエスカレーション対象を決める。",
+          "Dark Web Answersは引用付きの投稿ベース回答を返すが、侵害アカウント、Cookie、秘密情報の検索とは別に扱われる。"
+        ],
+        "implications": [
+          "セキュリティチームは、検証済みドメインで見つかったアカウント、Cookie、秘密情報、投稿をSIEMや調査キューへ送れる。",
+          "セッション失効や新規サインイン要求は、利用者のIDプロバイダーまたはアプリケーションで実施する。"
+        ],
+        "caveats": [
+          "メールアドレスの一致は組織自身のシステム侵害を立証せず、Cookieの有効期限も現在の再利用可能性を証明しない。",
+          "無料の5米ドル分がAPIごとにどの程度の照会量を許すかは本文で明らかでなく、結果は収集済みコンテンツとアカウント権限に依存する。"
+        ],
+        "nextChecks": [
+          "利用を判断するチームは、各APIのクレジット消費量、利用可能なソース、未マスク値と生ログへの権限条件を確認し、結果をID・アプリケーションログと照合した時点で対応対象を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "セキュリティチームは、検証済みドメインの露出結果を既存の調査キューへ送れますが、月5米ドル分の無料クレジットの消費条件を確認するまで自動対応の範囲を決められません。",
+        "currentReaction": "Webz.io はセルフサービスの5 APIと、毎月5米ドル分の無料クレジット、追加利用の従量課金を案内しています。",
+        "assessment": "妥当",
+        "assessmentComment": "盗難Cookie、侵害アカウント、非人間ID、投稿調査を別APIで既存の運用へ接続する提供内容と、無料枠の条件が具体的に示されているためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-11-30-from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "title": "スマートレンズとNFC包帯、身体に接する計測機器の異なる開発段階",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "sourceName": "TechCrunch",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "collectedAt": "2026-11-30T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "科学・医療",
+        "テクノロジー"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "general",
+      "top5Rank": null,
+      "summary": [
+        "Xpanceo と Grapheal は、目と皮膚に直接接する機器で計測・表示を行う別々の取り組みを示しました。Xpanceo は、表示、接続性、電力、健康モニタリングを統合したスマートコンタクトレンズを2027年初めに公開する計画です。Grapheal は、創傷の状態を包帯を開かずに読み取るスマート包帯を開発しています。",
+        "Xpanceo はAR表示、バイオセンシング、統合電力系を含む28以上の動作試作機を示しており、涙液のバイオマーカーを連続計測する技術も開発中です。一方Graphealのグラフェンベース包帯はNFCで動作し、pH、温度、感染の早期兆候を看護師または患者の端末へ伝える構想です。糖尿病性足潰瘍は治癒に6か月以上かかる場合があり、通常2日ごとの包帯交換では感染の進行をリアルタイムに把握できないという課題を同社は挙げます。",
+        "両社の機器は実用化の段階が異なります。Xpanceo は2027年後半の製造拡大、2028年のB2B実証、2029〜2030年のFDA・FCC申請準備を予定段階としており、統合レンズはまだ公開前です。Graphealについても、記事には臨床導入時期、規制状況、計測精度は示されていません。計測値が医療上の判断へどう接続されるかは、これらの条件が明らかになるまで確定しません。"
+      ],
+      "comment": "両社は「身体に近い」機器として並べられているが、機能と利用場面は異なる。Xpanceo は、レンズそのものを表示と生体情報計測を兼ねるコンピューティング・インターフェースにする構想で、既存のコンタクトレンズ利用者を初期市場候補に置く。計画上は、心拍数、水分量、疲労度の表示や、涙液のグルコース計測なども用途に含まれる。\n\nGraphealは創傷ケアで、包帯を剥がす前にpH、温度、感染兆候をNFCで読めるようにする。糖尿病・術後の創傷を対象に、看護師や患者が端末から状態を確認する仕組みであり、単にフィットネス情報を表示する機器とは異なる。どちらも実際の製品導入・規制承認前の段階を含むため、試作機の実演予定、B2B実証、FDA・FCC申請準備と、臨床での利用可能性を混同しないことが必要である。",
+      "articleDetail": {
+        "conclusion": "Xpanceoは統合スマートコンタクトレンズ、GraphealはNFC対応のグラフェンセンサー包帯を開発しており、身体に接する計測機器を別の用途と段階で進めている。",
+        "facts": [
+          "Xpanceoは、表示・接続性・電力・健康モニタリングを統合する試作機を2027年初めに公開する計画を示した。",
+          "Graphealは、pH、温度、感染の早期兆候を包帯を開かずに端末へ送るNFC操作のスマート包帯を提案している。"
+        ],
+        "background": [
+          "XpanceoはAR表示、バイオセンシング、統合電力系を含む28以上の動作試作機を示したとしている。",
+          "Graphealは2019年創業のグルノーブル発企業で、グラフェンベースのバイオセンサーを開発する。"
+        ],
+        "explanation": [
+          "Xpanceoはレンズ上の表示、無線電力、接続性、涙液中バイオマーカーの連続計測を一つの眼上インターフェースへ統合する。",
+          "Graphealの包帯は皮膚に接するセンサーで創傷の状態を計測し、NFCを通じて看護師または患者の端末へ記録・通信する。"
+        ],
+        "implications": [
+          "Xpanceoは既存のコンタクトレンズ利用者を初期市場候補とし、生体認証、ハンズフリー表示、健康指標の表示を用途として挙げる。",
+          "Graphealは糖尿病・術後の創傷の患者と看護師を対象に、感染の早期把握と遠隔監視を用途としている。"
+        ],
+        "caveats": [
+          "Xpanceoの統合レンズは公開予定の試作機であり、市販製品や規制承認を得たものとしては示されていない。",
+          "Graphealの臨床導入時期、規制状況、センサーの計測精度は記事に記載がない。"
+        ],
+        "nextChecks": [
+          "Xpanceoが2027年初めの統合試作機を公開し、製造拡大・B2B実証・FDAとFCCの申請準備の進捗を示す時点、ならびにGraphealが臨床導入と計測性能を公表する時点で、実用段階を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "コンタクトレンズ利用者、糖尿病・術後創傷の患者と看護師は、各機器の実演・臨床導入・規制承認が示されるまで、予定段階の機能を利用可能な医療機器として扱えません。",
+        "currentReaction": "Xpanceo と Grapheal はDubai Future Weekの場で、それぞれ統合レンズの公開計画と創傷状態を読む包帯の構想を説明しました。",
+        "assessment": "妥当",
+        "assessmentComment": "眼上インターフェースと創傷ケアという異なる対象で、計測の仕組み、用途、実証・規制の段階が具体的に示されているためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-11-30-whatever-you-do-with-ai-don-t-use-it-to-secretly-record-your-dates",
+      "title": "AIに託したデート会話の記録、本人の同意はどこにあったのか",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "sourceName": "TechCrunch",
+      "publishedAt": "2026-11-29T13:29:00-08:00",
+      "collectedAt": "2026-11-30T07:52:08+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー",
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "TechCrunchは、20代後半のヘッジファンドマネージャー「Kyle」がデート相手との会話を秘密裏に録音し、AIチャットボットに振り返りを求めていたという人物記事を紹介した。これは一個人の逸話であり、AI利用者一般の行動を示す調査結果ではない。",
+        "記事で説明された手順は、机に伏せたスマートフォンでGranolaに会話を録音・文字起こしさせ、その記録をAnthropicのClaudeへアップロードして「デート後の報告」を求めるものだった。KyleはまずHingeの写真改善にAIを使い、マッチ後に連絡が途絶える経験から会話の分析へ進んだとされる。",
+        "録音が行われたニューヨーク州は一方当事者の同意で録音できる州だと記事は説明する一方、相手の一人は無断録音を認めないと答えた。Kyleは後悔を述べ、10月にはHingeと他のMatch所有アプリで利用停止となったが、Hingeは理由を公表しておらず、AI利用だけが原因とは確認されていない。"
+      ],
+      "comment": "この事例でAIは会話を取得する装置ではなく、録音済みの文字起こしを入力として助言を返す後段にある。したがって、問題の起点は相手に知らせない録音と、その記録を外部サービスへ渡す行為にある。ニューヨーク州での録音の適法性に触れられているものの、法的な同意要件と、デート相手が記録・分析されることを受け入れるかは同じ問いではない。記事は個人の行動を扱っており、停止理由や記録の扱いの全容は公表されていない。",
+      "articleDetail": {
+        "conclusion": "無断録音の文字起こしをAIへ渡した一人の利用例で、録音の法的条件と相手の受容は分けて扱う必要がある。",
+        "facts": [
+          "Kyleはデート中、スマートフォンを伏せてGranolaで会話を録音し、その文字起こしをClaudeへ渡していたと紹介された。",
+          "記事は、ニューヨーク州では一方当事者の同意で録音できると説明しつつ、紹介された相手の一人が無断録音を否定したと伝えた。",
+          "Kyleは10月にHingeから利用停止となり、TinderとThe LeagueなどMatch所有アプリにも停止が及んだとされる。"
+        ],
+        "background": [
+          "KyleはHingeの写真改善にAIを使った後、デート後に連絡が途絶える経験を受け、会話をAIで分析する使い方へ移ったとされる。"
+        ],
+        "explanation": [
+          "Granolaによる録音と文字起こしの後、Claudeに記録をアップロードして助言を求めるため、AIの出力は取得済み会話の内容に依存する。"
+        ],
+        "implications": [
+          "録音された相手は、会話が保存されAIに渡ることを知らない場合でも対象となり、州法上の録音要件を満たすこととは別に影響を受ける。"
+        ],
+        "caveats": [
+          "紹介されているのは匿名の一人を巡る人物記事であり、AIを使うデート利用者全体の頻度や行動傾向を示すものではない。",
+          "Hingeは利用停止の理由を明らかにしておらず、記事もAI利用のみが原因だった可能性は低いとしている。"
+        ],
+        "nextChecks": [
+          "Hingeが利用停止の理由を公表するか、または当人が録音記録の保存・共有範囲を説明するかで、事実関係の範囲が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "デート相手は、会話が無断で録音・AI分析される場合に影響を受け、ニューヨーク州の一方当事者同意という条件だけでは受容の有無を決められない。",
+        "currentReaction": "確認時点で信頼できる反響件数は提示されていません。",
+        "assessment": "判断には早い",
+        "assessmentComment": "記事は匿名の一人の行動と複数の相手の反応を紹介したもので、利用停止理由も未公表のため、一般的なAI利用の広がりを測る材料には限界があります。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:52:08+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:52:08+09:00",
+        "httpStatus": 200,
+        "note": "一次記事の公開時刻と本文を確認"
+      }
+    },
+    {
+      "id": "2026-11-30-rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "title": "Rocket、資金調達中止後に12月末でサービス終了へ",
+      "sourceUrl": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "sourceName": "TechCrunch",
+      "publishedAt": "2026-11-29T07:36:00-08:00",
+      "collectedAt": "2026-11-30T07:52:08+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "インドのバイブコーディング企業Rocketは、12月31日にサービスを終了する。利用者にはコードとデータを期限までにダウンロードするよう通知し、新規プランの購入受付も停止した。RocketはLovableやReplitと競合する製品として展開していた。",
+        "Rocket側の説明では、共同創業者兼CEOのVishal Viraniが9月下旬に重い心疾患を発症し、復帰の時期が不明になった後、投資家が計画していた資金調達ラウンドを中止した。その時点で残存資金は「数か月分」にとどまり、次のプラットフォーム版を開発・投入し続けることはできなかったという。",
+        "同社は投資家との協議で外部機関を任命し、負債と残存資金を確認したうえで、記録保存、投資家の退出、清算を進めるとしている。残余資金は従業員へ配分する方針だが、金額や清算条件は未公表である。資金調達時の収益数値を巡る別報道について、Rocketは数値の不一致を否定している。"
+      ],
+      "comment": "終了は単なる製品の廃止ではなく、資金調達の中止と、CEOが次版開発を続けられないという同社説明を経て決まった。利用者にとって確定している実務上の期限は12月31日で、コードとデータを自ら退避しなければならない。一方、従業員への残余資金配分や投資家の退出は、任命された外部機関が負債と利用可能資金を確認してから進める段階にある。調達額や収益をめぐる報道にはRocketの反論もあり、清算の最終的な資金状況はまだ示されていない。",
+      "articleDetail": {
+        "conclusion": "Rocketは調達ラウンド中止後の残存資金が数か月分にとどまったとして、12月31日にサービスを終了し清算へ移る。",
+        "facts": [
+          "Rocketは利用者へ12月31日の終了を通知し、コードとデータをダウンロードするよう求めるとともに、新規プランの販売を止めた。",
+          "広報担当者は、予定した資金調達が中止された時点で、同社の残存資金は数か月分だったと説明した。",
+          "外部機関が負債と残存資金を確認し、記録保存、投資家の退出、清算を支援する体制を取る。"
+        ],
+        "background": [
+          "Rocketは2021年にDhiWiseとして創業し、2025年6月にベータ版のバイブコーディング製品へ転換した。"
+        ],
+        "explanation": [
+          "CEOの重い心疾患と復帰時期の不確実性を受けて投資家が調達を中止し、次版を開発する資金・体制を維持できないため、事業継続ではなく秩序ある終了を選んだという説明である。"
+        ],
+        "implications": [
+          "Rocketの利用者はサービス終了日の12月31日までに自分のコードとデータを退避する必要があり、従業員は清算後の残余資金配分の対象となる。"
+        ],
+        "caveats": [
+          "収益、マーケティング費、支払先に不一致があったとの報道に対し、Rocketは収益報告に不一致はないと反論している。",
+          "残余資金の額、負債の確定額、従業員と投資家への最終的な配分は明らかにされていない。"
+        ],
+        "nextChecks": [
+          "12月31日の停止時点でのデータ取得可否と、外部機関が確認した負債・残余資金および清算条件の公表があれば、利用者と関係者への影響範囲を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Rocketの利用者は、コードとデータを12月31日までに退避しなければサービス終了後に運用を続けられない。",
+        "currentReaction": "確認時点で信頼できる反響件数は提示されていません。",
+        "assessment": "妥当",
+        "assessmentComment": "終了日、利用者への退避要請、調達中止後の残存資金という具体的な条件が示されており、利用者・従業員・投資家に異なる手続きが発生する報道です。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:52:08+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:52:08+09:00",
+        "httpStatus": 200,
+        "note": "一次記事の本文と公開時刻を確認"
+      }
+    },
+    {
+      "id": "2026-11-30-openai-ai",
+      "title": "Astra 6.2とSol 6.2、トークン量から見えるコスト調整の仮説",
+      "sourceUrl": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+      "sourceName": "micjm / Bottomless",
+      "publishedAt": "2026-11-26T06:00:00.000Z",
+      "collectedAt": "2026-11-30T07:52:08+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Bottomlessは、OpenAIのAstra 6.2とSol 6.2が、前世代や競合と比べてコスト節約向けに調整された可能性があると分析した。根拠は、同じ対戦に出た競合モデルとの比較で、両モデルの1タスク当たりの出力トークン数と推論トークン数が減ったという観測である。これは分析者の仮説であり、OpenAIによる確定的な説明ではない。",
+        "分析では、出力トークン減少のp値はSolが0.0055、Astraが0.022、推論トークン減少はSolが0.00013、Astraが0.0064とされた。Astra 6とSol 6.1は通常の範囲だった一方、6.2世代は競合比で推論量が少ない外れ値になったという。横軸には競合比の支出額、縦軸にはAgent Duel leaderboardのEloを用いている。",
+        "この結果は、BottomlessのBattle system for real workでの相対比較を示すもので、すべての用途で性能が低下したことや、OpenAIが実際にどの設定を変更したかを直接立証するものではない。価格、内部のトークン配分、調整目的についてOpenAIの説明は記事内で示されていない。"
+      ],
+      "comment": "分析の中心はベンチマークの点数だけではなく、競合と同じ対戦で比較したときの推論トークン数と出力トークン数である。Astra 6.2とSol 6.2で両方が減ったという統計結果から、分析者はコスト調整を推測している。しかしp値は観測差の統計的な扱いを示す値であり、変更の主体・目的や、個別の実運用タスクでの性能を明らかにするものではない。したがって「性能よりコストを優先した」はOpenAIの発表ではなく、限定された比較データに対するBottomlessの解釈として扱う必要がある。",
+      "articleDetail": {
+        "conclusion": "BottomlessはAstra 6.2とSol 6.2の推論・出力トークン減少からコスト調整の可能性を指摘したが、OpenAIの確定説明ではない。",
+        "facts": [
+          "Astra 6.2とSol 6.2は、同じ対戦に出た競合との比較で1タスク当たりの出力・推論トークン数が減少したと報告された。",
+          "出力トークン減少のp値はSolが0.0055、Astraが0.022、推論トークン減少はSolが0.00013、Astraが0.0064とされた。",
+          "分析者はAstra 6とSol 6.1を通常の範囲、6.2世代を推論量の外れ値として図示した。"
+        ],
+        "background": [
+          "分析の図は、Battle system for real workでの競合比の支出額を横軸、Agent Duel leaderboardのEloを縦軸に置く。"
+        ],
+        "explanation": [
+          "同一対戦に現れたモデルを比較してトークン量の相対差を測り、前世代より少ない推論・出力で応答する変化をコスト調整の兆候として解釈している。"
+        ],
+        "implications": [
+          "この対戦環境でAstra 6.2またはSol 6.2を比較する利用者は、Eloだけでなくタスク当たりの推論・出力量の変化も同時に見ることになる。"
+        ],
+        "caveats": [
+          "コスト削減目的という説明はBottomlessの推測であり、OpenAIが内部設定や調整理由を説明したものではない。",
+          "この分析は対戦環境での相対比較であり、すべての用途における性能低下や利用料金の変化を示してはいない。"
+        ],
+        "nextChecks": [
+          "OpenAIがAstra 6.2とSol 6.2の推論設定・価格・更新目的を公表するか、別の実運用評価で同じ傾向が再現されれば、この仮説の適用範囲を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Astra 6.2とSol 6.2の利用者は、OpenAIが推論設定や更新目的を公表するまで、対戦環境で観測されたトークン量の変化を確定事実としては扱えない。",
+        "currentReaction": "確認時点で信頼できる反響件数は提示されていません。",
+        "assessment": "評価が分かれる",
+        "assessmentComment": "トークン量の差とp値は具体的に提示されている一方、コスト調整の目的は分析者の解釈であり、OpenAI自身の説明や用途横断の性能測定は含まれていません。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:52:08+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:52:08+09:00",
+        "httpStatus": 200,
+        "note": "一次分析記事の表示日と本文を確認"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T22:06:00.000Z",
+        "reason": "一次資料のBottomless分析は2026年11月26日付で対象期間より前だが、補完巡回で11月29日に発見し、AIモデルの性能論として追加した。",
+        "currentNewsValue": "OpenAIの最新モデルがコスト削減のために性能を落とした可能性を示す分析であり、モデル選択の判断材料になる。"
+      }
+    },
+    {
+      "id": "2026-11-30-apple-12-7-app-store",
+      "title": "チリFNEがAppleを提訴、App Storeの流通・決済制限に是正要求",
+      "sourceUrl": "https://www.fne.gob.cl/wp-content/uploads/2026/11/Requerimiento_FNE_en_contra_de_Apple_Inc_vf.pdf",
+      "sourceName": "Fiscalía Nacional Económica (FNE)",
+      "publishedAt": "2026-11-27T00:00:00Z",
+      "collectedAt": "2026-11-30T07:52:08+09:00",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "テクノロジー",
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "チリ国家経済検察庁（FNE）はAppleを自由競争防衛裁判所（TDLC）へ提訴し、iOS上のアプリ配布とアプリ内有料デジタル商品の配布で支配的地位を濫用したと主張した。FNEの公式説明では、対象行為は少なくとも2019年から続いているとされる。これは違反の確定ではなく、当局が裁判所に判断を求めた段階である。",
+        "FNEは9万2378 UTA、問題とする期間の関連製品・サービス売上の30%に当たる罰金を請求し、同庁は8000万ドル超と説明している。訴状は、Appleがサイドローディングと第三者ストアを妨げ、アプリ内の有料デジタル商品にIn-App Purchase（IAP）を使わせ、アプリ内から代替決済や低価格の案内へ誘導することも禁じていると述べる。",
+        "FNEが求める救済は、iOSでの第三者アプリストアとサイドローディング、アプリ内の代替課金、外部決済・価格への案内を許容させることを含む。これらが実際に適用されるのはTDLCが請求を認めた場合であり、違反認定、最終罰金、救済措置、Appleの裁判上の反論はいずれも未決定である。"
+      ],
+      "comment": "FNEの訴状は、アプリの取得経路とアプリ内の有料デジタル商品の決済経路を連動したものとして扱う。アプリをApp Storeに限定し、IAPの利用と代替決済への案内禁止を組み合わせることで、開発者とiPhone利用者に代替手段がないというのが当局の構図である。請求額は9万2378 UTAで、FNEは関連売上の30%かつ8000万ドル超と説明する。ただし、これはFNEが求めた額であり、罰金やサイドローディング許可がすでに決まったわけではない。",
+      "articleDetail": {
+        "conclusion": "FNEはAppleのiOS流通・決済制限を競争法違反として提訴し、8000万ドル超相当の罰金と制度変更をTDLCに求めた段階にある。",
+        "facts": [
+          "FNEはAppleを、少なくとも2019年以降のiOSのアプリ配布とアプリ内有料デジタル商品配布における支配的地位の濫用としてTDLCへ提訴した。",
+          "請求した罰金は9万2378 UTAで、FNEは対象期間の関連売上の30%、8000万ドル超に相当すると説明している。",
+          "FNEはサイドローディング、第三者アプリストア、代替課金、代替決済・価格への案内を認める救済を要求した。"
+        ],
+        "background": [
+          "FNEは、iOSではApp Storeがアプリの取得を仲介し、アプリ内有料デジタル商品の購入ではIAPが使われる構造を調査対象としている。"
+        ],
+        "explanation": [
+          "訴状は、ブラウザー経由のアプリ・代替ストアの取得を妨げること、IAPを必須にすること、外部決済への案内を禁じることが連続して選択肢を制限すると主張する。"
+        ],
+        "implications": [
+          "チリのiPhone利用者とiOS開発者は、TDLCがFNEの是正請求を認めた場合に、アプリの入手経路とアプリ内デジタル商品の支払経路が変わり得る。"
+        ],
+        "caveats": [
+          "FNEの文書は提訴と救済請求を示すもので、TDLCによる違反認定、罰金額、措置命令は確定していない。",
+          "Appleが裁判手続きでどの主張を行うかは、このFNEの訴状自体には記載されていない。"
+        ],
+        "nextChecks": [
+          "TDLCがAppleの違反の有無、9万2378 UTAの罰金請求、サイドローディング・代替決済を含む救済措置をどう判断するかで、制度変更の有無が確定する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "チリのiPhone利用者とiOS開発者は、TDLCがFNEの救済請求を認める場合に限り、App Store外の流通や代替決済を利用できる。",
+        "currentReaction": "確認時点で信頼できる反響件数は提示されていません。",
+        "assessment": "妥当",
+        "assessmentComment": "FNEは請求額と具体的な是正措置を示している一方、これは裁判所への提訴段階であり、Appleへの制裁や制度変更が実施された事実ではありません。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "metrics": {
+        "socialMetricsCheckedAt": "2026-11-30T07:52:08+09:00"
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T07:52:08+09:00",
+        "httpStatus": 200,
+        "note": "FNEの一次訴状と公式掲載日の表示を確認"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T06:00:00Z",
+        "reason": "FNEの提訴は2026年11月27日に報じられ対象期間より前だが、GIGAZINE経由で11月29日に発見し、国内で関心の高い規制動向として追加した。",
+        "currentNewsValue": "チリ当局がAppleに最大8000万ドルの罰金とApp Storeの全面的な見直しを求めた提訴であり、各国の規制動向と直結する。"
+      }
+    },
+    {
+      "id": "2026-11-30-cacti-4http2shell-rce",
+      "title": "Cactiのゲスト経由RCE、修正はブランチにあるが正式版は未公開",
+      "sourceUrl": "https://github.com/Cacti/cacti/security/advisories/GHSA-5x85-g4vc-gq53",
+      "sourceName": "Cacti",
+      "publishedAt": "2026-11-29T00:32:00.000Z",
+      "collectedAt": "2026-11-29T00:32:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "work",
+      "top5Rank": null,
+      "followUp": {
+        "type": "substantive-update",
+        "previousArticleId": "2026-11-28-cacti-zero-day",
+        "originalEditionDate": "2026-11-28",
+        "checkedAt": "2026-11-29T00:32:00.000Z",
+        "developments": [
+          "Cactiは11月28日に1.2.31向け修正コミット8910e2aをブランチへマージしたが、正式な固定版は未公開である。",
+          "OstorlabはwatchTowrが11月27日にセンサーで悪用を捕捉したと報じた。"
+        ]
+      },
+      "relatedArticleIds": [
+        "2026-11-28-cacti-zero-day"
+      ],
+      "summary": [
+        "Cactiは、プロファイル設定の入力検証不備をグラフプレビューのSQL実行へ到達させる脆弱性をGHSA-5x85-g4vc-gq53で公開しました。11月28日版で取り上げたゼロデイの続報で、guest accessが有効なCacti 1.2.31では、公開された4HTTP2SHELLチェーンが認証なしのコマンド実行につながります。watchTowrは11月27日にセンサーで悪用を捕捉したとされます。",
+        "公式アドバイザリは、通常ユーザーによるスタックドSQL注入からアプリDB全体の読み書き、管理者化、管理機能を経たRCEに至る構造を示し、CVSS 8.8を付けています。公開チェーンでは、ゲストが数値であるべきグラフ設定へ値を保存し、後にLIMIT句で使わせ、リアルタイムグラフ処理へ進みます。対象条件はCacti 1.2.31、ゲスト有効、リアルタイムグラフ、書込み可能なキャッシュ、有効なグラフ、到達可能なWeb UIです。",
+        "修正は11月28日に1.2.31ブランチへコミット8910e2aとしてマージされ、1.2.xとdevelopにも反映されましたが、11月29日時点で固定版リリースはありません。GHSAはCVEを「No known CVE」としており、1.2.31より前の影響範囲も確定していません。悪用について被害組織、キャンペーン、IOCは公表されていません。"
+      ],
+      "comment": "これは単一の入力不備だけでなく、保存された設定値を別の処理がSQLとして再利用する二次段階の構造と、ゲストセッション、リアルタイムグラフ処理が連結した問題です。公式GHSAは通常ユーザー権限での影響を説明しますが、4HTTP2SHELLの公開チェーンはゲストが有効な配置で始まるため、導入設定が到達条件になります。\n\n修正コミットがブランチに入ったことと、一般に配布されるリリースが修正済みであることも区別が必要です。11月29日時点の最新リリースは1.2.31のままで、tarballやパッケージは脆弱な状態です。公式にはCVE番号が未付与であり、CVEベースの資産管理だけではこの事案を同定できません。",
+      "articleDetail": {
+        "conclusion": "Cacti 1.2.31のゲスト経由4HTTP2SHELLは公開悪用が報告され、修正はブランチにある一方で正式な固定版は未公開である。",
+        "facts": [
+          "GHSA-5x85-g4vc-gq53は未検証プロファイル設定からグラフプレビューLIMIT句へ至るスタックドSQL注入を公開した。",
+          "Cactiは11月28日に1.2.31向け修正コミット8910e2aをマージし、1.2.32へ含める予定とした。"
+        ],
+        "background": [
+          "Ostorlabによれば、4HTTP2SHELLは11月26日に公開され、watchTowrは11月27日に能動的悪用を捕捉したと報じられた。"
+        ],
+        "explanation": [
+          "ゲストが数値設定へ保存した値が後でSQL LIMIT句に使われ、リアルタイムグラフ処理を通じてコマンド実行へ連結する。"
+        ],
+        "implications": [
+          "ゲスト有効、リアルタイムグラフと書込み可能キャッシュ、有効グラフ、到達可能なWeb UIを持つ1.2.31導入が条件に当たる。"
+        ],
+        "caveats": [
+          "公式GHSAはCVEを未採番とし、1.2.31以前の影響は確認されていない。悪用の被害組織やIOCも公開されていない。"
+        ],
+        "nextChecks": [
+          "Cactiが1.2.32を正式公開した時点で固定版への更新可否が変わる。CactiまたはwatchTowrが影響バージョン、悪用の指標、被害範囲を公表すれば、対象判断を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Cacti 1.2.31でゲストアカウントを有効にしている運用者は、正式な1.2.32が公開されるまで、ブランチ修正の適用可否とゲスト経由の到達条件を判断する必要があります。",
+        "currentReaction": "Cactiは2026年11月28日に修正を各開発ブランチへ反映しました。Ostorlabは11月29日時点で、固定版リリースは未公開であり、watchTowrが11月27日に悪用を捕捉したと報じています。",
+        "assessment": "妥当",
+        "assessmentComment": "ゲスト設定という明確な到達条件、公開悪用の報告、修正コミットと正式リリースの間の差が、Cacti導入の状態確認に直接関わるためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      }
+    },
+    {
+      "id": "2026-11-30-polinrider-circuitverse-followup",
+      "title": "未マージPRでも走ったPolinRider、CircuitVerseの40インストーラーを削除",
+      "sourceUrl": "https://techscurrent.com/2026/11/polinrider-github-pull-requests-ci-release-workflow/",
+      "sourceName": "TechsCurrent",
+      "publishedAt": "2026-11-27T07:15:07+00:00",
+      "collectedAt": "2026-11-29T22:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "11月27日に掲載したPolinRiderのGitHubローダー事案の続報として、CircuitVerse のデスクトップ向けリリースワークフローが、未マージの悪性プルリクエストのコミットを実行し、40個のインストーラーを生成していたことが報じられた。CircuitVerse はこれらのインストーラーを後に削除した。",
+        "悪性コミットは10月に3プロジェクトの公開PRへ入り、CircuitVerseではWindows、macOS、Linux向けビルドが走った。AsyncAPIではフォークPRのワークフローにメンテナー承認が必要で、承認がなかったため実行されなかった。AsyncAPIのブランチでは、悪性コミットが約30〜40分後にforce-pushで正常に見える変更へ置換された。",
+        "145件のマージ済みPRを確認した調査ではローダーは見つからなかったが、影響したCI実行や成果物すべての無害性を示すものではない。Open Food Factsでは4悪性コミットのCIログにアクセスできず、実行やシークレット流出は未確認である。記事は217件のPR削除を確認していない。"
+      ],
+      "comment": "今回の追加情報は、マージ前のPRを最終差分だけで確認しても、既に走った自動ワークフローを見落とし得ることを具体化している。悪性コードは node api.js を前置するビルドスクリプト、設定ファイルに追加した難読化JavaScript、VS Codeのフォルダー起動タスクなどに置かれたとされる。AsyncAPIでは承認が実行を止めた一方、CircuitVerseではリリース用ビルドが40成果物を作った。この差は、外部PRのコードを実行するトリガーと、成果物公開・資格情報への到達を同じ経路に置くかどうかで生じる。未確認の実行結果や流出を断定せず、削除された成果物と該当ランを個別に追う必要がある。",
+      "articleDetail": {
+        "conclusion": "PolinRiderを含む未マージPRのコミットがCircuitVerseのリリースCIで実行され、40インストーラーが生成・削除されたため、最終PR差分だけでは実行済みコードを評価できない。",
+        "facts": [
+          "10月に3つのオープンソースプロジェクトの公開PRへ入った悪性コミットが、CircuitVerseのデスクトップ向けリリースワークフローで実行され、40個のインストーラーが生成後に削除された。",
+          "CircuitVerseではWindows、macOS、Linux向けのビルドが走ったが、AsyncAPIではフォークPRワークフローに必要なメンテナー承認がなかったためCIは実行されなかった。",
+          "調査対象の145件のマージ済みPRにはローダーのコピーが見つからず、AsyncAPIの悪性コミットは約30〜40分でforce-pushにより置換された。"
+        ],
+        "background": [
+          "PolinRiderは認証情報窃取とリポジトリ経由の悪性コード拡散に関連付けられたマルウェアとして報じられ、影響PRはAsyncAPI、CircuitVerse、Open Food Factsを対象にした。"
+        ],
+        "explanation": [
+          "未マージでもPRブランチのコミットでCIが実行されれば、後からforce-pushで最終差分を置換しても、先行コミットのコードは既に実行され得る。コードはビルドコマンド、Jest／PostCSS設定、VS Codeタスクという異なる経路に隠された。"
+        ],
+        "implications": [
+          "CircuitVerseの成果物取得者と各プロジェクトのメンテナーは、外部PRコードを走らせたラン、そこから生成した成果物、リリース資格情報にアクセス可能なワークフローがあった場合に、対象ランごとの影響確認が必要になる。"
+        ],
+        "caveats": [
+          "Open Food Factsでは4件の悪性コミットにCI実行があったが、ログにアクセスできず、ペイロード実行やシークレット流出は確認されていない。145件のマージ済みPRにローダーがないことも、全成果物・実行環境の無害性を保証しない。"
+        ],
+        "nextChecks": [
+          "CircuitVerse、AsyncAPI、Open Food Factsの各プロジェクトが、該当CIランで実行された手順、削除した成果物の取得範囲、資格情報への到達有無を公開した時点で、影響範囲の判断を更新する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "CircuitVerseの成果物取得者と外部PRを受け付けるメンテナーは、未マージコードがリリースCIを実行した場合に調査対象となり、各プロジェクトが該当ランの実行範囲を公表した時点で運用判断が変わります。",
+        "currentReaction": "資料からは閲覧数やSNS上の反応値を確認できず、報道内容として扱います。",
+        "assessment": "判断には早い",
+        "assessmentComment": "40インストーラーの削除とCI実行は具体的に報じられていますが、Open Food Factsの実行結果や資格情報流出は未確認であり、被害範囲はプロジェクトごとに異なります。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [
+        "2026-11-27-polinrider-github-loader"
+      ],
+      "followUp": {
+        "type": "substantive-update",
+        "previousArticleId": "2026-11-27-polinrider-github-loader",
+        "originalEditionDate": "2026-11-27",
+        "checkedAt": "2026-11-29T22:00:00.000Z",
+        "developments": [
+          "CircuitVerseのリリースワークフローで未マージの悪性コミットが実行され、40インストーラーが生成後に削除された。",
+          "AsyncAPIの承認制ワークフローは実行を防いだ一方、最終差分から消えた悪性コミットが約30〜40分存在した。"
+        ]
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T22:00:00.000Z",
+        "reason": "2026-11-27公開の続報を、11月27日版のPolinRider記事に対する実質的な被害拡大情報として確認した。",
+        "currentNewsValue": "未マージPRのコードが実行された具体的なCI経路、40個の削除済み成果物、承認設定による実行可否の差が追加された。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-29T22:00:00.000Z",
+        "httpStatus": 200,
+        "note": "本文と記事メタデータの公開時刻を確認"
+      }
+    },
+    {
+      "id": "2026-11-30-erlang-otp-cve-2026-124286",
+      "title": "Erlang/OTPのTLS 1.2認証迂回、クライアント側を修正版へ",
+      "sourceUrl": "https://github.com/erlang/otp/security/advisories/GHSA-7mff-v332-665j",
+      "sourceName": "Erlang/OTP",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "collectedAt": "2026-11-29T00:00:00.000Z",
+      "editionDate": "2026-11-30",
+      "categories": [
+        "セキュリティ"
+      ],
+      "channels": [
+        "other"
+      ],
+      "frame": "work",
+      "top5Rank": null,
+      "lateInclusion": {
+        "discoveredAt": "2026-11-29T00:00:00.000Z",
+        "reason": "一次資料で影響を受ける版、修正版、TLS 1.2の条件を確認して採用した。",
+        "currentNewsValue": "完全なサーバー認証を設定したTLSクライアントで成立し得る認証迂回である。"
+      },
+      "summary": [
+        "Erlang/OTPはCVE-2026-124286をCVSS 9.1のCriticalとして公開しました。TLS 1.2クライアントが、悪意あるサーバーから証明書なしで送られる未署名のServerKeyExchangeを受けてもハンドシェイクを完了するため、中間者がTLSサーバーになりすませます。",
+        "影響するのはOTP 17.0以上で、TLS 1.2とECDHE_RSAなどの影響する鍵交換を提示するクライアントです。verify_peer、CA証明書、SNIを設定した完全認証の構成でも、攻撃者は暗号スイートを選び、通信の読取りや改変に至れます。修正版はOTP 29.0.3、28.5.0.9、27.3.4.14で、ssl単体では11.7.3、11.6.0.8、11.2.12.10です。",
+        "TLS 1.3接続、ServerKeyExchangeを使わないRSA key transport、ECDH_RSA、ECDH_ECDSAは影響を受けず、サーバー側も対象外です。公式アドバイザリには悪用事例は記載されていません。TLS 1.2を必要とする接続先がある場合、TLS 1.3だけへの制限が可能かどうかは、その接続先とアプリケーション依存関係により異なります。"
+      ],
+      "comment": "問題は証明書検証を有効にしているかだけではなく、TLS 1.2のハンドシェイクで証明書が欠けた状態をどう扱うかにあります。影響する鍵交換を提案するクライアントでは、MITMが暗号スイートを選べるため、実サーバーの証明書鍵種別にかかわらず認証済み接続のように完了します。\n\n公式の修正版はOTP系統ごとに異なり、OTP-29とOTP-27にはアドバイザリ前に別シナリオ向けのhardeningとして修正が入っていた一方、OTP-28には含まれていなかったと説明されています。TLS 1.3は影響外ですが、TLS 1.2を残す構成では提示する鍵交換と修正版への更新状況が対象判断になります。",
+      "articleDetail": {
+        "conclusion": "Erlang/OTPのTLS 1.2クライアントはCVE-2026-124286によりサーバー証明書なしのハンドシェイクを受理し得るため、影響版は修正版へ更新する必要がある。",
+        "facts": [
+          "GHSA-7mff-v332-665jは11月24日に公開され、CVE-2026-124286をCVSS 9.1とした。",
+          "OTP 17.0以上が影響し、29.0.3、28.5.0.9、27.3.4.14が修正版である。"
+        ],
+        "background": [
+          "OTP-29とOTP-27には別シナリオ向けhardeningとして事前に修正が入ったが、OTP-28トラックには含まれなかった。"
+        ],
+        "explanation": [
+          "証明書なし・未署名ServerKeyExchangeをTLS 1.2クライアントが受理し、攻撃者が選んだ影響する鍵交換でハンドシェイクが完了する。"
+        ],
+        "implications": [
+          "影響するTLS 1.2クライアントはMITMに通信を読取り・改変され得る。サーバー、TLS 1.3、指定された鍵交換を使わない接続は影響外である。"
+        ],
+        "caveats": [
+          "公式アドバイザリは悪用事例を記載していない。静的RSAのみへの制限はforward secrecyを失い、多くのサーバーで接続失敗の可能性がある。"
+        ],
+        "nextChecks": [
+          "各クライアントのOTP/ssl版、TLS 1.2の利用、提示鍵交換を確認し、修正版への更新またはTLS 1.3限定の可否が確定すれば対象判断を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Erlang/OTPのTLSクライアントを運用する組織は、TLS 1.2と影響する鍵交換を提示する接続で、29.0.3、28.5.0.9、27.3.4.14などの修正版へ更新できるかを判断する必要があります。",
+        "currentReaction": "Erlang/OTPは2026年11月24日に公式アドバイザリを公開し、CVE-2026-124286をCritical、CVSS 9.1と分類しました。TLS 1.3は影響を受けないと説明しています。",
+        "assessment": "妥当",
+        "assessmentComment": "完全なサーバー認証設定でも影響し得るクライアント側の認証迂回であり、影響版と固定版が公式に明記されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-11-30T00:00:00.000Z"
+      }
+    }
+  ]
+}
