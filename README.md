@@ -1,8 +1,8 @@
 # Daily News Digest
 
-個人的に関心のある分野のニュースを毎日まとめて確認するために作った、日本語ニュースダイジェストです。自分の端末から読みやすいよう、Astro製の静的サイトとRSSとして公開しています。
+個人的に関心のある分野のニュースをまとめて確認するために作った、日本語ニュースダイジェストです。2026年12月からは毎週金曜に前7日分をまとめる週次発行に移行しました。自分の端末から読みやすいよう、Astro製の静的サイトとRSSとして公開しています。
 
-これは一般向けの網羅的なニュース媒体ではなく、個人の関心と選定基準に基づく情報収集・整理ツールです。速報性や完全性を目的とせず、掲載内容は独自の要約と解説です。事実関係や最新情報はリンク先の原文・公式情報を確認してください。日次データには、URL、公開日、権利条件を確認した実在ニュースだけを登録します。
+これは一般向けの網羅的なニュース媒体ではなく、個人の関心と選定基準に基づく情報収集・整理ツールです。速報性や完全性を目的とせず、掲載内容は独自の要約と解説です。事実関係や最新情報はリンク先の原文・公式情報を確認してください。版データには、URL、公開日、権利条件を確認した実在ニュースだけを登録します。
 
 記事はブラウザー内のお気に入りに保存できます。登録すると記事データから自動構成した深掘りビューを表示します。外部AI APIは使用せず、お気に入り情報も外部へ送信しません。
 
@@ -34,19 +34,19 @@ npm run dev
 
 開発サーバーは通常 `http://localhost:4321` で起動します。
 
-## 毎日の手動更新
+## 週次版の手動更新
 
-1. Hacker News、はてなブックマーク、Reddit、4chan、Lobsters、Togetter、TikTok、YouTube、Instagram Reels、ニコニコ、Bluesky、Mastodon、GIGAZINE、一般報道・一次情報から並行して候補を集める。
+1. 対象期間（前7日分）について、Hacker News、はてなブックマーク、Reddit、4chan、Lobsters、Togetter、TikTok、YouTube、Instagram Reels、ニコニコ、Bluesky、Mastodon、GIGAZINE、一般報道・一次情報から並行して候補を集める。
 2. `docs/selection-policy.md` の件数目安、分野上限、媒体上限を確認し、一般ニュースを30件前後（通常25〜35件程度）とTop 5、必要なVCF専門枠を選ぶ。件数合わせの水増しや機械的な削除は行わない。
 3. `data/daily/YYYY-MM-DD.json` を既存ファイルからではなく、検証済みの収集結果を基に作成する。
 4. すべてのURLが記事個別ページであることを確認し、確認結果を `urlCheck` に記録する。
-5. 結論・主要事実・適用範囲が分かる3段落・240文字以上の概要、300文字以上の解説、構造化した詳細欄、独自見出し、引用・画像の権利情報を記録し、日次の権利確認項目を完了する。過去の方針v1データはアーカイブとして維持する。
-6. `npm run media:script -- --date YYYY-MM-DD --audit-only` で内容確認用の台本を生成し、別サブエージェントが記事と台本を独立編集レビューする。レビューは1回だけで、指摘は主担当が修正・削除・差し替えする。
+5. 結論・主要事実・適用範囲が分かる3段落・240文字以上の概要、300文字以上の解説、構造化した詳細欄、独自見出し、引用・画像の権利情報を記録し、版ごとの権利確認項目を完了する。過去の方針v1データはアーカイブとして維持する。
+6. `npm run media:script -- --date YYYY-MM-DD --audit-only` で内容確認用の台本を生成し、公開前チェック（Stage C）で意味監査を行う。指摘は主担当が修正・削除・差し替えする。
 7. 指摘反映後の機械検査が通ったら `npm run media:script -- --date YYYY-MM-DD`、`npm run media:voicevox -- --date YYYY-MM-DD`、`npm run media:render -- --date YYYY-MM-DD` を実行し、完成音声を検証する。
 8. `npm run validate:data`、`npm test`、`npm run build` を実行する。
 9. 音声をReleaseへ配置し、公開メディア情報を更新してからmainへ反映する。CI成功後にPagesが公開される。
 
-不正なデータではビルドが失敗します。生成失敗時に前日のデータを当日分としてコピーしないでください。
+不正なデータではビルドが失敗します。生成失敗時に前回版のデータを今回分としてコピーしないでください。
 
 ## データ仕様
 
@@ -100,7 +100,7 @@ Repository Settings → Pages → SourceをGitHub Actionsに設定してくだ�
 
 ## 自動化方針
 
-毎朝8時（Asia/Tokyo）の更新は、Mac上のCodexローカル定期実行で行います。公開可能な完全指示は [automation/daily-news-digest.prompt.md](automation/daily-news-digest.prompt.md)、運用方法と公開・非公開の境界は [docs/automation-operations.md](docs/automation-operations.md) を正本とします。
+毎週金曜7時（Asia/Tokyo）の更新は、VM上のCodexで生成し、公開前チェックを経て公開します。公開可能な完全指示は [automation/daily-news-digest.prompt.md](automation/daily-news-digest.prompt.md)、運用方法と公開・非公開の境界は [docs/automation-operations.md](docs/automation-operations.md) を正本とします。
 
 端末の絶対パス、自動化ID、対象Chat ID、GitHub認証情報、Cookie、ローカル実行履歴はPublicリポジトリへ保存しません。これらはGit管理外の `private-data/` に保持します。構成上の制約と採用理由は [docs/architecture.md](docs/architecture.md) を参照してください。
 

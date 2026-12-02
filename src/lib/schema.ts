@@ -457,8 +457,11 @@ export const editionSchema = z.object({
       }
     }
     if (edition.date >= '2026-11-04') {
+      // 対象期間は日次版（〜2026-12-02版）が前日07:00〜当日07:00、
+      // 週次版（2026-12-04版以降・毎週金曜発行）が前7日分（7日前07:00〜当日07:00）。
+      const windowDays = edition.date >= '2026-12-04' ? 7 : 1;
       const windowStart = new Date(`${edition.date}T07:00:00+09:00`);
-      windowStart.setUTCDate(windowStart.getUTCDate() - 1);
+      windowStart.setUTCDate(windowStart.getUTCDate() - windowDays);
       if (new Date(article.publishedAt) < windowStart && !article.lateInclusion) {
         ctx.addIssue({ code: 'custom', path: ['articles', index, 'lateInclusion'], message: '対象期間より前の記事を遅れて採用する場合は、発見時刻、遅れた理由、現在のニュース価値を記録してください' });
       }

@@ -6,11 +6,11 @@ AIと一般脆弱性の監視は、重要な候補を発見し損ねないため
 
 VCF、vSphere、ESXi、vCenter、vSAN、NSX、HCX、VCF Operations、VCF Automation、Tanzu／VKS、vDefend、Security Services Platform、Avi Load Balancer、VCSPは仕事上の専門監視枠とする。一般ニュース件数、分野比率、Top 5へ混ぜず、重要な新情報だけを0〜5件掲載する。
 
-## 日次巡回記録
+## 週次版の巡回記録
 
-本文作成より先に `npm run candidates:collect -- --date YYYY-MM-DD` で公開フィードの候補台帳を作り、失敗したフィード、必須巡回先、前日版の続報候補を補完してから一般発見を行う。候補にはURL、公開日時、出来事、一次資料、話題性、重複先、暫定採否を残し、高重要度候補を未分類のまま本文作成へ進めない。一般発見は不足分を埋める一巡にとどめ、同じ検索の言い換えを繰り返さない。
+本文作成より先に、Stage 0 で `scripts/collect-evidence-bundle.ts --date YYYY-MM-DD --window-days 7` を実行して対象期間（前7日分）の evidence bundle を作り、失敗したフィード、必須巡回先、前回版の続報候補を補完してから一般発見を行う。候補にはURL、公開日時、出来事、一次資料、話題性、重複先、暫定採否を残し、高重要度候補を未分類のまま本文作成へ進めない。一般発見は不足分を埋める一巡にとどめ、同じ検索の言い換えを繰り返さない。日々の先行確認は仕事・VCFウォッチ（毎日）が担い、その findings 台帳も bundle へ取り込む。
 
-2026年10月30日版以降は、`config/monitoring-sources.json` の `requiredDaily: true` の全項目について、日次JSONの `monitoringReview.entries` に次を記録する。
+2026年10月30日版以降は、`config/monitoring-sources.json` の `requiredDaily: true` の全項目について、版JSONの `monitoringReview.entries` に次を記録する（項目名の `requiredDaily` は設定ファイル上の既存名称で、週次版でも各版で必須巡回という意味で使う）。
 
 - `sourceId`: 設定ファイルのID
 - `status`: `checked`、`restricted`、`failed`
@@ -20,7 +20,7 @@ VCF、vSphere、ESXi、vCenter、vSAN、NSX、HCX、VCF Operations、VCF Automat
 
 ログイン要求、地域制限、robots制限、削除、障害は回避しない。`restricted` または `failed` とし、代替の公式資料や信頼できる公開情報を `evidenceUrls` と `note` に残す。確認不能を `checked` と記録してはいけない。
 
-巡回で重要候補を発見した場合は `monitoringReview.findings` に記録し、`included`、`deferred`、`not-relevant` のいずれかと理由を付ける。重大または高重要度の脆弱性、悪用確認、パッチ撤回、データ損失、停止推奨、互換性喪失を、単に一般ニュースの件数上限を理由として `deferred` にしてはいけない。VCF関連なら専門枠で扱う。
+巡回で重要候補を発見した場合は `monitoringReview.findings` に記録し、`included`、`deferred`、`not-relevant` のいずれかと理由を付ける。重大または高重要度の脆弱性、悪用確認、パッチ撤回、データ損失、停止推奨、互換性喪失を、単に一般ニュースの件数上限を理由として `deferred` にしてはいけない。VCF関連なら専門枠で扱う。週次版では、脆弱性のうち重大でないもの（KEV掲載／悪用確認済み／CVSS Critical級／VMSA Critical／広く使われている製品で影響が大きいもの、のいずれにも当たらないもの）は、週次版の選定ルールとして落としてよいが、その場合も評価して落とした記録をここに残す。
 
 一般ニュースが25件未満の場合は、`selectionShortfallReason` を書く前に候補台帳と `findings` を照合する。高重要度の未分類候補、一次資料を取得できる候補、見落とした候補が残っている状態は不足理由として認めない。
 

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseFindings } from '../scripts/collect-evidence-bundle';
+import { findingsDates, parseFindings } from '../scripts/collect-evidence-bundle';
 
 describe('collect-evidence-bundle parseFindings', () => {
   const markdown = [
@@ -26,5 +26,23 @@ describe('collect-evidence-bundle parseFindings', () => {
 
   it('対象日がなければ空配列を返す', () => {
     expect(parseFindings(markdown, ['2026-11-30'])).toEqual([]);
+  });
+});
+
+describe('collect-evidence-bundle findingsDates', () => {
+  it('週次版は版の日付を末日とする7日分を返す', () => {
+    expect(findingsDates('2026-12-11', 7)).toEqual([
+      '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08',
+      '2026-12-09', '2026-12-10', '2026-12-11',
+    ]);
+  });
+
+  it('月をまたいでも日付が連続する', () => {
+    expect(findingsDates('2027-01-01', 7)[0]).toBe('2026-12-26');
+    expect(findingsDates('2027-01-01', 7)).toHaveLength(7);
+  });
+
+  it('1日分では版の日付だけを返す', () => {
+    expect(findingsDates('2026-12-11', 1)).toEqual(['2026-12-11']);
   });
 });

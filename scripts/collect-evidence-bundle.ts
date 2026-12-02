@@ -10,7 +10,10 @@
 //     [--monitoring config/monitoring-sources.json] \
 //     [--feeds config/candidate-feeds.json] \
 //     [--findings <findings.md へのパス>] \
-//     [--out generated/candidates] [--excerpt-chars 8000] [--max-candidates 40]
+//     [--out generated/candidates] [--excerpt-chars 8000] [--max-candidates 40] \
+//     [--window-days 7]
+//   対象期間は版の当日07:00（JST）までの --window-days 日分（週次版は7日が既定）。
+//   findings は版の日付を末日とする window-days 日分の日付セクションを取り込む。
 //
 // 出力（<out>/<date>.evidence/ 配下）:
 //   summary.json     巡回サマリ（経路別 status / 実測 checkedAt / 新規件数、restricted 一覧、枠別候補件数）
@@ -31,6 +34,7 @@ type Options = {
   outDir: string;
   excerptChars: number;
   maxCandidates: number;
+  windowDays: number;
 };
 
 type MonitoringSource = { id: string; area: string; label: string; requiredDaily?: boolean; urls: string[] };
@@ -193,11 +197,23 @@ function parseArgs(argv: string[]): Options {
     outDir: get('--out') ?? 'generated/candidates',
     excerptChars: Number(get('--excerpt-chars') ?? '8000'),
     maxCandidates: Number(get('--max-candidates') ?? '40'),
+    windowDays: Number(get('--window-days') ?? '7'),
   };
 }
 
+// 版の日付（JST）を末日として、windowDays 日分の日付（昇順）を返す。
+// 週次版（windowDays=7）では「前回版の翌日〜木曜＋金曜朝」に対応する7日分になる。
+export function findingsDates(date: string, windowDays: number): string[] {
+  const [year, month, day] = date.split('-').map(Number);
+  const dates: string[] = [];
+  for (let offset = windowDays - 1; offset >= 0; offset -= 1) {
+    dates.push(new Date(Date.UTC(year, month - 1, day - offset)).toISOString().slice(0, 10));
+  }
+  return dates;
+}
+
 // 仕事・VCFウォッチ findings 台帳（## YYYY-MM-DD（朝|夕）見出し＋箇条書き）から、
-// 版の日付と前日のセクションを取り込む。
+// 指定した日付のセクションを取り込む。
 export function parseFindings(markdown: string, dates: string[]): Array<{ section: string; slot: string; title: string; url: string | null }> {
   const entries: Array<{ section: string; slot: string; title: string; url: string | null }> = [];
   let current: string | null = null;
@@ -220,9 +236,12 @@ export function parseFindings(markdown: string, dates: string[]): Array<{ sectio
 
 async function main(): Promise<void> {
   const options = parseArgs(process.argv.slice(2));
+  if (!Number.isInteger(options.windowDays) || options.windowDays < 1 || options.windowDays > 31) {
+    throw new Error('--window-days は 1〜31 の整数で指定してください');
+  }
   const end = new Date(`${options.date}T07:00:00+09:00`);
   const start = new Date(end);
-  start.setUTCDate(start.getUTCDate() - 1);
+  start.setUTCDate(start.getUTCDate() - options.windowDays);
   const bundleDir = resolve(options.outDir, `${options.date}.evidence`);
   const excerptsDir = resolve(bundleDir, 'excerpts');
   await mkdir(excerptsDir, { recursive: true });
@@ -327,12 +346,12 @@ async function main(): Promise<void> {
   let findings: Array<{ section: string; slot: string; title: string; url: string | null }> = [];
   if (options.findingsPath) {
     const markdown = await readFile(resolve(options.findingsPath), 'utf8');
-    const [year, month, day] = options.date.split('-').map(Number);
-    const previousDate = new Date(Date.UTC(year, month - 1, day - 1)).toISOString().slice(0, 10);
-    findings = parseFindings(markdown, [options.date, previousDate]);
+    const dates = findingsDates(options.date, options.windowDays);
+    findings = parseFindings(markdown, dates);
     await writeFile(resolve(bundleDir, 'findings.json'), `${JSON.stringify({
       source: 'work-watch-findings', importedAt: new Date().toISOString(),
-      coverageNote: 'slot=夕 のエントリは前日夕方ウォッチ時点までの仕事枠カバー分。夕方以降の差分は monitoring/feeds の巡回結果が担う。',
+      coverageDates: dates,
+      coverageNote: `対象期間（${dates[0]}〜${dates[dates.length - 1]}）の仕事・VCFウォッチ findings を取り込んだ。生成当日の朝ウォッチ分など取り込み時点で台帳にない差分は monitoring/feeds の巡回結果が担う。既公開版と重なる項目は選定工程で重複排除する。`,
       entries: findings,
     }, null, 2)}\n`);
   }
