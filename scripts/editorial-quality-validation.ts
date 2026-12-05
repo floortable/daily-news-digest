@@ -68,6 +68,13 @@ function plainEnding(sentence: string): boolean {
   return /(?:だ|である|だった|であった|する|した|している|していた|しない|される|された|なる|なった|ない|いる|いた|べき|必要|可能|不明|困難|重要|対象|状況|予定|見込み|見通し)$/u.test(trimmed);
 }
 
+export function collectReactionStyleErrors(article: Pick<Edition['articles'][number], 'id' | 'attentionAnalysis'>, date: string): string[] {
+  if (date < EDITORIAL_QUALITY_ENFORCEMENT_DATE || !article.attentionAnalysis.currentReaction) return [];
+  const sentences = article.attentionAnalysis.currentReaction.match(/[^。！？!?]+[。！？!?]?/gu) ?? [];
+  return sentences.filter((sentence) => !/(?:です|ます|でした|ました|ません|ましょう|ください|ございます)[。！？!?]*$/u.test(sentence.trim()))
+    .map((sentence) => `${date}: 記事 ${article.id} の attentionAnalysis.currentReaction に敬体でない文末があります: ${sentence.trim()}`);
+}
+
 export function collectNarrationStyleErrors(edition: Edition): string[] {
   if (edition.date < EDITORIAL_QUALITY_ENFORCEMENT_DATE) return [];
   const errors: string[] = [];

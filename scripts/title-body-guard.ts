@@ -4,6 +4,8 @@
  */
 import { collectArticleQualityErrors, collectWritingLengthErrors } from '../src/lib/writing-validation';
 import { articleSchema } from '../src/lib/schema';
+import { collectAnchorContentErrors } from '../src/lib/anchor-validation';
+import { collectReactionStyleErrors } from './editorial-quality-validation';
 
 export interface GuardArticle {
   id: string;
@@ -134,7 +136,7 @@ export function collectTitleBodyErrors(edition: GuardEdition): string[] {
 }
 
 /** 記事完成時の単体ゲートに、記事だけで判定できる版の字数規則を加える。 */
-export function collectSingleArticleGateErrors(article: GuardArticle, editionDate: string): string[] {
+export function collectSingleArticleGateErrors(article: GuardArticle, editionDate: string, anchor?: unknown): string[] {
   const schemaResult = articleSchema.safeParse(article);
   const schemaErrors = schemaResult.success ? [] : schemaResult.error.issues.map((issue) => {
     const path = issue.path.length ? issue.path.map((segment) => typeof segment === 'number' ? `[${segment}]` : segment).join('.').replace(/\.\[/g, '[') : '(root)';
@@ -144,7 +146,17 @@ export function collectSingleArticleGateErrors(article: GuardArticle, editionDat
     .map((error) => `${editionDate}: 記事 ${article.id} の ${error.field}: ${error.message}`);
   const qualityErrors = collectArticleQualityErrors(article, editionDate)
     .map((error) => `${editionDate}: 記事 ${article.id} の ${error.field}: ${error.message}`);
-  return [...schemaErrors, ...writingErrors, ...qualityErrors, ...collectTitleBodyErrors({ date: editionDate, articles: [article], strictNarration: true })];
+  const anchorErrors = anchor !== undefined && schemaResult.success
+    ? collectAnchorContentErrors(anchor, schemaResult.data, editionDate).map((error) => `${editionDate}: 記事 ${article.id} のアンカー: ${error}`) : [];
+  const reactionErrors = schemaResult.success ? collectReactionStyleErrors(schemaResult.data, editionDate) : [];
+  const englishErrors: string[] = [];
+  if (schemaResult.success && schemaResult.data.englishVersion) {
+    const english = schemaResult.data.englishVersion;
+    for (const [field, value] of [['title', english.title], ...english.summary.map((text, index) => [`summary[${index}]`, text]), ['comment', english.comment]]) {
+      if (/[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u.test(value)) englishErrors.push(`${editionDate}: 記事 ${article.id} の englishVersion.${field} に日本語文字があります`);
+    }
+  }
+  return [...schemaErrors, ...writingErrors, ...qualityErrors, ...anchorErrors, ...reactionErrors, ...englishErrors, ...collectTitleBodyErrors({ date: editionDate, articles: [article], strictNarration: true })];
 }
 
 async function main(): Promise<void> {
@@ -158,8 +170,14 @@ async function main(): Promise<void> {
   const edition: GuardEdition = single ? { date: parsed.editionDate ?? 'single', articles: [parsed], strictNarration: true } : parsed;
   for (const article of edition.articles) if (verbose) console.log(JSON.stringify(checkArticleAlignment(article), null, 2));
   for (const warning of collectTitleBodyWarnings(edition)) console.warn(`警告: ${warning}`);
+  const { dirname, resolve } = await import('node:path');
+  // アンカーが無い記事ファイルでも単体ゲートが動くよう、読み取り失敗時はアンカー検査を省略する。
+  let anchor: unknown;
+  if (single) {
+    try { anchor = JSON.parse(await readFile(resolve(dirname(file), 'anchors', `${parsed.id}.json`), 'utf8')); } catch { anchor = undefined; }
+  }
   const errors = single
-    ? collectSingleArticleGateErrors(parsed, edition.date)
+    ? collectSingleArticleGateErrors(parsed, edition.date, anchor)
     : collectTitleBodyErrors(edition);
   if (errors.length) throw new Error(errors.join('\n'));
   console.log(`${edition.date}: 全${edition.articles.length}記事の見出しと本文の題材一致を確認しました。`);

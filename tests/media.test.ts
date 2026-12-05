@@ -1,8 +1,10 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import {
   applyPronunciations,
   assertDigitLetterPronunciations,
   assertKatakanaNumberPronunciations,
+  assertNarrationPronunciations,
   assertLatinCompoundPronunciations,
   assertLatinNumberPronunciations,
   assertLatinPronunciations,
@@ -18,6 +20,27 @@ import {
 import { getMediaUrls, isMediaPublished } from '../src/lib/media';
 
 describe('media publishing', () => {
+  it('keeps audited product and company readings continuous and whole', () => {
+    const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
+    assertPronunciationContinuity(dictionary);
+    expect(applyPronunciations('Google Chrome、Docker Hub、GitLab、Cloudflare', dictionary))
+      .toBe('グーグルクロウム、ダーカーハブ、ギットラブ、クラウドフレア');
+  });
+
+  it('runs every synthesis pronunciation check during narration audit', () => {
+    const dictionary = { Alpha: 'アルファ', Beta: 'ベータ', K: 'ケイ', 'Hacker News': 'ハッカーニューズ' };
+    for (const [text, error] of [
+      ['Unknown', /確認済みの読みがありません/],
+      ['Alpha Beta', /連続した読みがありません/],
+      ['Alpha 5', /番号付きの英字固有名詞/],
+      ['8-K', /数字で始まる英数字/],
+      ['アジア4か国', /カタカナで手書き/],
+      ['ハッカー・ニューズ', /中黒で分けて/],
+    ] as const) {
+      expect(() => assertNarrationPronunciations([text], dictionary)).toThrow(error);
+    }
+  });
+
   it('applies longer pronunciation keys first', () => {
     expect(applyPronunciations('HTTP2Shell and HTTP', { HTTP: 'エイチティーティーピー', HTTP2Shell: 'シェル' }))
       .toBe('シェル and エイチティーティーピー');

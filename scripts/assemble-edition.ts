@@ -6,7 +6,7 @@ import { z } from 'zod';
 import { articleSchema, editionSchema } from '../src/lib/schema';
 import { monitoringRegistrySchema, validateMonitoringCoverage } from './monitoring-validation';
 import { collectTitleBodyErrors } from './title-body-guard';
-import { collectAnchorContentErrors } from '../src/lib/anchor-validation';
+import { collectAnchorContentErrors, collectCrossArticleAnchorErrors } from '../src/lib/anchor-validation';
 
 const finalLedgerSchema = z.object({
   version: z.number().int().positive(),
@@ -101,6 +101,7 @@ async function main(): Promise<void> {
   }
   for (const id of order.keys()) if (!byId.has(id)) throw new Error(`台帳で included の ${id} に対応する記事ファイルがありません`);
   // anchors は生成時の根拠メモであり、公開データ検証ではなく結合前に必須とする。
+  const anchors: Array<{ article: z.infer<typeof articleSchema>; anchor: unknown }> = [];
   for (const id of order.keys()) {
     const anchorPath = resolve(articlesDir, 'anchors', `${id}.json`);
     let anchorText: string;
@@ -113,6 +114,12 @@ async function main(): Promise<void> {
     try { rawAnchor = JSON.parse(anchorText); } catch { throw new Error(`${id}: アンカー内容がJSONとして読めません: ${anchorPath}`); }
     const anchorErrors = collectAnchorContentErrors(rawAnchor, byId.get(id)!.parsed, date);
     if (anchorErrors.length) throw new Error(`${id}: アンカー内容が不十分です: ${anchorErrors.join('、')}`);
+    anchors.push({ article: byId.get(id)!.parsed, anchor: rawAnchor });
+  }
+
+  if (date >= '2026-12-05') {
+    const crossErrors = collectCrossArticleAnchorErrors(anchors);
+    if (crossErrors.length) throw new Error(crossErrors.join('\n'));
   }
 
   const entries = [...byId.values()];

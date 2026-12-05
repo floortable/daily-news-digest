@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { collectSingleArticleGateErrors } from '../scripts/title-body-guard';
-import { collectAnchorContentErrors } from '../src/lib/anchor-validation';
+import { collectAnchorContentErrors, collectCrossArticleAnchorErrors } from '../src/lib/anchor-validation';
 
 const healthyArticle = () => JSON.parse(readFileSync('data/daily/2026-11-14.json', 'utf8')).articles[0];
 
@@ -72,4 +72,40 @@ describe('アンカー内容ゲート', () => {
     };
     expect(collectAnchorContentErrors(concrete, article, '2026-11-27')).toEqual([]);
   });
+});
+
+describe('単体ゲートの追加検査', () => {
+  it('主URLの不一致を拒否し、補助資料の別URLは許容する', () => {
+    const article = healthyArticle();
+    const anchor = { sourceUrl: article.sourceUrl, sources: ['https://example.com/other'], facts: ['具体的な事実がここにあります。', '別の具体的な事実があります。'], mechanism: '仕組みについて具体的に説明する文章をここに記載します。', impact: '影響について具体的に説明する文章をここに記載します。', unknowns: '未確定事項について具体的に説明する文章をここに記載します。' };
+    expect(collectSingleArticleGateErrors(article, '2026-11-27', anchor)).toEqual([]);
+    anchor.sourceUrl = 'https://example.com/other';
+    expect(collectSingleArticleGateErrors(article, '2026-11-27', anchor).join('\n')).toContain('sourceUrlが記事のsourceUrlと一致しません');
+  });
+  it('反応の常体を止め、引用中の常体と敬体を許す', () => {
+    const article = healthyArticle();
+    article.attentionAnalysis.currentReaction = '利用者からは慎重な反応が出ていると報じられている。';
+    expect(collectSingleArticleGateErrors(article, '2026-11-27').join('\n')).toContain('currentReaction に敬体でない文末');
+    article.attentionAnalysis.currentReaction = '利用者は「慎重に判断する」と述べています。';
+    expect(collectSingleArticleGateErrors(article, '2026-11-27')).toEqual([]);
+  });
+  it('英語欄のひらがな・カタカナ・漢字を各欄で検出する', () => {
+    const article = healthyArticle();
+    article.englishVersion = { title: 'News あ', summary: ['English カ', 'English 漢'], comment: 'English '.repeat(20) };
+    const errors = collectSingleArticleGateErrors(article, '2026-11-27').join('\n');
+    expect(errors).toContain('englishVersion.title');
+    expect(errors).toContain('englishVersion.summary[0]');
+    expect(errors).toContain('englishVersion.summary[1]');
+    article.englishVersion = { title: 'English news', summary: ['English text', 'More English'], comment: 'English '.repeat(20) };
+    expect(collectSingleArticleGateErrors(article, '2026-11-27')).toEqual([]);
+  });
+});
+
+it('他記事のアンカー文の混入のみを検出する', () => {
+  const sentence = 'メーカーは確認済みインプラントの取得機能を止める更新を公開した。';
+  const anchor = { sourceUrl: 'https://example.com', facts: [sentence, '別の事実'], mechanism: '仕組み', impact: '影響', unknowns: '不明' };
+  const items = [{ article: { id: 'a', comment: sentence }, anchor }, { article: { id: 'b', comment: '別の文章です。' }, anchor: { ...anchor, facts: ['別の長い事実をここに記載して比較を行います。', '別の事実'] } }];
+  expect(collectCrossArticleAnchorErrors(items)).toEqual([]);
+  items[1].article.comment = `説明です。${sentence}`;
+  expect(collectCrossArticleAnchorErrors(items).join('\n')).toContain('記事 b の comment に他記事 a');
 });

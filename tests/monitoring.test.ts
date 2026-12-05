@@ -167,6 +167,16 @@ describe('監視証跡の検証', () => {
     expect(validateMonitoringCoverage(repeatedTimes, registry).some((error) => error.includes('同一確認時刻'))).toBe(true);
   });
 
+  it('同一確認時刻は3件まで許容し4件で拒否する', () => {
+    // 2026-10-29版の治具は2026-11-22以降のTop 5英語版必須と、2026-11-04以降の定型骨格検査に合わないため、2026-11-03で検証する（同一時刻検査は2026-11-01以降で有効）。
+    const edition = futureEdition('2026-11-03');
+    const entries = edition.monitoringReview!.entries;
+    for (let i = 0; i < 3; i++) entries[i].checkedAt = entries[0].checkedAt;
+    expect(validateMonitoringCoverage(edition, registry).some((error) => error.includes('同一確認時刻'))).toBe(false);
+    entries[3].checkedAt = entries[0].checkedAt;
+    expect(validateMonitoringCoverage(edition, registry).some((error) => error.includes('4件の監視元が同一確認時刻'))).toBe(true);
+  });
+
   it('25件未満では具体的な不足理由を要求する', () => {
     const edition = futureEdition('2026-11-01');
     edition.articles = edition.articles.filter((article) =>

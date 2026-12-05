@@ -173,6 +173,16 @@ export function assertSeparatedKatakanaPronunciations(texts: string[], dictionar
   }
 }
 
+/** Apply the same pre-synthesis checks to every narration entry point. */
+export function assertNarrationPronunciations(texts: string[], dictionary: Record<string, string>) {
+  assertLatinPronunciations(texts, dictionary);
+  assertLatinCompoundPronunciations(texts, dictionary);
+  assertLatinNumberPronunciations(texts, dictionary);
+  assertDigitLetterPronunciations(texts, dictionary);
+  assertKatakanaNumberPronunciations(texts);
+  assertSeparatedKatakanaPronunciations(texts, dictionary);
+}
+
 function* findLiteralRanges(text: string, value: string) {
   let start = text.indexOf(value);
   while (start !== -1) {
