@@ -1,6 +1,6 @@
 # 選定工程
 
-読むタイミング: 候補の分類、選定、横断監視の評価を行うとき。共通核`automation/daily-news-digest.prompt.md`と併せて読む。
+読むタイミング: 候補の分類、選定、横断監視の評価を行うとき。共通核`automation/daily-news-digest.prompt.md`はランチャーが指示文に付加して渡すため、ファイルから再読しない。
 
 ## 素材は evidence bundle を正とする（巡回しない）
 
@@ -9,7 +9,7 @@
 1. evidence bundle（`generated/candidates/YYYY-MM-DD.evidence/`）：候補ドラフト（最大40件）、一次資料の抜粋、経路ごとの巡回結果（status、実測 checkedAt、新規件数。0件の経路は「新規なし」と記録されている）、restricted 経路の一覧、仕事・VCFウォッチ findings の取り込み分（対象期間の前7日分）。フィード収集は Stage 0 が行い、結果は bundle の `candidates.json` に集約される。選定工程が collector を別途参照・再実行しない（素材の正本は bundle）。
 2. 前回版の続報候補と残件台帳。既公開版（前回版以前）と重なる項目は従来どおり重複排除し、未掲載のまま残っている拾い漏れは今回版で回収する。
 
-監視記録（status／checkedAt／注記）は bundle の記録を確定台帳と edition-meta へ転記する。選定工程が checkedAt を新たに記録したり、監視元へ再確認に出たりしない。bundle に存在しない候補や、抜粋だけでは中心事実を確認できない候補は「素材不足」として扱い、`deferred`（理由に素材不足と明記）へ回すか、監督側への追加収集リクエストとして `findings` に記録する。
+監視記録（status／checkedAt／注記）は bundle の記録を確定台帳へ転記する。`edition-meta.json` は選定工程では作らない（B4 で監督側が再構築ツールで生成する。過去版で B1 が作らず assemble が失敗したため、生成担当を監督側へ固定した）。選定工程が checkedAt を新たに記録したり、監視元へ再確認に出たりしない。bundle に存在しない候補や、抜粋だけでは中心事実を確認できない候補は「素材不足」として扱い、`deferred`（理由に素材不足と明記）へ回すか、監督側への追加収集リクエストとして `findings` に記録する。
 
 仕事枠の候補は、bundle に取り込まれた仕事・VCFウォッチ findings（対象期間の前7日分。findings.json では日付とセクション（朝／夕）が区別されている）と、Stage 0 が生成時点で台帳にない差分として巡回した分からなる。選定工程はこの区別を台帳上で再計算しない。
 
@@ -22,6 +22,12 @@
 候補台帳の土台は bundle の候補ドラフト（`candidates.json`）とする。候補ごとに見出し、URL、公開日時、出来事、一次資料、話題性、重複先、暫定採否を1行で記録する。
 
 重要候補を`included`、`deferred`、`not-relevant`へ分類したら、収集出力とは別の確定台帳`generated/candidates/YYYY-MM-DD.final.json`へ全候補を保存する。bundle で追加された候補（ウォッチ findings 由来を含む）も台帳に加え、全候補の`decision`を記録する。`included`にはこの時点で一意な`articleId`と`frame`（`general`または`work`）を記録し、`frame`は記事JSONへそのまま引き継ぐ。collectorを再実行しても分類結果を失わないよう、`.json`と`.final.json`は混同しない。
+
+`included` にできるのは、`publishedAt` が確定している候補だけとする（機械ゲート前倒し、2026-12-06）。確定とは、一次資料で日時を確認済み（`publishedAtPrecision: "datetime"`）か、日付のみ表示の一次資料で日付を確認済み（`publishedAtPrecision: "date"`、`publishedAt` はその日の 00:00:00）の場合をいう。`publishedAt` が null、または精度の明示がない 00:00:00 の候補は `included` にせず、素材不足として `deferred` に理由を記録する。時刻の確定作業は Stage 0 の担当であり、選定工程が一次資料へ時刻確認に出ることはしない。未確定が理由で主要トピックを落とす場合は、その一覧を `findings` に残し、監督側の Stage 0 追加確認へ戻す（2026-12-04版で一般報道の主要トピックを一括 deferred にし、B1補完セッションが必要になった失敗の再発防止）。
+
+`included` には `plannedCategories`（記事化時に付ける予定のカテゴリ）も記録する。Top 5 の記事と、VCF・VMware・競合カテゴリの候補では必須とする。Top 5 に VCF・VMware・競合カテゴリの記事は含めない（版スキーマの検証でも禁止されており、2026-12-04版では assemble で発覚して組み直しが必要になった）。
+
+確定台帳を保存したら、本文に着手する前に監督側が `npx tsx scripts/check-stage-gates.ts post-selection --date YYYY-MM-DD` を実行する。違反（publishedAt 未確定の included、一次資料 URL の欠落、Top 5 の plannedCategories 未記録・VCF カテゴリ混入、順位の不整合）は選定の範囲で直してから次へ進む。
 
 仕事枠は、主たる読み手価値が仕事の監視・対応にある記事である。カテゴリ`VCF・VMware・競合`の全記事、CISA KEVの新規追加、広く使われる製品・サービスの脆弱性、仕事文脈が主たる情報漏えい・不正アクセス（VMSA・vCenterなどの続報を含む）、政府のサイバー政策（国家サイバー統括室、サイバーセキュリティ戦略本部、IPAの政策公表など）、その他仕事・VCFウォッチが追う項目を仕事枠に置く。それ以外は一般枠とし、判断は「主たる読み手価値が仕事の監視・対応か、一般読者の話題・理解か」で行う。
 

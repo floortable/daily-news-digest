@@ -28,9 +28,21 @@
 
 工程ごとに、共通核である本ファイルと対応する工程ファイルだけを読む。他工程のファイルは開かない。記事単位の差し戻しなどで独立セッションを起動するときも、共通核と対象工程のファイルだけを渡す。工程ファイルが正本であり、要約や記憶で代替しない。
 
+本ファイル（共通核）はランチャー（run-codex.py）が指示文の末尾に全文を付加して渡すため、セッションがファイルから再読する必要はない。ブリーフで本ファイルの再読を指示してはならない（二重投入の禁止、2026-12-06）。工程ファイル（rules/*.md）は付加されないため、従来どおりブリーフの指示で読む。
+
 | 工程 | ルールファイル |
 | --- | --- |
 | 候補収集・選定・横断監視 | `automation/rules/selection.md` |
 | 記事の執筆・検証・凍結 | `automation/rules/writing.md` |
 | Top 5台本 | `automation/rules/narration.md` |
 | 監査・音声・公開 | `automation/rules/review-publish.md` |
+
+## 4. 機械ゲートと予算（2026-12-06 追加）
+
+欠陥は発生した工程の直後で機械ゲートに止める（監督側が実行し、結果を作業記録へ残す）。assemble や公開前チェックまで持ち越さない。
+
+- Stage 0: `publishedAt` が未確定（null、または精度の明示がない 00:00:00）の候補は `included` にできない。確定は Stage 0 が一次資料で行い、`publishedAtPrecision`（`datetime` / `date`）を記録する。ゲートは `scripts/check-stage-gates.ts` の `eligibility` と `post-selection` が担う。
+- B1 直後: `scripts/check-stage-gates.ts post-selection`（publishedAt の確定、一次資料 URL の存在、Top 5 の `plannedCategories` 記録と VCF・VMware・競合カテゴリの混入、順位の整合）。
+- B2 バッチ直後: `scripts/check-stage-gates.ts post-batch`（VCF 記事の `vcfReview`、ミーム記事の `mediaTrend` の充足、publishedAt 仮置きの一次資料照合）。違反はそのバッチの直後に小さな修正セッションで直す。
+- 予算（週次版）: 総量 18,000,000。工程別上限の目安は B1選定 1,600,000 / B2執筆 13,000,000 / B3台本 2,000,000 / 復旧 500,000。予算ガード（`scripts/check-token-budget.ts`）は版の全セッション（B1補完・失敗分・差分セッションを含む）を `thread_token_usage` 最終値で合算し、B2 の途中では未執筆件数と予約枠による投影値でも判定する。
+- 生成・編集した JSON に整形ツール（prettier 等）を実行しない。整形はゲートに無関係である（2026-12-04版の B3 で約6ターンの浪費になった）。

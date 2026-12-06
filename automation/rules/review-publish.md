@@ -1,6 +1,10 @@
 # 監査・音声・公開工程
 
-読むタイミング: 版の最終化、音声生成、公開を行うとき。共通核`automation/daily-news-digest.prompt.md`と併せて読む。
+読むタイミング: 版の最終化、音声生成、公開を行うとき。共通核`automation/daily-news-digest.prompt.md`はランチャーが指示文に付加して渡すため、ファイルから再読しない。
+
+`edition-meta.json` は生成側（B1）に作らせず、監督側が正本ツール `rebuild-edition-meta.py`（produce-work/tools/）で再構築する。経路ごとの note と findings は監督側が版ごとに小さな JSON で用意し、checkedAt は bundle の実測だけを使う。
+
+版のトークン総計は、最終化の最後に `npx tsx scripts/check-token-budget.ts --date YYYY-MM-DD`（版の全セッションを thread_token_usage 最終値で合算する口径）で確定し、工程別内訳とともにレビューへ記録する。
 
 ## 最終化はスクリプトで行う（内蔵レビューは置かない）
 

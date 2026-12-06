@@ -24,6 +24,9 @@
     "edition:frame-stats": "tsx scripts/frame-stats.ts",
     "advisory:verify": "tsx scripts/verify-advisory-ids.ts",
     "edition:guard": "tsx scripts/title-body-guard.ts",
+    "edition:stage-gates": "tsx scripts/check-stage-gates.ts",
+    "edition:stage-packs": "tsx scripts/build-stage-packs.ts",
+    "check:token-budget": "tsx scripts/check-token-budget.ts",
     "check:all": "tsx scripts/run-required-checks.ts",
     "validate:data": "tsx scripts/validate-data.ts",
     "test": "vitest run"
