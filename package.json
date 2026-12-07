@@ -32,7 +32,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/rss": "^4.0.20",
     "astro": "^7.4.14",
     "zod": "^4.6.7"
   },
