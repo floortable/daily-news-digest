@@ -1,0 +1,3345 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T08:27:17+09:00",
+  "selectionShortfallReason": "一般枠は22件で目安25〜35件を下回った。予算ガード投影（総量18,000,000）対応で一般枠7件を繰り越し、英国SNS禁止は一次資料取得不能で未執筆となったため。仕事枠18件と合わせ40件で構成した。",
+  "contentCompliance": {
+    "policyVersion": 2,
+    "summariesAreOriginal": true,
+    "copiedBody": false,
+    "copiedImages": false,
+    "quotationsReviewed": true,
+    "sourceTermsReviewed": true,
+    "explanationsReviewed": true
+  },
+  "monitoringReview": {
+    "policyVersion": 1,
+    "checkedAt": "2026-12-11T08:27:17+09:00",
+    "entries": [
+      {
+        "sourceId": "discovery-global-social",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:16.830Z",
+        "note": "Hacker Newsから候補を抽出し、ペット医療の法人買収などを候補化した。Redditは個別ページを直接確認できずrestrictedとして記録し、HN・Blueskyで補完した。",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/",
+          "https://www.reddit.com/",
+          "https://lobste.rs/",
+          "https://bsky.app/",
+          "https://mastodon.social/explore"
+        ]
+      },
+      {
+        "sourceId": "discovery-japan-social",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:19.801Z",
+        "note": "はてなブックマークとGIGAZINEを確認し、国内の社会・文化話題を候補化した。Togetterは期間内の新規まとめを検索で確認できずrestrictedとして記録した。",
+        "evidenceUrls": [
+          "https://b.hatena.ne.jp/hotentry/all",
+          "https://togetter.com/",
+          "https://gigazine.net/"
+        ]
+      },
+      {
+        "sourceId": "discovery-video-culture",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:26.432Z",
+        "note": "YouTube週間ランキングとニコニコを確認したが、公開日時を一次資料で確定できる個別ページが得られず、動画・ネット文化の採用候補は新規なしだった。",
+        "evidenceUrls": [
+          "https://www.youtube.com/feed/trending",
+          "https://www.tiktok.com/",
+          "https://www.nicovideo.jp/ranking/genre/all"
+        ]
+      },
+      {
+        "sourceId": "discovery-general-reporting",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:29.720Z",
+        "note": "Reuters・AP・BBC系と国内主要紙・通信社を確認し、日銀利上げ、浜岡原発、英国SNS規制など一般報道24件を候補化した。",
+        "evidenceUrls": [
+          "https://www.bbc.com/news"
+        ]
+      },
+      {
+        "sourceId": "ai-openai",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:34.309Z",
+        "note": "OpenAI公式を確認し、Anthropicとの暗号弱点共同声明とupdate-aware reasoning公表を候補化した。GPT-6 Intelligent UIは期間外発表のため除外した。",
+        "evidenceUrls": [
+          "https://openai.com/news/",
+          "https://platform.openai.com/docs/changelog",
+          "https://status.openai.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-anthropic",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:37.244Z",
+        "note": "Anthropic公式を確認し、暗号解読禁止の規約改定、認可標準WAG、事前学習とミスアラインメント研究を候補化した。",
+        "evidenceUrls": [
+          "https://www.anthropic.com/news",
+          "https://status.anthropic.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-google",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:43.410Z",
+        "note": "Google公式を確認し、Nano Banana 3と企業向けGeminiエージェントの世界展開を候補化した。",
+        "evidenceUrls": [
+          "https://deepmind.google/discover/blog/",
+          "https://blog.google/technology/ai/",
+          "https://status.cloud.google.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-microsoft-meta-nvidia",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:49.091Z",
+        "note": "MicrosoftのAI安全提言、Meta MuseのFacebook・Messenger展開、NVIDIAの遅延10-Q開示を候補化した。NVIDIAの主要AI製品発表は期間内新規なしだった。",
+        "evidenceUrls": [
+          "https://blogs.microsoft.com/ai/",
+          "https://ai.meta.com/blog/",
+          "https://blogs.nvidia.com/blog/category/deep-learning/"
+        ]
+      },
+      {
+        "sourceId": "ai-industry-operations",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:51.328Z",
+        "note": "新興AIの調達・買収・公開を確認し、Exa調達、Black Forest Labsの買収、Proton Lumo Code、Midjourney V9を候補化した。",
+        "evidenceUrls": [
+          "https://about.fb.com/news/",
+          "https://techcrunch.com/category/artificial-intelligence/"
+        ]
+      },
+      {
+        "sourceId": "vuln-cisa-nvd",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:54.663Z",
+        "note": "CISA KEV一次JSON（catalogVersion 2026.12.10）を直接取得し、期間内追加14件を確認した。TeamCity、Fortinet、PAN-OS、Windows IISなど重大なものを候補化した。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://nvd.nist.gov/vuln"
+        ]
+      },
+      {
+        "sourceId": "vuln-cert-japan",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:56:59.258Z",
+        "note": "JVNフィードから国内脆弱性候補8件を抽出し、週次版の重大基準に照らして評価した。基準未満は台帳に理由付きで落とした。",
+        "evidenceUrls": [
+          "https://www.kb.cert.org/vuls/",
+          "https://www.jpcert.or.jp/at/",
+          "https://www.ipa.go.jp/security/security-alert/"
+        ]
+      },
+      {
+        "sourceId": "vuln-oss-cloud-vendors",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:10.808Z",
+        "note": "BleepingComputer等のベンダー告知を確認し、Azure APIM、PingIDM、Exchange SEなどKEV掲載・悪用確認の脆弱性を候補化した。",
+        "evidenceUrls": [
+          "https://github.com/advisories",
+          "https://msrc.microsoft.com/update-guide/",
+          "https://security.googleblog.com/",
+          "https://support.apple.com/en-us/100100"
+        ]
+      },
+      {
+        "sourceId": "vuln-machine-readable-feeds",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:14.824Z",
+        "note": "KEV・JVN等の機械可読フィードを巡回し、悪用確認済み脆弱性の追加を候補ドラフトへ取り込んだ。Rails Securityは新規なしだった。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+          "https://jvn.jp/en/"
+        ]
+      },
+      {
+        "sourceId": "vuln-public-research-feeds",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:20.563Z",
+        "note": "Sekoia等の公開調査フィードと侵害報道を確認し、VeeamやN-ableの悪用中脆弱性を候補化した。",
+        "evidenceUrls": [
+          "https://blog.sekoia.io/",
+          "https://www.welivesecurity.com/en/",
+          "https://www.bleepingcomputer.com/feed/"
+        ]
+      },
+      {
+        "sourceId": "vuln-project-vendor-advisories",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:23.671Z",
+        "note": "主要ベンダーの個別告知を確認し、F5 BIG-IP APM、Cisco SEG、Fortinet、PAN-OSのKEV追加脆弱性を評価した。",
+        "evidenceUrls": [
+          "https://discuss.rubyonrails.org/c/security-announcements/9",
+          "https://github.com/airbytehq/airbyte/security/advisories",
+          "https://www.zyxel.com/global/en/support/security-advisories"
+        ]
+      },
+      {
+        "sourceId": "vuln-synology",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:27.591Z",
+        "note": "Synology告知を確認した。期間内の新規はCVEレコード公開のみで週次基準を満たさず、評価して落とした記録を残した。",
+        "evidenceUrls": [
+          "https://www.synology.com/en-global/security/advisory"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:28.636Z",
+        "note": "VMSA新規発行は検索で確認できず、新着なしとは断定しない。McTighe 12/10版も新規VMSAなしと記載し、最新はVMSA-2026-0011のままだった。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VC"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-app-network-security",
+        "status": "failed",
+        "checkedAt": "2026-12-10T21:57:28.655Z",
+        "note": "bundle巡回は失敗した。代替確認でもVA区分の新規VMSAは確認できず、未確認として記録する。新着なしとは断定しない。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VA"
+        ]
+      },
+      {
+        "sourceId": "vcf-kb-release-notes",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:30.658Z",
+        "note": "Broadcom KB新規は検索経由ではfindings収録分を超える確認ができず、確認できずとして記録した。KB閲覧にEnterpriseログインと製品権限が必要になった件を候補化した。",
+        "evidenceUrls": [
+          "https://knowledge.broadcom.com/",
+          "https://techdocs.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-product-portfolio",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:31.690Z",
+        "note": "VMware公式ブログを確認し、VCF Recovery Coordinator、Upgrade Planning Tool 9.1.2対応、VPC Part 5、PQCロードマップを評価した。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/cloud-foundation/"
+        ]
+      },
+      {
+        "sourceId": "jp-gov-cyber-policy",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:34.383Z",
+        "note": "日本政府のサイバー政策経路を巡回した。期間内に週次版へ載せる新規の政府決定・要請は確認できなかった。",
+        "evidenceUrls": [
+          "https://www.cyber.go.jp/news/press/index.html",
+          "https://www.cyber.go.jp/council/cs/index.html",
+          "https://www.ipa.go.jp/pressrelease/index.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-status",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:35.355Z",
+        "note": "Broadcom Service Statusを確認した。期間内にVCF運用へ影響する緊急障害の新規は確認できなかった。",
+        "evidenceUrls": [
+          "https://status.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-compatibility-lifecycle",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:38.258Z",
+        "note": "互換性・ライフサイクル経路を確認し、Avi Load Balancer 31.xのサポート終了前倒しを候補化した。",
+        "evidenceUrls": [
+          "https://interopmatrix.vmware.com/Interoperability",
+          "https://compatibilityguide.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-avi",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:40.509Z",
+        "note": "Avi専用監視で31.xサポート終了の13か月前倒しを確認し、仕事枠候補とした。Avi自体の新規VMSAは確認できなかった。",
+        "evidenceUrls": [
+          "https://knowledge.broadcom.com/",
+          "https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-vdefend",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:40.947Z",
+        "note": "vDefend・NSX・SSP経路を確認した。PQCロードマップのvDefend対応はfindingsに記録し、単独記事化は見送った。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/security/"
+        ]
+      },
+      {
+        "sourceId": "vcf-engineers-william-duncan",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:44.984Z",
+        "note": "William LamのVCF部分更新手順（12/08）とDuncan Eppingのストレッチドクラスタ×Memory Tiering（12/09）をfindings未収録の新規として候補化した。",
+        "evidenceUrls": [
+          "https://williamlam.com/",
+          "https://x.com/lamw",
+          "https://www.yellow-bricks.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-community-engineers",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:57:47.946Z",
+        "note": "実機検証エンジニアとコミュニティを確認した。Lam・Epping以外の8名は検索範囲で期間内新規を確認できず、網羅確認ではない旨を記録した。",
+        "evidenceUrls": [
+          "https://community.broadcom.com/vmware-cloud-foundation/home",
+          "https://www.reddit.com/r/vmware/",
+          "https://blogs.vmware.com/code/"
+        ]
+      },
+      {
+        "sourceId": "vcf-partners",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:58:02.492Z",
+        "note": "連携ベンダーを確認し、Veeam Service Provider ConsoleとBackup & ReplicationのCritical脆弱性、HCP Terraform侵害を候補化した。",
+        "evidenceUrls": [
+          "https://www.veeam.com/blog/",
+          "https://docs.nvidia.com/datacenter/tesla/drivers/",
+          "https://support.hpe.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-competitors-migration",
+        "status": "checked",
+        "checkedAt": "2026-12-10T21:58:20.735Z",
+        "note": "競合・移行先経路を巡回した。期間内にVCF移行判断へ影響する重要な製品変更は確認できなかった。",
+        "evidenceUrls": [
+          "https://www.nutanix.com/blog",
+          "https://azure.microsoft.com/en-us/updates/",
+          "https://www.proxmox.com/en/about/press-releases"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "area": "security",
+        "articleId": "2026-12-11-jetbrains-teamcity-cve-2026-136858-12-10-kev",
+        "disposition": "included",
+        "reason": "公開翌日に野外悪用が確認され12/10にKEVへ追加された。広く使われるCI製品の認証回避で、週次版の重大脆弱性基準を満たす。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "KEV追加：TeamCity CVE-2026-136858（野外悪用確認）",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "area": "security",
+        "articleId": "2026-12-11-veeam-backup-replication-kb4948-critical-7-24-13-0-x",
+        "disposition": "included",
+        "reason": "KB4948が拡大しCritical 7件を含む24件を掲載した。13.0.xに修正が出ない項目があり、バックアップ基盤の移行判断に直結する。",
+        "severity": "critical",
+        "sourceId": "vcf-partners",
+        "title": "Veeam Backup & Replication KB4948拡大（Critical 7件）",
+        "url": "https://www.veeam.com/kb4948"
+      },
+      {
+        "area": "security",
+        "articleId": "2026-12-11-exchange-server-se-owa-cve-2026-145693-kev-12",
+        "disposition": "included",
+        "reason": "実悪用とKEV掲載がありながら12月更新に恒久修正が含まれない。オンプレExchange運用の判断材料として掲載した。",
+        "severity": "high",
+        "sourceId": "vuln-oss-cloud-vendors",
+        "title": "Exchange SE CVE-2026-145693（実悪用・恒久修正なし）",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-11-vcf-recovery-coordinator-gui",
+        "disposition": "included",
+        "reason": "基盤復旧の依存関係と再開順序をGUIで管理する公式発表。VCF運用に役立つ公式ブログ記事として仕事枠に採用した。",
+        "severity": "medium",
+        "sourceId": "vcf-product-portfolio",
+        "title": "VCF Recovery Coordinator発表",
+        "url": "https://blogs.vmware.com/cloud-foundation/"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-11-avi-load-balancer-31-x-13-2027",
+        "disposition": "included",
+        "reason": "31.xのサポート終了が13か月前倒しで2027年末になった。アップグレード計画へ直接影響するため仕事枠に採用した。",
+        "severity": "medium",
+        "sourceId": "vcf-avi",
+        "title": "Avi Load Balancer 31.xサポート終了前倒し",
+        "url": "https://knowledge.broadcom.com/"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-11-broadcom-kb-enterprise-kb",
+        "disposition": "included",
+        "reason": "KB閲覧にEnterpriseログインと製品権限が必要になり、個別KBの追跡方法そのものが変わった。運用監視への影響として掲載した。",
+        "severity": "medium",
+        "sourceId": "vcf-kb-release-notes",
+        "title": "Broadcom KB閲覧のEnterpriseログイン必須化",
+        "url": "https://knowledge.broadcom.com/"
+      },
+      {
+        "area": "security",
+        "articleId": "2026-12-11-hcp-terraform-saas-terraform",
+        "disposition": "included",
+        "reason": "HCP Terraform環境への不正アクセスでSaaSが停止した。VCF構築をHCPで実行する環境の再実行判断に影響する。",
+        "severity": "high",
+        "sourceId": "vcf-partners",
+        "title": "HCP Terraform不正アクセスとSaaS停止",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1"
+      },
+      {
+        "area": "security",
+        "articleId": null,
+        "disposition": "deferred",
+        "reason": "12/10にKEVへ追加されたが、執筆工程で一次URLがブロック画面となり対象版・修正版を確認できなかった。評価記録を残し次版で再評価する。",
+        "severity": "high",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Fortinet CVE-2026-147577（KEV追加、一次素材取得不能で繰り越し）",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "area": "vcf",
+        "articleId": null,
+        "disposition": "deferred",
+        "reason": "bundle巡回が失敗し、代替確認でもVA区分の新規VMSAは確認できなかった。新着なしとは断定せず未確認として記録する。",
+        "severity": "low",
+        "sourceId": "vcf-vmsa-app-network-security",
+        "title": "VMSA App／Network Security区分の巡回失敗（未確認）",
+        "url": "https://support.broadcom.com/web/ecx/security-advisory?segment=VA"
+      },
+      {
+        "area": "security",
+        "articleId": null,
+        "disposition": "deferred",
+        "reason": "KEV掲載だが影響はIPアドレス露出のみで、週次版の重大脆弱性基準（広範な影響）に照らして評価のうえ見送った。",
+        "severity": "medium",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "WhatsApp CVE-2026-23871（KEVだが影響限定で見送り）",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "2026-12-11-boj-rate-hike",
+      "title": "日銀、1.5％への利上げ方針を政府に伝達　17・18日に最終判断",
+      "sourceUrl": "https://www.47news.jp/15338149.html",
+      "sourceName": "47NEWS（共同通信）",
+      "publishedAt": "2026-12-06T15:37:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 1,
+      "summary": [
+        "日本銀行は、12月17、18日に開く金融政策決定会合で政策金利を現在の1.25％程度から1.5％程度へ引き上げる方針を政府に伝えた。実施されれば1995年以来約31年ぶりの水準となり、2026年の利上げは3回目、年3回の利上げとしては37年ぶりのペースになる。",
+        "記事が挙げる判断の軸は、なお緩和的とみる金融環境の下で、原油高と円安による物価の想定超の上振れを抑えることだ。米国とイランの対立による原油高の長期化に加え、世界的なAI需要も物価上昇要因とされ、日銀は2％の安定した物価上昇率へ向け追加利上げが必要と判断したもようだ。米国も利上げ局面にあり、日米金利差の拡大が円安を進める懸念も影響したと報じた。",
+        "これは政府に伝えた方針であって決定そのものではない。日銀は最近の不安定な株価を含む市場状況を見極めて最終判断するとされるため、借り入れを抱える家計・企業や為替市場にとっては、17、18日の会合で実際に1.5％程度へ動くか、その後の経路を含めて確認が必要になる。"
+      ],
+      "comment": "今回の焦点は、1.25％から1.5％という0.25ポイントの幅だけではない。1.5％程度は1995年以来約31年ぶりで、2026年に3回目、年3回として37年ぶりという速度は、長期の低金利環境からの出口が金融機関の基準金利や企業の資金計画に織り込まれる局面を示す。記事の因果は、原油高・円安・AI需要が物価を押し上げ、日米金利差が円安をさらに進め得るため、緩和的な環境を維持するコストが上がった、というものだ。一方で、利上げは家計と企業の借入コストに直結するため、物価を抑える目的と実体経済への負荷は同時に見る必要がある。方針伝達と会合決定を混同せず、17、18日に市場の不安定さを日銀がどう評価したか、また1.5％程度の後に何を物価・為替の判断材料に置くかが、次の判断軸になる。",
+      "articleDetail": {
+        "conclusion": "日銀は政策金利を1.5％程度へ引き上げる方針を政府に伝え、12月17、18日の会合で市場環境を踏まえて最終判断する。",
+        "facts": [
+          "政策金利は現在の1.25％程度から1.5％程度へ引き上げる方針とされた。",
+          "実施されれば1.5％程度は1995年以来約31年ぶりで、2026年3回目の利上げとなる。"
+        ],
+        "background": [
+          "米国も利上げ局面にあり、日米の金利差が拡大すれば円安が進む懸念がある。",
+          "米国とイランの対立による原油高の長期化と世界的なAI需要が、物価上昇要因として挙げられた。"
+        ],
+        "explanation": [
+          "日銀は金融環境がなお緩和的とみて、原油高や円安で物価が想定以上に上がるリスクを抑え、2％の安定的な物価上昇を目指す。"
+        ],
+        "implications": [
+          "借り入れを行う家計・企業と為替・株式市場は、会合で1.5％程度への引き上げが決まれば、資金調達や価格形成への影響を受ける。"
+        ],
+        "caveats": [
+          "政府への方針伝達を報じた段階であり、最終決定ではない。"
+        ],
+        "nextChecks": [
+          "12月17、18日の会合での決定内容と、市場の不安定な動きを日銀がどう評価したかが次の確認点となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "BOJ signals a move to 1.5%, with final decision due December 17–18",
+        "summary": [
+          "The Bank of Japan told the government it plans to raise its policy rate from about 1.25% to about 1.5% at its December 17–18 meeting. If implemented, that would be the highest level since 1995, about 31 years, and the third rate increase of 2026—the fastest three-hike year in 37 years.",
+          "The report links the move to an still-accommodative financial environment and risks of stronger-than-expected inflation from higher oil prices and yen weakness. It also cites prolonged oil-price pressure from U.S.–Iran tensions and global AI demand; widening U.S.–Japan rate differentials could add to yen weakness.",
+          "The communication describes a policy direction, not a final decision. The BOJ is expected to assess unstable equity markets before the December 17–18 meeting, leaving households, companies and currency markets to watch both the 1.5% outcome and the subsequent policy path."
+        ],
+        "comment": "The significance is not only the 0.25-point step from 1.25% to 1.5%. A level last seen in 1995 and a third increase in 2026 signal that the exit from a long low-rate environment is becoming relevant to lending benchmarks and corporate finance plans. The report's chain is higher oil prices, yen weakness and AI demand feeding inflation, while U.S.–Japan rate differentials can compound currency pressure. But a rate rise also raises borrowing costs, so the inflation objective and the burden on households and businesses must be assessed together. The key next test is how the BOJ interprets market instability on December 17–18 and what it identifies as the conditions for further moves after 1.5%."
+      },
+      "attentionAnalysis": {
+        "whyNotable": "借り入れを行う家計・企業と為替市場は、12月17、18日の会合で政策金利が1.5％程度へ引き上げられるかどうかで資金調達と価格形成の前提を見直す必要があります。",
+        "currentReaction": "台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "約31年ぶりの1.5％程度と年3回の利上げという規模に加え、原油高・円安・市場の不安定さを同時に扱う会合判断だからです。"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-10T23:19:37Z",
+        "script": [
+          "日本銀行は、政策金利を1.25％程度から1.5％程度へ引き上げる方針を政府に伝えました。最終判断は来週の金融政策決定会合です。台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+          "日銀の公式ページでは、現行の無担保コール翌日物の誘導目標は1.25％程度で、補完貸付制度の基準貸付利率は9月から1.5％です。今回報じられたのは、この二つを同じものとして扱うのではなく、政策金利の誘導目標を1.5％程度へ動かす方針です。原油高や円安が物価を押し上げる局面で、借り入れコストと為替への影響が焦点になります。",
+          "ただし、方針伝達は決定ではありません。会合後の声明で誘導目標が実際に1.5％程度へ決まるかどうかが、住宅ローンや企業の借り入れコストへ波及する範囲を左右するため、この段階では決定済みとみなさないことが重要です。"
+        ]
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "47NEWS掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-mio-mercury-orbiter",
+      "title": "日本の水星探査機「みお」、欧州MPOと分離　2027年4月にも観測へ",
+      "sourceUrl": "https://www.nagasaki-np.co.jp/kijis/?kijiid=de784e84c01247f685b414d28c565a8a",
+      "sourceName": "長崎新聞（共同通信）",
+      "publishedAt": "2026-12-10T10:18:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 2,
+      "summary": [
+        "欧州宇宙機関（ESA）と宇宙航空研究開発機構（JAXA）は12月10日、国際共同水星探査計画「ベピコロンボ」で、日本の探査機「みお」と欧州の探査機MPOを分離したと発表した。結合したまま水星へ到着した2機は、分離後に別々の軌道を飛び、世界初となる2機体制の水星周回観測を2027年4月にも始める。",
+        "分離は同日午前7時50分ごろ、ドイツにあるESAの欧州宇宙運用センターが、事前設定されたプログラムに沿って実施した。その後、JAXAはみおからの電波を受信した。みおは近水点が水星表面から約590キロ、遠水点が約1万1600キロの楕円軌道を飛び、水星到着までの2機運用はESA、分離後のみおの運用主体はJAXAが担う。",
+        "電波受信は分離後の通信確認であり、記事時点でJAXAは機体が正常かどうかを今後確かめるとしている。本格観測の正確な開始日と初期性能はまだ示されていないため、日欧の科学チームにとっては健全性確認を終え、2027年4月にも始まる二機同時運用へ移れるかが当面の条件になる。"
+      ],
+      "comment": "今回の分離は、目的地への航行を共同で完了した二つの機体を、観測用の別々の軌道と別々の運用責任へ切り替える節目だ。事前設定プログラムによる午前7時50分ごろの分離後に、JAXAがみおの電波を受信したことは、少なくとも通信確認まで到達したことを示す。ただし、電波が届くことと全機器の性能が確認済みであることは別で、記事も正常性は今後確認するとしている。近水点約590キロ、遠水点約1万1600キロの楕円軌道を飛ぶみおと、欧州のMPOを組み合わせる二機体制は世界初とされる。日欧の共同探査では、輸送・分離・個別運用・観測開始を一つの成功として扱わず、分離後のテレメトリーと2027年4月にも予定される本格観測への移行を段階ごとに見ることが、科学成果を評価する判断軸になる。",
+      "articleDetail": {
+        "conclusion": "ベピコロンボの日本の探査機みおと欧州のMPOが分離され、機体の健全性確認を経て2027年4月にも二機体制の水星周回観測へ移る。",
+        "facts": [
+          "ESAとJAXAは12月10日、みおとMPOを分離したと発表した。",
+          "分離は午前7時50分ごろに実施され、JAXAはその後みおの電波を受信した。"
+        ],
+        "background": [
+          "2機は結合状態で水星に到着し、水星到着までの運用をESAが担当してきた。",
+          "二機体制による水星周回観測は世界初とされる。"
+        ],
+        "explanation": [
+          "分離後は2機が別々の軌道を飛び、みおは近水点約590キロ、遠水点約1万1600キロの楕円軌道を使う。JAXAが分離後のみおの運用を引き継ぐ。"
+        ],
+        "implications": [
+          "JAXAとESAの科学チームは、機体の健全性を確認できれば2027年4月にも始まる二機による観測運用を開始する。"
+        ],
+        "caveats": [
+          "記事時点で確認できたのはみおからの電波受信であり、機体が正常かどうかは今後の確認事項である。"
+        ],
+        "nextChecks": [
+          "JAXAによる分離後の健全性確認の結果と、2027年4月にも予定される本格観測の開始日・初期運用状況が確認点となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Japan's Mio separates for the first dual-spacecraft Mercury mission",
+        "summary": [
+          "ESA and JAXA announced on December 10 that they separated Japan's Mio spacecraft from Europe's MPO in the BepiColombo Mercury mission. Having reached Mercury while attached, the spacecraft will fly separate orbits and could begin the world's first dual-spacecraft Mercury orbital observations in April 2027.",
+          "ESA's European Space Operations Centre in Germany carried out the separation at about 7:50 a.m. under a pre-set program. JAXA subsequently received a signal from Mio. Mio's elliptical orbit has a periapsis of about 590 km and an apoapsis of about 11,600 km; ESA operated both craft until arrival, while JAXA takes over Mio after separation.",
+          "The received signal is a communications confirmation, while JAXA says spacecraft health still needs to be checked. The precise start date and initial performance of full observations remain open, making the health check the immediate condition for moving to the two-spacecraft operation expected from April 2027."
+        ],
+        "comment": "The separation changes BepiColombo from a shared delivery configuration into separate observational orbits and operating responsibilities. The signal received by JAXA shows that post-separation communications have been established, but it does not by itself establish the health of every subsystem. Mio's approximately 590 km by 11,600 km elliptical orbit and Europe's MPO are intended to form the first two-spacecraft Mercury orbital operation. For the ESA and JAXA teams, the useful assessment is staged: post-separation telemetry first, then the transition to the planned April 2027 observations, rather than treating arrival and separation as a single completed milestone."
+      },
+      "attentionAnalysis": {
+        "whyNotable": "JAXAとESAの科学チームは、みおの健全性確認を完了できるかどうかで、2027年4月にも始まる二機体制の水星周回観測へ移行する判断を行います。",
+        "currentReaction": "台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "世界初とされる二機体制の水星周回観測へつながる分離であり、通信確認の後に機体の正常性という明確な未確定事項が残っているためです。"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-10T23:19:37Z",
+        "script": [
+          "JAXAの水星探査機みおとESAのMPOが、BepiColomboの到着後に分離されました。二つの探査機による水星周回観測は、2027年4月に始まる予定です。台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+          "当初の記事では、JAXAがみおからの電波を受信し、健全性を今後確認するとしていました。その後ESAは、両機の詳細テレメトリーと健全性確認が完了し、分離は成功したと発表しました。分離は事前設定された手順で電源とデータの接続を切り、ばねで二機を押し離す仕組みです。",
+          "次の段階では、みおがアンテナを展開し、MPOも科学軌道への調整を進めます。科学観測の開始予定は変わりませんが、初期運用での機器の状態と観測開始日が続く確認点です。"
+        ]
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "長崎新聞掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-hamaoka-earthquake-data",
+      "title": "浜岡3・4号機、地震データ不正で審査凍結方針　SL1は年内決定へ",
+      "sourceUrl": "https://www.chunichi.co.jp/article/1351391",
+      "sourceName": "中日新聞Web",
+      "publishedAt": "2026-12-10T05:05:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 3,
+      "summary": [
+        "中部電力浜岡原発3、4号機の再稼働審査で地震データの不正が問題となり、原子力規制委員会は追加検査で体制改善が認められるまで、再稼働申請があっても審査を凍結する方針を示した。記事は、審査が再開するかどうか自体が長期の確認事項となり、中部電力が再稼働の経済合理性を判断する局面にあると論じている。",
+        "中部電力は耐震設計の基となる基準地震動のデータを操作し、揺れを意図的に小さく見せたとされる。規制委は12月9日、法令違反の深刻度4段階で最悪のSL1という暫定評価を公表し、中部電力の意見を聞いた上で年内にも決定する。追加検査は年単位に及ぶとみられ、3、4号機の審査申請からは既に10年以上が経過し、不正を受けて同社は申請を取り下げている。",
+        "運転期間は原則40年で、3号機は運転開始から39年、4号機は33年を超えた。一定の条件を満たせば最長60年超まで認める制度はあるものの、SL1の最終決定、追加検査の期間と改善認定、再審査の可否や再稼働時期は未確定だ。規制委委員長が設置許可の取り消しも排除しない考えを示したとする記事内容を踏まえると、事業者と規制側の双方で次の判断条件は重い。"
+      ],
+      "comment": "地震データは耐震設計の入力であり、基準地震動を意図的に小さく見せたという不正は、個別の書類不備とは性質が異なる。規制委が体制改善を認めるまで申請を受けても審査を凍結する方針を示したのは、データの再計算だけでなく、そのデータを作成・検証する組織の信頼性を再構築する必要があるからだろう。比較対象として記事が挙げる柏崎刈羽原発では、同じSL1から解除まで約2年8カ月を要した。ただし、浜岡は3号機が39年、4号機が33年超であり、再審査が認められるか、最長60年超の制度条件を満たせるかという時間制約が重なる。年内予定のSL1最終決定と追加検査の設計は、中部電力の再稼働判断だけでなく、規制委が公益通報まで不正を見抜けなかったという監督上の課題にどう応答するかを測る材料になる。",
+      "articleDetail": {
+        "conclusion": "規制委は浜岡3、4号機の地震データ不正を受け、体制改善を認めるまで再稼働審査を凍結する方針を示し、SL1の最終決定を年内にも行う。",
+        "facts": [
+          "規制委は12月9日、不正の深刻度を4段階で最悪のSL1とする暫定評価を公表した。",
+          "中部電力は基準地震動のデータを操作し、揺れを意図的に小さく見せたとされる。"
+        ],
+        "background": [
+          "3、4号機の再稼働審査申請からは10年以上が経ち、不正を受けて中部電力は申請を取り下げた。",
+          "比較対象の柏崎刈羽原発ではSL1後の解除まで約2年8カ月を要したと記事は記す。"
+        ],
+        "explanation": [
+          "追加検査で中部電力の体制改善が認められるまでは、再稼働申請があっても規制委は審査を凍結する。SL1は中部電力の意見聴取後に決定される。"
+        ],
+        "implications": [
+          "中部電力は3号機39年、4号機33年超という運転年数の下で、再審査と再稼働までの時間を見通せず、投資の経済合理性を判断する必要がある。"
+        ],
+        "caveats": [
+          "この記事は中日新聞の社説であり、追加検査が年単位に及ぶとの見方や経済合理性の評価には論説としての判断を含む。"
+        ],
+        "nextChecks": [
+          "年内予定のSL1最終決定、追加検査の期間と改善認定、再審査を認めるかどうか、設置許可への対応が次の確認点となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Hamaoka review faces freeze after seismic-data misconduct; SL1 decision due by year-end",
+        "summary": [
+          "Japan's Nuclear Regulation Authority has indicated it will freeze any restart review for Chubu Electric Power's Hamaoka units 3 and 4 until an additional inspection finds organizational improvements after misconduct involving seismic data. The editorial argues that the question of whether review can resume has become a long-term condition for the company's restart economics.",
+          "Chubu Electric is alleged to have manipulated basic ground-motion data used in seismic design to make shaking appear smaller. On December 9, the authority published a provisional SL1 rating, the most severe of four levels, and expects a decision after hearing from the company by year-end. The additional inspection may take years; more than 10 years have passed since the restart application, which Chubu withdrew after the misconduct.",
+          "Unit 3 has operated for 39 years and unit 4 for more than 33, against a general 40-year operating period. Rules can allow more than 60 years under conditions, but the final SL1 rating, inspection duration, approval of improvements, re-review and any restart date remain unresolved."
+        ],
+        "comment": "Basic ground motion is an input to seismic design, so deliberately reducing it is not comparable to an isolated paperwork failure. The proposed review freeze makes organizational reliability—not merely recalculation of data—the gating issue. The editorial compares the case with Kashiwazaki-Kariwa, where a previous SL1 took about two years and eight months to lift. Hamaoka also faces a sharper time constraint: unit 3 is 39 years old and unit 4 has passed 33 years. The year-end SL1 decision and the design of the additional inspection will therefore test both Chubu Electric's restart calculus and how the regulator addresses the fact that it did not uncover the misconduct before a whistleblower report."
+      },
+      "attentionAnalysis": {
+        "whyNotable": "中部電力と原子力規制委員会は、体制改善が追加検査で認められるまで、浜岡3、4号機の再稼働審査を進める判断を変えられません。",
+        "currentReaction": "台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "最悪のSL1暫定評価と審査凍結方針が、運転年数の進む3、4号機の再稼働可否と時期に直接関わるためです。"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-10T23:19:37Z",
+        "script": [
+          "浜岡原発3、4号機では、地震データの不正を受け、原子力規制委員会が再稼働審査を凍結する方針を示しました。中部電力の体制改善が認められることが、手続きを再び進める前提になります。台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+          "問題とされるのは、耐震設計の基となる基準地震動のデータを操作し、揺れを小さく見せたとされる点です。規制委の暫定評価は最悪区分のSL1で、中部電力の意見を聞いたうえで年内にも最終決定する予定です。3号機は運転開始から39年、4号機は33年を超えており、審査の長期化は投資判断にも重くのしかかります。",
+          "公式の公開資料は今回の確認範囲では取得できず、記事を超える確定的な差分は得られませんでした。SL1の最終決定、追加検査の期間、改善の認定と再申請を受け付けるかどうかが、その後を左右します。"
+        ]
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "中日新聞Webの社説を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-vevo-shutdown",
+      "title": "Vevo、2027年第1四半期にかけ段階縮小　動画はYouTubeへ移行",
+      "sourceUrl": "https://gigazine.net/news/20261209-vevo-shut-down/",
+      "sourceName": "GIGAZINE",
+      "publishedAt": "2026-12-09T14:38:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "エンタメ"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 4,
+      "summary": [
+        "公式ミュージックビデオやライブ映像を配信してきたVevoは、事業を終了すると発表した。販売およびビデオ事業を段階的に縮小し、その移行は2027年第1四半期にかけて行う。配信済みのアーティスト動画は、VevoとYouTubeの協力により、今後も公式YouTubeチャンネルで視聴可能になるとしている。",
+        "Vevoはユニバーサル・ミュージック・グループ、ソニー・ミュージックエンタテインメント、Alphabetの合弁会社で、音楽動画の配信・販売の窓口を担ってきた。記事が引用する同社サイトでは、2026年12月時点で月間閲覧数は220億、月間視聴時間は15億時間という。事業の消滅は動画の消失ではなく、配信窓口と商流を段階的にYouTube側へ寄せる移行として示されている。",
+        "視聴者にとっては公式YouTubeチャンネルでの継続視聴が明記された一方、アーティスト、レーベル、広告主に関わる販売事業や契約の移管方法は記事時点で明らかでない。終了の正確な日、地域・チャンネル別の運用変更も未公表であり、2027年第1四半期までの移行範囲がそれらの主体の実務を左右する。"
+      ],
+      "comment": "Vevoの終了を「音楽動画が見られなくなる」と読むのは正確ではない。記事が示す移行の中心は、販売・動画事業を段階的に縮小しながら、視聴面ではすべてのアーティスト動画を公式YouTubeチャンネルに残すことだ。月間閲覧数220億、月間視聴時間15億時間という規模は、利用者の視聴行動をゼロから移すより、既に巨大なYouTubeの配信面へ集約する方が継続性を確保しやすい事情をうかがわせる。反面、視聴継続と販売・収益・広告運用の継続は同義ではない。ユニバーサル、ソニー、Alphabetの合弁という構造の下で、どの契約・分析・販売機能が誰へ移るかは未公表だ。アーティストやレーベルが確認すべきなのは、再生可否よりも、2027年第1四半期までの移行対象、権利管理、収益報告の窓口がどう定義されるかになる。",
+      "articleDetail": {
+        "conclusion": "Vevoは販売・動画事業を2027年第1四半期にかけて段階縮小し、視聴中のアーティスト動画は公式YouTubeチャンネルで継続する方針を示した。",
+        "facts": [
+          "Vevoは2026年12月8日、販売およびビデオ事業の移行を2027年第1四半期にかけて行うと発表した。",
+          "すべてのアーティスト動画は公式YouTubeチャンネルで引き続き視聴可能になる。"
+        ],
+        "background": [
+          "Vevoはユニバーサル・ミュージック・グループ、ソニー・ミュージックエンタテインメント、Alphabetの合弁会社である。",
+          "2026年12月時点で月間閲覧数220億、月間視聴時間15億時間を記録していると記事は伝えた。"
+        ],
+        "explanation": [
+          "VevoとYouTubeが移行で協力し、動画の視聴先を公式YouTubeチャンネルへ維持しながら、Vevoの販売・動画事業を段階的に縮小する。"
+        ],
+        "implications": [
+          "アーティスト、レーベル、広告主、視聴者は、2027年第1四半期までの移行で配信・販売・動画視聴の窓口が変わる影響を受ける。"
+        ],
+        "caveats": [
+          "動画の継続視聴は明記されたが、販売事業の契約移管、地域・チャンネル別の変更、終了の正確な日は記事時点で示されていない。"
+        ],
+        "nextChecks": [
+          "VevoとYouTubeが公表する移行日程、販売・収益報告の担当、アーティスト・レーベル向けの契約および権利管理の扱いが確認点となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Vevo winds down through Q1 2027 while videos move to YouTube",
+        "summary": [
+          "Vevo has announced it will wind down its operations, transitioning its sales and video businesses through the first quarter of 2027. In collaboration with YouTube, all artist videos will remain available on official YouTube channels.",
+          "Vevo is a joint venture of Universal Music Group, Sony Music Entertainment and Alphabet, and has operated as a distribution and sales outlet for music video. Its site reported 22 billion monthly views and 1.5 billion monthly viewing hours as of December 2026. The announcement describes a shift in distribution and commercial operations, rather than deletion of the videos.",
+          "Continued viewing is explicit for audiences, but the migration of sales contracts, regional or channel-specific operations and the exact shutdown date are not disclosed. Those details, due during the transition through Q1 2027, matter to artists, labels and advertisers."
+        ],
+        "comment": "This is not best understood as music videos disappearing. The announced structure is a staged wind-down of sales and video operations while all artist videos remain on official YouTube channels. At 22 billion monthly views and 1.5 billion monthly viewing hours, concentrating the viewer-facing experience on YouTube may be more continuous than moving audiences anew. But viewing continuity does not establish continuity for sales, revenue reporting or advertising operations. With Universal, Sony and Alphabet behind the joint venture, the important unknown is which party takes over contracts, rights administration and reporting. Artists and labels should watch the Q1 2027 transition scope rather than only whether a video still plays."
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Vevoを配信窓口・販売パートナーとして使うアーティストとレーベルは、2027年第1四半期までの移行で契約、権利管理、収益報告の窓口が示される条件を確認する必要があります。",
+        "currentReaction": "台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "月間閲覧数220億、視聴時間15億時間のサービスで視聴継続は示された一方、販売・契約面の移行条件が未公表だからです。"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-10T23:19:37Z",
+        "script": [
+          "音楽動画配信のVevoは、販売と動画の事業を2027年第1四半期にかけて段階的に終了します。配信済みのアーティスト動画は、公式YouTubeチャンネルで見られる状態を維持するとしています。台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+          "追加の報道では、移行をVevoだけで進めるのではなく、Sony MusicとUniversal Music Groupがアーティスト、ファン、広告主、レーベル向けの円滑な移行に協力すると説明されています。視聴先を残す一方で、広告販売や動画管理の担当を移すことが今回の実務上の変化です。",
+          "ただし、終了の正確な日や契約・収益報告の手順は、まだ具体的に示されていません。動画自体はYouTubeに残るため視聴者への影響は限定的ですが、権利管理と販売窓口の移行先が決まらなければアーティスト側の収益報告に空白が生じるため、そちらが先に確認すべき点になります。"
+        ]
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "GIGAZINE掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-private-equity-pet-care",
+      "title": "KKR傘下PetVetの買収例から見る、米国動物病院の法人所有拡大",
+      "sourceUrl": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "sourceName": "Berkeleyside",
+      "publishedAt": "2026-12-07T20:41:11+00:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際",
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": 5,
+      "summary": [
+        "米カリフォルニア州バークリーの地域報道Berkeleysideは、投資会社・法人チェーンによる動物病院の買収拡大と、飼い主・獣医師が語る料金やサービスの変化を報じた。Berkeley Dog & Cat HospitalはKKR傘下のPetVet Care Centersに買収されており、飼い主の証言をきっかけに、地域の病院の所有構造と救急診療の利用条件を追っている。",
+        "記事が引用する資料では、一般診療の動物病院で法人所有の比率は2015年の9％から2025年に25％へ上昇し、24時間救急など専門診療では75％超が法人所有となった。獣医療費は同じ10年間に66.5％上昇し、物価上昇約36％を上回る。2026年の米国のペット支出見込み1650億ドルのうち、獣医療は424億ドルで、救急時に飼い主が支出を先送りしにくい市場背景がある。",
+        "ただし、所有構造が個別の価格・人員・診療結果を引き起こしたことはこの記事だけでは立証されない。PetVetは当該の診療が標準治療を満たしたとし、別の法人も地域病院の医療上の自律性を守ると説明した。連邦取引委員会は競争を脅かすとして一部チェーンに買収縮小・病院売却を求めており、飼い主にとっては病院ごとの所有と価格・体制を確認できるかが選択条件になる。"
+      ],
+      "comment": "この記事の重要な点は、動物病院の法人化を単なる投資ニュースではなく、救急時に代替を選びにくい医療サービスの市場構造として描いていることだ。一般診療の法人所有は2015年の9％から2025年に25％へ、専門診療では75％超へ拡大したとされ、飼い主の側には1650億ドル規模のペット支出と、獣医療424億ドルという大きな支出面がある。複数拠点の買収は受付・請求などの集約を可能にする一方、元従業員や利用者は価格、人員、サービスの変化を経験として語る。だが、その経験を所有形態だけの因果にしてはいけない。PetVetは標準治療を満たしたと反論し、価格上昇には賃金、医療用品、検査料、医薬品の上昇も重なる。判断軸は「PEか独立か」の二択ではなく、病院ごとの所有開示、緊急時の見積もりと紹介先、担当体制、料金説明を比較できるかに置くべきだ。FTCの介入は、市場集中そのものが監視対象になっていることも示している。",
+      "articleDetail": {
+        "conclusion": "米国の動物病院では法人所有が拡大する一方、価格やケアへの影響を巡る証言と企業側の反論があり、個別病院の所有・料金・体制の透明性が選択条件になる。",
+        "facts": [
+          "一般診療の動物病院における法人所有は2015年の9％から2025年に25％へ増え、専門診療では75％超となったと記事は引用する。",
+          "獣医療費は2015年から2025年に66.5％上昇し、物価上昇約36％を上回った。"
+        ],
+        "background": [
+          "Berkeley Dog & Cat HospitalはKKR傘下のPetVet Care Centersに買収されている。",
+          "米国の2026年ペット支出は1650億ドル、獣医療は424億ドルと見込まれる。"
+        ],
+        "explanation": [
+          "法人チェーンは複数の病院を買収し、受付・請求などのサービスを集約できる。記事は、利用者・元獣医師の証言と、医療上の自律性を支えるという企業側の説明を併記した。"
+        ],
+        "implications": [
+          "救急を含む診療を探す飼い主は、所有構造、料金、担当体制、独立系の代替先を比較する必要があり、所有情報の開示への需要も高まる。"
+        ],
+        "caveats": [
+          "記事の個別証言だけでは、法人所有が価格・人員・診療結果を引き起こした因果は確定できない。PetVetは当該診療が標準治療を満たしたと述べ、価格には賃金や医療用品などの上昇も関係する。"
+        ],
+        "nextChecks": [
+          "FTCによる買収・売却措置の進展、法人・独立系を比べた料金・人員・診療結果の公開データ、病院別の所有・運用情報の開示が次の確認点となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Corporate ownership expands in U.S. veterinary care, with disputed effects on price and care",
+        "summary": [
+          "Berkeleyside reports on expanding private-equity and corporate ownership of veterinary clinics in Berkeley, California, alongside accounts from owners and veterinarians about price and service changes. Berkeley Dog & Cat Hospital was acquired by KKR-owned PetVet Care Centers, and the reporting examines ownership structures and access to emergency veterinary care.",
+          "Cited data put corporate ownership of general veterinary practices at 9% in 2015 and 25% in 2025; more than 75% of specialty practices, including 24/7 emergency care, are corporate-owned. Veterinary costs rose 66.5% over the same decade, compared with about 36% inflation. U.S. pet spending is projected at $165 billion in 2026, including $42.4 billion on veterinary services.",
+          "The story does not establish that ownership caused outcomes at any individual clinic. PetVet said the care at issue met the standard of care, and another corporate owner said it protects local clinical autonomy. The FTC has required some chains to curb acquisitions and divest clinics over competition concerns, leaving clinic-level ownership, prices and staffing as practical choices for pet owners."
+        ],
+        "comment": "The story frames consolidation as a market-structure issue for a service where emergency customers have limited ability to defer spending. Corporate ownership grew from 9% to 25% in general practice between 2015 and 2025, and exceeds 75% in specialty care, against a $165 billion U.S. pet market and $42.4 billion in veterinary spending. Consolidation can centralize billing and other functions, while owners and former staff describe changes in prices, turnover and service. Those accounts should not become a simple causal claim: PetVet disputes substandard care, and wages, supplies, testing and pharmaceuticals also affect prices. The stronger decision criterion is whether owners can compare clinic ownership, emergency estimates, referrals, staffing and billing explanations; FTC action also shows that concentration itself is under scrutiny."
+      },
+      "attentionAnalysis": {
+        "whyNotable": "救急を含む動物医療を利用する飼い主は、病院の所有構造、料金、担当体制を比較できるかどうかで、緊急時に選ぶ受診先を判断する必要があります。",
+        "currentReaction": "台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+        "assessment": "評価が分かれる",
+        "assessmentComment": "法人所有の拡大と料金上昇は確認材料がある一方、個別の診療品質や価格変化を所有構造だけに帰せないためです。"
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-10T23:19:37Z",
+        "script": [
+          "米カリフォルニア州バークリーでは、KKR傘下のPetVet Care Centersによる動物病院の所有をきっかけに、法人所有の拡大と診療費を巡る議論が報じられました。台本化に利用できる定量的な反応は、確認した公開情報では見当たりませんでした。",
+          "PetVetの公表資料では、KKRによる買収は2018年に完了していました。今回の記事が扱うのは新たな買収発表ではなく、既存の法人所有の下で、飼い主が料金や救急診療の選択肢をどう受け止めるかという地域の問題です。一般診療での法人所有比率は2015年の9％から2025年の25％へ上がったと記事は伝えます。",
+          "ただし、所有形態だけで個別病院の料金、人員、診療結果を説明することはできません。緊急時ほど比較が難しいため、病院ごとの所有者、見積もり、担当体制を事前に確かめられるかが利用者にとって重要です。"
+        ]
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Berkeleyside掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-frb-4-00-4-25-2027",
+      "title": "米FRB、年内2回目の利上げで政策金利4.00〜4.25%に",
+      "sourceUrl": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year",
+      "sourceName": "Al Jazeera",
+      "publishedAt": "2026-12-09T19:07:51Z",
+      "collectedAt": "2026-12-10T22:49:12.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "その他"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "米連邦準備制度理事会（FRB）は2026年最後の政策会合で政策金利を0.25ポイント引き上げ、4.00〜4.25%とした。年内では9月に続く2回目の利上げで、理事会の12人全員が賛成した。記事によると、ケビン・ウォーシュ議長は国内支出の底堅さに言及する一方、地政学的要因を含む不確実性は高いと説明した。",
+        "FRBの政策金利は企業・家計の借入コストへ波及する。9月の決定では3.75〜4.00%に引き上げており、今回も同じ幅の利上げとなった。ウォーシュ議長は9月以降、一部の企業と家計で金融環境が厳しくなったと述べた。記事は、金利を上げることが脆弱な労働市場をさらに圧迫するリスクにも触れている。",
+        "次の消費者物価指標は木曜朝に公表予定で、記事が伝える11月の雇用者数は6,000人減だった。これらは物価安定と最大雇用というFRBの判断に関わる材料になる。2027年に追加利上げをするか、回数や時期をどうするかは、この記事で公表された内容からは確定しない。"
+      ],
+      "comment": "今回の決定は、9月に続く年内2回目の0.25ポイント利上げであり、政策金利の水準だけでなく全会一致だったことも確認できる。FRBは物価安定と最大雇用を使命とし、金利を通じて借入条件に働きかける。記事では、11月に雇用者数が6,000人減少し、次の消費者物価指標が未公表の状況で決定されたと説明する。一部の企業・家計では9月以降に金融環境が厳しくなったとの議長発言もあり、金利の引き上げは借り手の資金調達条件と、雇用・物価の次の数値を合わせて読む必要がある。",
+      "articleDetail": {
+        "conclusion": "米FRBは年内2回目の0.25ポイント利上げを全会一致で決め、政策金利を4.00〜4.25%とした。",
+        "facts": [
+          "2026年最後の政策会合で、政策金利を4.00〜4.25%へ0.25ポイント引き上げた。",
+          "9月に3.75〜4.00%へ引き上げており、今回が年内2回目の利上げとなった。",
+          "理事会の12人全員が今回の利上げに賛成した。"
+        ],
+        "background": [
+          "記事は、FRBが物価安定と最大雇用という二つの使命に基づき、経済データで金融政策を判断していると説明する。"
+        ],
+        "explanation": [
+          "政策金利の変更は借入コストを通じて企業や家計の資金調達条件に伝わる。9月後に金融環境が厳しくなった主体があるとの議長発言は、この波及を示す材料となる。"
+        ],
+        "implications": [
+          "変動金利の借り手や借入を行う企業は、金利上昇が資金調達条件に反映される局面にある。労働市場が弱い状態で借入コストが上がることも政策上の制約となる。"
+        ],
+        "caveats": [
+          "記事が伝える雇用者数6,000人減は11月の一指標であり、次の消費者物価指標は記事時点でまだ公表されていない。"
+        ],
+        "nextChecks": [
+          "木曜朝の消費者物価指標と、その後にFRBが示す2027年の政策金利見通しが、追加利上げの時期・回数を判断する更新材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "変動金利の借り手と借入を行う企業は、政策金利4.00〜4.25%が資金調達条件に反映される局面で、次の物価指標とFRBの2027年見通しを踏まえて判断することになります。",
+        "currentReaction": null,
+        "assessment": "判断には早い",
+        "assessmentComment": "年内2回目の利上げを全会一致で決めたことに加え、雇用減少と未公表の消費者物価指標という条件が、次の政策判断を左右するためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:49:12.000Z",
+        "httpStatus": 200,
+        "note": "Al Jazeeraの記事本文を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-topic-3",
+      "title": "ナビ・ピレイ氏にノーベル平和賞、オスロで授賞式",
+      "sourceUrl": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
+      "sourceName": "The Hindu",
+      "publishedAt": "2026-12-10T18:58:29+05:30",
+      "collectedAt": "2026-12-10T22:49:12.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "南アフリカ出身の法曹ナビ・ピレイ氏が、2026年のノーベル平和賞を受け取った。授賞式は12月10日にノルウェーのオスロ市庁舎で開かれ、ピレイ氏は平和と国際法の促進に取り組んだことを理由に選ばれた。記事によると、85歳の同氏は南アフリカ高等裁判所に務めた初の非白人女性でもある。",
+        "ノルウェー・ノーベル委員会が選考する平和賞は、アルフレッド・ノーベルの命日にオスロで授与される。ピレイ氏は賞状、金メダル、120万ドルの小切手を受け取った。アパルトヘイト期にはネルソン・マンデラ元大統領らを弁護し、その後は国際刑事裁判所や国際司法裁判所の判事、国連人権高等弁務官を務めた。",
+        "記事は、同氏が国際刑事裁判所への支援を訴えた時期に授賞が行われたと伝える。一方、ノルウェー・ノーベル委員会の委員長が再任されなかった理由は明らかにされていない。授賞式で委員長はこの問題には触れず、受賞者に焦点を当てるべきだと12月9日に述べていた。"
+      ],
+      "comment": "ピレイ氏の受賞は、南アフリカのアパルトヘイト期の弁護活動から国際的な司法・人権機関での職務までを経た経歴に対し、平和と国際法の促進という選考理由が示された出来事である。平和賞はノルウェー・ノーベル委員会が選び、オスロで授与される。今回は賞状、金メダルに加えて120万ドルの小切手が授与された。記事は同氏が国際刑事裁判所への支援を呼びかけたことも伝える一方、委員長の再任が見送られた経緯は未公表であり、授賞式でも説明されなかった。",
+      "articleDetail": {
+        "conclusion": "ナビ・ピレイ氏は、平和と国際法の促進への取り組みを理由に、オスロで2026年のノーベル平和賞を受け取った。",
+        "facts": [
+          "ピレイ氏は12月10日、オスロ市庁舎で2026年のノーベル平和賞を受け取った。",
+          "賞状、金メダル、120万ドルの小切手が授与された。",
+          "選考理由は平和と国際法の促進に向けた活動とされた。"
+        ],
+        "background": [
+          "ピレイ氏は南アフリカ高等裁判所に務めた初の非白人女性で、アパルトヘイト期にはネルソン・マンデラ元大統領らを弁護した。"
+        ],
+        "explanation": [
+          "平和賞はノルウェー・ノーベル委員会が選考し、アルフレッド・ノーベルの命日にオスロで授与する仕組みである。"
+        ],
+        "implications": [
+          "国際法・人権の関係者にとって、国際刑事裁判所、国際司法裁判所、国連人権高等弁務官を歴任したピレイ氏の活動が平和賞の対象として示された。"
+        ],
+        "caveats": [
+          "記事はノルウェー・ノーベル委員会委員長の再任が見送られたと伝えるが、再任しない理由は示されていない。"
+        ],
+        "nextChecks": [
+          "委員長の再任見送りについて、推薦した労働党または委員会が理由を公表するかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "国際法・人権に取り組む司法関係者と支援組織は、国際刑事裁判所への支援をピレイ氏が訴えた時期に、その活動が平和賞の選考理由として示されたことを踏まえることになります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "授賞式、選考理由、受賞者の司法・人権分野での経歴が記事内で具体的に確認でき、受賞事実の位置付けが明確なためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:49:12.000Z",
+        "httpStatus": 200,
+        "note": "The Hinduの記事本文を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-jal-ana-jal84-9-200",
+      "title": "JAL搭乗システム障害で84便欠航、約9,200人に影響",
+      "sourceUrl": "https://news.tv-asahi.co.jp/news_society/articles/000553920.html",
+      "sourceName": "テレビ朝日",
+      "publishedAt": "2026-12-09T17:00:17+09:00",
+      "collectedAt": "2026-12-10T22:49:12.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "日本航空で12月9日午後0時半ごろ、羽田空港など国内の複数空港にある搭乗口システムの不具合が確認された。国内線で遅れが発生し、日本航空は84便の欠航を決めた。約9,200人が影響を受ける見込みとされた。",
+        "搭乗口システムは、空港で搭乗手続きを終えた旅客を便へ案内・搭乗させる運航工程に接続する。不具合が複数空港で同時に起きたことで、一部国内線の遅延から欠航へ至った。全日空でも手荷物預けと搭乗口のシステムに不具合が出て一部便が遅れたが、同社は解消に向かっているとした。",
+        "日本航空の復旧見込みは記事時点で立っていない。原因、不具合の対象範囲、84便以外への影響は示されていないため、利用者への影響は復旧状況と各便の運航情報で変わる。"
+      ],
+      "comment": "この障害では、搭乗口のシステム不具合が空港での手続きだけにとどまらず、国内線84便の欠航につながった。日本航空では羽田空港など複数の空港で午後0時半ごろから不具合が確認され、約9,200人への影響が見込まれた。全日空でも手荷物預けと搭乗口の機能に不具合が出て一部便が遅れたが、同社は解消に向かっていると説明した。記事時点で日本航空の復旧見込みと原因は未公表であり、運航への影響範囲はその後の復旧状況に依存する。",
+      "articleDetail": {
+        "conclusion": "日本航空の搭乗口システム障害により国内線84便が欠航し、約9,200人に影響が出る見込みとなった。",
+        "facts": [
+          "12月9日午後0時半ごろから複数空港で不具合が確認された。",
+          "日本航空は84便を欠航とし、約9,200人に影響が出る見込みとした。",
+          "全日空でも手荷物預けと搭乗口に不具合が出て一部便が遅れた。"
+        ],
+        "background": [
+          "対象には羽田空港など国内の複数空港が含まれる。"
+        ],
+        "explanation": [
+          "搭乗口と手荷物預けのシステムは空港手続きから出発までの工程を支えるため、不具合は遅延や欠航に波及する。"
+        ],
+        "implications": [
+          "日本航空の国内線利用者は、欠航便に該当する場合に移動計画の変更を要する。全日空利用者にも一部遅延が生じた。"
+        ],
+        "caveats": [
+          "日本航空の復旧見込み、障害原因、84便以外の影響範囲は記事時点で示されていない。"
+        ],
+        "nextChecks": [
+          "日本航空が復旧時刻、障害原因、欠航・遅延便の追加情報を公表するかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "日本航空の国内線利用者は、84便の欠航と約9,200人への影響が見込まれる中、復旧時刻と自分の便の運航情報が公表されるまで予定を調整することになります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "欠航便数、影響見込み人数、複数空港にまたがる障害が記事で具体的に示されているためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:49:12.000Z",
+        "httpStatus": 200,
+        "note": "テレビ朝日の記事本文を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-naha",
+      "title": "NAHAマラソン、暑さ指数で史上初の競技打ち切り",
+      "sourceUrl": "https://www.fnn.jp/articles/-/1166111",
+      "sourceName": "FNNプライムオンライン",
+      "publishedAt": "2026-12-06T18:00:00+09:00",
+      "collectedAt": "2026-12-10T22:49:12.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "第40回NAHAマラソンは6日、暑さを理由に大会史上初の競技打ち切りとなった。約3万人がエントリーし、午前9時に始まった大会で、実施本部は午後0時45分に打ち切りを発表した。",
+        "実施本部は、気温や湿度などから熱中症の危険度を判断する暑さ指数が複数地点で基準に達したとした。競技を続ければ医療体制に影響を及ぼすおそれがあると判断したためで、暑さの状況と医療対応力を結び付けた中止判断だった。",
+        "午後0時20分までに中間地点を通過したランナーには、中間地点までのタイムを記載した完走証とメダルを授与する。記事は打ち切り後の全参加者の扱いや医療対応件数を示しておらず、対象外の参加者への対応は明らかでない。"
+      ],
+      "comment": "打ち切りの判断材料は、単に高温だったことではなく、複数地点で暑さ指数が基準に達し、競技の継続が医療体制に影響するおそれがあると実施本部が判断した点にある。第40回の大会には約3万人がエントリーし、午前9時開始から約3時間45分後に打ち切りが発表された。記録面では、午後0時20分までに中間地点を通過したランナーに限り、中間地点までのタイムを記載した完走証とメダルが授与される。記事では、その他の参加者の扱いと医療対応の規模は明らかにされていない。",
+      "articleDetail": {
+        "conclusion": "NAHAマラソンは暑さ指数が複数地点で基準に達し、医療体制への影響を理由に大会史上初めて競技を打ち切った。",
+        "facts": [
+          "約3万人がエントリーした第40回大会は午前9時に始まった。",
+          "実施本部は午後0時45分に競技打ち切りを発表した。",
+          "午後0時20分までに中間地点を通過したランナーには記録付き完走証とメダルを授与する。"
+        ],
+        "background": [
+          "暑さ指数は気温や湿度などから熱中症の危険度を判断する指標として使われた。"
+        ],
+        "explanation": [
+          "複数地点で指標が基準に達し、競技継続が医療体制に影響するおそれがあることが打ち切り判断につながった。"
+        ],
+        "implications": [
+          "走行中の参加者は競技を継続できず、証明書とメダルの扱いは中間地点を通過した時刻で分かれた。"
+        ],
+        "caveats": [
+          "打ち切り後の全参加者の扱い、医療対応件数、対象外ランナーへの対応は記事に示されていない。"
+        ],
+        "nextChecks": [
+          "主催者が参加者への対応、医療対応の状況、記録の扱いを追加公表するかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "NAHAマラソンの参加者は、午後0時20分までの中間地点通過が完走証とメダルの条件となるため、主催者が示す打ち切り後の対応を確認する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "打ち切り時刻、暑さ指数、医療体制への影響、証明書の条件が記事で具体的に示されているためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:49:12.000Z",
+        "httpStatus": 200,
+        "note": "FNNの記事本文を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-12",
+      "title": "九州3県に線状降水帯の直前予測、12月の雨量記録も更新",
+      "sourceUrl": "https://tenki.jp/forecaster/t_yoshida/2026/12/06/41549.html",
+      "sourceName": "日本気象協会 tenki.jp",
+      "publishedAt": "2026-12-06T08:15:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "気象庁は12月6日午前7時19分、福岡・大分・佐賀の一部に、3時間以内に線状降水帯が発生する可能性が高まったとする気象防災速報を出した。活動が活発な前線と低気圧の影響で、同日朝には九州から東北まで雨雲が広がり、九州・中国地方では雷雲も発達していた。",
+        "午前7時40分までの1時間雨量は山口県萩市で62.5ミリ、長崎県対馬市厳原で49.5ミリとなり、各地で12月の観測史上1位を更新した。前線上の低気圧が北陸付近へ進む一方、前線には暖かく湿った空気が流れ込み、西日本と東日本で不安定な大気が続くという見通しだった。",
+        "速報は福岡の福岡・北九州・筑豊・筑後、大分の北部・西部、佐賀の南部を対象とした。九州・中国だけでなく北陸、四国、近畿、東海でも1時間30ミリ以上の激しい雨や50ミリ以上の非常に激しい雨が予想されたが、線状降水帯の実際の発生地点と継続時間は予報段階では定まっていない。"
+      ],
+      "comment": "今回の速報は、すでに強い雨が観測された状況で、同じ地域に非常に激しい雨が続く線状降水帯の可能性を3時間前から示したものです。萩市の62.5ミリ、厳原の49.5ミリはいずれも1時間雨量で、12月の記録更新が起きた地点もありました。前線と低気圧へ暖湿な空気が流れ込むため、強雨域は九州・中国から北陸、四国、近畿、東海へも広がる見通しとされ、対象地域では土砂災害、低地の浸水、河川の増水・氾濫が同時に注意対象になりました。",
+      "articleDetail": {
+        "conclusion": "前線と低気圧による12月として異例の強雨の中、福岡・大分・佐賀の一部で線状降水帯が発生する可能性が高まった。",
+        "facts": [
+          "気象庁は12月6日午前7時19分、福岡・大分・佐賀の一部へ線状降水帯直前予測の気象防災速報を出した。",
+          "午前7時40分までの1時間に萩市で62.5ミリ、厳原で49.5ミリを観測し、各地で12月の1位記録を更新した。"
+        ],
+        "background": [
+          "福岡県にはレベル4の大雨危険警報や土砂災害危険警報が発表されている地域があった。"
+        ],
+        "explanation": [
+          "東へ進む低気圧と南下する前線に暖湿な空気が流入し、大気の不安定化と強い雨雲の発達につながる見通しだった。"
+        ],
+        "implications": [
+          "速報対象地域では、非常に激しい雨が同じ場所で続く場合に、土砂災害・浸水・河川増水の危険度が急激に上がる。"
+        ],
+        "caveats": [
+          "これは発生可能性を示す予測であり、線状降水帯の発生地点、継続時間、被害の規模はこの時点で確定していない。"
+        ],
+        "nextChecks": [
+          "速報対象地域での線状降水帯の発生実績と、低気圧の進行に伴う北陸から東海の雨量が次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "福岡・大分・佐賀の速報対象地域の住民と自治体は、3時間以内に線状降水帯が発生する可能性が高まった条件で避難情報や危険区域への対応を判断します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "12月の1時間雨量記録が更新される中で、線状降水帯が生じれば災害の危険度が急激に高まるとされたためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "日本気象協会の記事本文と公開時刻を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-sns",
+      "title": "子どものSNSは一律禁止を見送り、年齢確認と保護措置を義務化へ",
+      "sourceUrl": "https://k-tai.watch.impress.co.jp/docs/news/2162813.html",
+      "sourceName": "ケータイ Watch",
+      "publishedAt": "2026-12-08T14:17:26+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "こども家庭庁の有識者検討会と作業部会は12月7日、青少年インターネット環境整備法の見直しに向けた報告書骨子を示した。一定年齢未満の子どものSNS利用を法律で一律に禁じる案は、利用による学びやつながりへの影響、心身への影響に関する科学的根拠と社会的合意が十分でないとして、現時点では見送る方向となった。",
+        "代わりに、レコメンド機能や無限スクロール機能と利用者間の交流機能を持ち、子どもの利用が一定規模以上のサービス提供者を規制対象にする。対象事業者にはリスク評価、年齢・発達段階に応じた保護措置、取組状況の公表、自己申告だけに頼らない合理的な年齢確認を義務付ける構想で、マイナンバーカードや通信事業者の年齢情報の利用例も挙げられた。",
+        "低リスクと判断されるメッセージ交換や商品レビューのサービスは、機能基準を満たしても対象から除く考えが示された。社会的影響が大きい提供者は国への定期報告による点検を受け、重大な命令違反には罰金を含む措置を想定するが、対象規模、年齢確認の組合せ、スマートフォン以外の機器への適用範囲は今後の指針・ガイドラインで詰められる。"
+      ],
+      "comment": "現行法がフィルタリングの普及や民間の自主的な取組を軸にしてきたのに対し、骨子はサービスの設計・提供者へ法的義務を置く方向を明確にしました。対象は子どもが一定規模で利用し、レコメンドや無限スクロールと交流機能を併せ持つサービスを想定します。年齢確認だけでなく、リスク評価、発達段階別の保護措置、取組の公表を組み合わせ、影響の大きい事業者には定期報告も求める構成です。一律の利用禁止や年齢区分そのものは決めず、具体的な基準は政府の基本指針へ委ねる段階です。",
+      "articleDetail": {
+        "conclusion": "子どものSNS利用の一律禁止は見送られ、一定のデジタルサービス提供者に年齢確認と保護措置を義務付ける方向が示された。",
+        "facts": [
+          "12月7日の合同会議で、青少年インターネット環境整備法見直しの報告書骨子が示された。",
+          "対象事業者には年齢確認、リスク評価、年齢・発達段階別の保護措置、取組状況の公表を義務付ける方向である。"
+        ],
+        "background": [
+          "オンラインゲームの課金、長時間利用、犯罪被害・加害、誹謗中傷、偽・誤情報、生成AI悪用など、子どもを巡るリスクの多様化が背景にある。"
+        ],
+        "explanation": [
+          "対象はレコメンドや無限スクロールのようなリスクにつながり得る機能と、利用者間の情報流通・交流機能を併せ持ち、子どもに一定規模で使われるサービスとする。"
+        ],
+        "implications": [
+          "対象事業者は、自己申告だけに依存しない年齢確認と保護措置を実装・公表し、特に影響が大きい場合は国の継続的な点検に対応する。"
+        ],
+        "caveats": [
+          "年齢による一律禁止は社会的合意と科学的根拠が十分でないと整理され、対象サービスの規模基準も未定である。"
+        ],
+        "nextChecks": [
+          "政府が基本指針と事業者向けガイドラインで、年齢確認手法、対象規模、端末・OS事業者に求める技術的保護手段をどう定めるかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "対象となるデジタルサービス提供者は、基本指針とガイドラインで年齢確認や保護措置の具体的基準が示された時点で実装と公表の対応を判断します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "一律禁止を採らず、リスク機能と子どもの利用規模を基準に、提供事業者の年齢確認と保護措置を制度化する骨子だからです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "報告書骨子を伝える記事本文と公開時刻を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-eu-2027",
+      "title": "EUがデジタルユーロ創設で合意、2027年に試験運用へ",
+      "sourceUrl": "https://www.47news.jp/15358542.html",
+      "sourceName": "47NEWS（共同通信）",
+      "publishedAt": "2026-12-10T13:27:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "その他"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "欧州連合（EU）加盟国と欧州議会は12月10日、中央銀行デジタル通貨（CBDC）「デジタルユーロ」の創設で合意したと発表した。キャッシュレス決済に対応する通貨として、2027年に試験運用を始め、その後に欧州中央銀行（ECB）が発行する見通しで、実現すれば日米欧の主要中央銀行では初めてとなる。",
+        "報道によると、デジタルユーロは店頭の買い物でスマートフォンのアプリなどを使って手数料無料で決済する仕組みを想定する。中央銀行が発行するデジタル通貨を日常決済に使うことで、ビザやマスターカードなど米国企業が握る決済インフラへの依存を低減し、通貨主権を確保する狙いもある。",
+        "今回示されたのは創設合意と2027年の試験運用開始という工程であり、参加する利用者・店舗の範囲、具体的な試験の設計、ECBによる正式発行の時期は報道内で明らかにされていない。利用範囲と導入条件は、試験運用以降の発表で確認する必要がある。"
+      ],
+      "comment": "デジタルユーロは、民間の電子決済サービスではなく、ECBが発行するCBDCを店頭決済に使う構想です。今回の合意は2027年の試験運用開始までを示すもので、スマートフォンのアプリなどによる手数料無料の決済を想定しています。背景には、カード決済インフラを提供するビザやマスターカードなどの米国企業への依存を下げ、通貨主権を確保する目的があります。利用できる店舗、参加者、正式発行の時期は未公表であり、合意直後に全域で使える制度になったわけではありません。",
+      "articleDetail": {
+        "conclusion": "EUはデジタルユーロ創設で合意し、2027年の試験運用を経てECBが発行する工程を示した。",
+        "facts": [
+          "EU加盟国と欧州議会は12月10日、デジタルユーロ創設で合意したと発表した。",
+          "2027年に試験運用が始まり、その後にECBが発行する見通しとされた。"
+        ],
+        "background": [
+          "決済インフラを握るビザやマスターカードなど米企業への依存を下げ、通貨主権を確保する狙いがある。"
+        ],
+        "explanation": [
+          "中央銀行デジタル通貨を、スマートフォンのアプリなどを通じた店頭のキャッシュレス決済に使う構想である。"
+        ],
+        "implications": [
+          "試験運用と正式発行が進めば、EUの消費者と店頭決済を扱う事業者は、既存カードとは別にECB発行の決済手段を扱うことになる。"
+        ],
+        "caveats": [
+          "記事は試験運用の参加範囲、技術仕様、導入条件、正式発行の具体的な時期を示していない。"
+        ],
+        "nextChecks": [
+          "2027年の試験運用について、ECBとEUが参加地域・利用者・店舗、評価項目、正式発行への移行条件を発表するかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "EUの消費者と店頭決済を扱う事業者は、2027年の試験運用で参加範囲と利用条件が示された時点でデジタルユーロへの対応を判断します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "加盟国と欧州議会の創設合意により、ECB発行のCBDCを日常の店頭決済へ使う試験工程が示されたためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "共同通信配信記事の本文と公開時刻を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-afd",
+      "title": "AfD候補が州首相に、ザクセン＝アンハルトで戦後初の極右州政府",
+      "sourceUrl": "https://www.khsu.org/2026-12-08/a-far-right-party-will-lead-a-german-state-for-the-first-time-since-the-nazi-era",
+      "sourceName": "KHSU / Associated Press",
+      "publishedAt": "2026-12-08T07:29:28Z",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "ドイツのザクセン＝アンハルト州議会は12月8日、極右とされるドイツのための選択肢（AfD）の候補ウルリヒ・ジークムントを州首相に選出した。第1回投票では敗れたものの、第2回投票で絶対多数を得て当選し、第二次世界大戦後初めて極右政党がドイツの州政府を率いることになると報じられた。",
+        "州議会は83議席で、AfDは39議席を保有する。ジークムントは第2回投票で44票を得たため、AfDの全議員が投票したと仮定すれば、他党から少なくとも5票が加わった計算になる。投票は秘密投票で行われ、選出時には複数議員が背を向けるか議場を退席し、州議会外では2,000人超が抗議した。",
+        "ドイツの16州は治安と教育を含む広い権限を持ち、AfD主導の州政府は警察、学校、国外退去執行の優先順位を決める立場となる。一方、誰が他党から投票したのかは秘密投票のため特定されず、州政府の具体的な政策と実施順序も選出時点では明らかでない。"
+      ],
+      "comment": "州首相の選出は州議会の秘密投票で行われ、AfDの39議席に対してジークムントは44票を得ました。したがって、仮にAfD議員が全員投票したなら、他党から5人が支持したことになりますが、投票者は公表されません。ザクセン＝アンハルトの州政府は、ドイツの州に委ねられた警察や教育などの分野で優先順位を定めます。同州のAfD支部は国内情報機関から右翼過激派と分類され、党はこの評価を否定しています。選出は州政府の成立を意味しますが、具体的な政策の実施内容は今後の州政府の決定に委ねられます。",
+      "articleDetail": {
+        "conclusion": "AfDのウルリヒ・ジークムントがザクセン＝アンハルト州首相に選ばれ、戦後初の極右政党主導のドイツ州政府となる。",
+        "facts": [
+          "12月8日の州議会投票で、ジークムントは第2回投票で絶対多数を得て州首相に選出された。",
+          "83議席中39議席を持つAfDの候補は44票を得た。"
+        ],
+        "background": [
+          "AfDはドイツ連邦議会で最大野党で、旧東ドイツ地域で特に強く、ザクセン＝アンハルト州支部は国内情報機関から右翼過激派と分類されている。"
+        ],
+        "explanation": [
+          "州首相は州議会の秘密投票で選ばれ、39議席では絶対多数に届かないAfD候補が他党からの票を含む44票で当選した。"
+        ],
+        "implications": [
+          "AfD主導の州政府は、警察、学校、国外退去執行に関する州の優先順位を設定でき、州行政と住民に影響する。"
+        ],
+        "caveats": [
+          "秘密投票のためAfD以外からの投票者は分からず、AfDは右翼過激派との分類が政治的動機によるものだと反論している。"
+        ],
+        "nextChecks": [
+          "新州政府が警察・教育・国外退去執行についてどの政策を正式決定するか、州議会と連邦参議院でどう行動するかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ザクセン＝アンハルト州の住民と州行政は、AfD主導の州政府が警察・教育・国外退去執行の優先順位を正式決定する時点で運用の変更に直面します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "AfD候補が秘密投票で絶対多数を得て、州政府が治安と教育を含む州の権限を行使する立場になったためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "AP配信記事の投票結果、州権限、公開時刻を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-eu",
+      "title": "EU、採卵鶏のケージ飼いを12年で禁止へ、雄ひよこ殺処分も廃止提案",
+      "sourceUrl": "https://topics.smt.docomo.ne.jp/article/afpbb/world/afpbb-3666687",
+      "sourceName": "AFPBB News",
+      "publishedAt": "2026-12-09T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "欧州連合（EU）は12月9日、採卵鶏のケージ飼いを域内で禁止する法案を提案した。動物福祉を高める一連の施策の一部で、卵を産まず肉用としても効率が低い雄ひよこを、生まれた直後に殺処分する慣行を廃止する案も含む。加盟国には、毛皮採取用の動物飼育を段階的に廃止するよう求める。",
+        "EUでは採卵鶏の3分の1以上、1億4300万羽超がケージ飼いされている。法案は12年間の移行期間を経てケージ飼いを禁じる仕組みで、欧州委員会は動物福祉の向上、現実的な移行期間、輸入品への同等要件を組み合わせる考えを示した。農家には設備投資のための時間と資金調達の手段、高い基準に見合う市場が必要だと担当委員は説明している。",
+        "この提案は直ちに禁止を発効させるものではなく、欧州議会の審議と加盟国の最終承認を要する。2018年に始まったケージ飼い廃止を求める市民発議は140万筆を集め、欧州委員会は2021年に法案提出を約束したが対応を先延ばしにしていた。成立時期、移行支援、輸入品への要件の具体的な執行はまだ定まっていない。"
+      ],
+      "comment": "法案の対象はEU域内の採卵鶏で、現時点では1億4300万羽超、全体の3分の1以上がケージで飼育されています。提案は12年の移行期間を置き、飼育方法の変更と雄ひよこの殺処分廃止を同時に進める内容です。欧州委員会は、輸入品にも同等要件を課す考えを示す一方、農家には設備更新の時間と資金調達の手段が必要だと説明しています。法案は欧州議会と加盟国の承認を経る必要があり、最終的な発効時期や移行支援の内容は、提案段階では決まっていません。",
+      "articleDetail": {
+        "conclusion": "EUは採卵鶏のケージ飼いを12年の移行期間後に禁じ、雄ひよこの殺処分も廃止する法案を提案した。",
+        "facts": [
+          "EUでは採卵鶏の3分の1超に当たる1億4300万羽超がケージ飼いされている。",
+          "法案はケージ飼いと、生まれた直後の雄ひよこの殺処分を廃止することを提案する。"
+        ],
+        "background": [
+          "2018年に始まったケージ飼い廃止を求める市民発議は140万筆を集め、欧州委員会は2021年に法案提出を約束していた。"
+        ],
+        "explanation": [
+          "法案は12年間で域内のケージ飼いを禁止へ移行し、欧州議会の審議と加盟国の最終承認を経て制度化する工程である。"
+        ],
+        "implications": [
+          "採卵農家は移行期間中に飼育設備を変更する必要があり、輸入品にも同等要件が適用されれば域外の供給者にも影響が及ぶ。"
+        ],
+        "caveats": [
+          "提案段階であり、最終承認の時期、農家の資金調達手段、輸入品要件の実施方法は決まっていない。"
+        ],
+        "nextChecks": [
+          "欧州議会と加盟国が法案をどう修正・承認するか、12年の移行を支える資金措置と輸入品の同等要件がどう示されるかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "EU域内の採卵農家と輸入品の供給者は、法案が最終承認されて12年の移行要件と同等基準が確定する時点で設備・供給の対応を判断します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "域内の1億4300万羽超に及ぶ飼育方式を12年で移行し、輸入品にも同等要件を組み合わせる提案だからです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "AFPBB News配信の法案内容を掲載する記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-topic-32",
+      "title": "スギ薬局の課長死亡を労災認定、月またぎの残業を週単位で管理へ",
+      "sourceUrl": "https://www.asahi.com/articles/ASVDB2216VDBOIPE00GM.html?iref=com_7_04",
+      "sourceName": "朝日新聞",
+      "publishedAt": "2026-12-10T15:35:39+09:00",
+      "collectedAt": "2026-12-10T23:08:14.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "スギ薬局の総務課長だった40代男性が2024年2月に死亡した事案を、半田労働基準監督署が過労死として労災認定していたことが分かった。男性は死亡3日前にインフルエンザと診断された後も在宅勤務を続け、自宅でパソコンを開いたまま亡くなったと遺族側らが説明している。",
+        "死亡直前1カ月の時間外労働は115時間だった。親会社のスギホールディングスが管理していた月別の残業時間は2024年1月が約79時間、2月が約61時間であり、月ごとの区切りだけでは死亡前1カ月にまたがる負荷をそのまま表せない。同社は月単位に加え、月をまたぐ残業が分かる週単位の管理を導入するという。",
+        "記事は死因を脳・心臓疾患としており、労災認定の具体的な判断過程、業務内容、週単位管理の開始時期や対象範囲は示していない。今回確認できるのは、同社が約1,886店を展開する中で、当該事案後に残業時間の把握方法を変えるとしている点までである。"
+      ],
+      "comment": "労災認定の報道では、死亡直前1カ月の115時間という集計と、会社側が記録していた1月約79時間・2月約61時間の月別集計が併記されている。これは、暦月で管理した数値だけでは月境をまたぐ連続した労働負荷を読み取りにくいことを示す材料になる。男性はインフルエンザの診断後も在宅で業務を続けていたとされ、勤務場所が自宅であっても時間外労働の把握から外れるものではない。スギHDが週単位の管理を導入するとしたのは、この把握単位を変更する対応であり、具体的な導入時期や認定の詳細は未公表である。",
+      "articleDetail": {
+        "conclusion": "スギ薬局の元総務課長の死亡は過労死として労災認定され、親会社は月をまたぐ残業を把握するため週単位の管理を導入するとした。",
+        "facts": [
+          "半田労働基準監督署は、2024年2月に死亡したスギ薬局の元総務課長を過労死として労災認定した。",
+          "死亡直前1カ月の時間外労働は115時間で、男性はインフルエンザ診断の3日後ではなく、診断から3日後に亡くなるまで在宅勤務を続けたとされる。",
+          "会社の月別記録は2024年1月が約79時間、2月が約61時間だった。"
+        ],
+        "background": [
+          "男性はスギ薬局に約25年間勤務し、死因は脳・心臓疾患と報じられた。"
+        ],
+        "explanation": [
+          "月別の残業集計では、1月末から2月初めに連続した勤務時間を別々の数字に分けるため、同社は月をまたぐ時間外労働を見えるよう週単位の管理へ改める。"
+        ],
+        "implications": [
+          "スギ薬局の従業員と管理者にとって、在宅勤務を含めて月境をまたぐ残業が続く場合、その連続した時間も把握対象となる。"
+        ],
+        "caveats": [
+          "記事には労災認定の詳細な判断理由、男性の担当業務、週単位管理の対象部署・開始時期は記載されていない。"
+        ],
+        "nextChecks": [
+          "スギHDが示す週単位管理の導入時期、対象範囲、再発防止策の内容と、労災認定に関する追加公表が判断を更新する情報となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "スギ薬局の従業員と管理者は、在宅勤務を含む残業が月をまたいで続く場合、週単位の管理が導入される時点で把握方法が変わります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "労災認定、死亡前1カ月の115時間、会社が記録した月別時間と週単位管理への変更は報じられている一方、認定理由と制度の実施詳細は公表されていないためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T23:08:14.000Z",
+        "httpStatus": 200,
+        "note": "朝日新聞の報道本文を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-90-sf-800",
+      "title": "国会図書館の個人送信、早川・創元のSF系約790点を館外閲覧へ",
+      "sourceUrl": "https://huyukiitoichi.hatenadiary.jp/entry/2026/12/10/151510",
+      "sourceName": "基本読書",
+      "publishedAt": "2026-12-10T15:15:10+09:00",
+      "collectedAt": "2026-12-10T23:08:14.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "hatena"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "国立国会図書館は2026年12月、デジタルコレクションに収録する約52万点を館内限定公開から、個人向け・図書館向けのデジタル化資料送信サービスへ切り替えた。公開対象リストを基にした紹介では、早川書房と東京創元社のSF系レーベルだけで約790点が館外から読める対象になったという。",
+        "対象は主に1988年から2000年までに整理された国内刊行図書のうち、所定の手続きで入手困難と確認された資料である。早川・創元の抽出数は約2,950点、そのうちSF系は上下巻を別に数えて約790点で、『世界SF全集』は全35巻中、第28巻を除く34巻が対象に入った。資料を開くと本文画像を読め、PCでは1回最大100コマを利用者IDと氏名入りのPDFとして出力できる。",
+        "利用には日本国内居住者の本登録と本人確認、国立国会図書館サーチへのログイン、利用規約への同意が必要で、サービス自体は無料である。一方で対象資料は後から外れることがあり、約790点は紹介者が公開リストをレーベルで数えた値であるため、個別資料の送信継続や更新後の点数は一覧で確認する必要がある。"
+      ],
+      "comment": "今回の変更は、館内でしか読めなかったデジタル化資料の一部について、利用資格を満たす個人へ送信経路を広げたものだ。紹介記事の約790点は、早川書房・東京創元社の約2,950点からSF系レーベルを抽出し、上下巻を別々に数えた集計である。対象資料は1988年から2000年に整理された国内刊行図書の一部で、入手困難の確認を経たものに限られる。日本国内で本登録を済ませ、ログインと規約同意をした利用者は本文画像を閲覧できるが、現在購入可能な版や送信対象から外れた資料まで利用可能になるわけではない。",
+      "articleDetail": {
+        "conclusion": "国立国会図書館の個人向け送信対象に、早川書房・東京創元社のSF系レーベル約790点を含む資料が加わり、条件を満たす利用者は館外で本文画像を読めるようになった。",
+        "facts": [
+          "デジタルコレクションの約52万点が、館内限定公開から個人向け・図書館向けの送信サービスへ切り替えられた。",
+          "早川書房・東京創元社の抽出約2,950点のうち、SF系レーベルは約790点である。",
+          "『世界SF全集』は全35巻のうち第28巻を除く34巻が送信対象に入った。"
+        ],
+        "background": [
+          "対象は主に1988年から2000年までに整理された国内刊行図書の一部で、所定の手続きによって入手困難と確認された資料である。"
+        ],
+        "explanation": [
+          "本登録済みの利用者が国立国会図書館サーチにログインし規約へ同意すると、デジタルコレクションの送信対象資料で本文画像を開ける。"
+        ],
+        "implications": [
+          "日本国内に住み本人確認を伴う本登録を済ませた利用者は、送信対象に残る資料を自宅から閲覧し、PCでは1回最大100コマをPDFにできる。"
+        ],
+        "caveats": [
+          "約790点は紹介者によるレーベル抽出で上下巻を別数とした値であり、送信対象は後から外れる場合がある。"
+        ],
+        "nextChecks": [
+          "国立国会図書館の対象リスト更新と、個別資料が個人向け送信に残るかどうかが、実際に閲覧できる範囲を更新する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "国立国会図書館の利用者は、日本国内居住者として本登録と本人確認を済ませ、資料が送信対象に残る場合に自宅から本文画像を閲覧できます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "約52万点の切替、約790点というレーベル抽出、利用条件とPDFの上限は記事に示されている一方、対象資料は変更され得るためです。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T23:08:14.000Z",
+        "httpStatus": 200,
+        "note": "基本読書の記事と記載された利用条件を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-openai-anthropic",
+      "title": "OpenAIとAnthropic、暗号の数学的弱点を報告し2027年前半へ移行前倒し",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "sourceName": "Anthropic",
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "collectedAt": "2026-12-10T23:03:20.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "テクノロジー",
+        "セキュリティ"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "AnthropicとOpenAIは、両社が未公開モデルを試験する中で、インターネットを保護する暗号の一部に数学的な弱点をそれぞれ見つけたと共同で公表した。発見を米政府へ報告し、開示内容と時期を協議してきたとしている。両社は自社システムの暗号移行を、数年先としていた計画から2027年前半へ前倒しする。",
+        "声明は、脆弱性が新たに生じたものではなく、基礎となる数学に従来から存在したものだと説明する。NISTの耐量子暗号標準には影響せず、一般利用者に直ちに脅威を及ぼすものでもないという。両社は発見へのアクセスを制限し、最も能力の高いモデルの安全対策も強化した上で、商用・社内モデルが広範な暗号への新たな攻撃開発を助けないよう措置を増やすとしている。",
+        "影響する暗号方式、実装、発見手法、正確な発見時期は公開されていない。したがって、外部の運用者が自組織の具体的な脆弱性をこの声明だけで判定することはできない。両社はNSAの耐量子暗号移行の呼びかけを支持しており、重要システムの完了をさらに早めるとしたが、システム別の期限は示していない。"
+      ],
+      "comment": "共同声明が伝える中心は、公開済みの攻撃手法ではなく、未公開モデルの能力評価で見つけた弱点を両社が米政府へ報告し、開示を抑制しながら移行計画を前倒ししたことにある。NISTの耐量子暗号標準に影響せず、一般利用者への差し迫った脅威ではないという説明は、直ちに特定製品を停止する通知とは区別すべき材料になる。一方で、暗号方式、実装範囲、発見手法は伏せられているため、この発表から個別システムの影響有無は導けない。両社自身が移行を2027年前半へ早め、重要システムではそれ以前に終えるとしたことは、具体的な弱点の公開を待たず、耐量子暗号への移行時期を扱う文脈として位置付けられる。",
+      "articleDetail": {
+        "conclusion": "AnthropicとOpenAIは未公開モデルが発見した暗号の数学的弱点を米政府へ報告し、詳細を伏せたまま自社の暗号移行を2027年前半へ前倒しした。",
+        "facts": [
+          "両社は未公開モデルの試験で暗号の一部にある数学的弱点を別々に発見し、米政府へ報告した。",
+          "自社システムの移行は2027年前半へ早め、重要システムはそれより早く完了させる方針である。"
+        ],
+        "background": [
+          "声明によれば、弱点は基礎数学に従来から存在し、NISTの耐量子暗号標準とは無関係である。"
+        ],
+        "explanation": [
+          "モデルの暗号能力を公開前に試験し、発見内容へのアクセスを制限して政府と開示を協議することで、攻撃に使える詳細の拡散を抑えながら防御側の準備時間を確保する。"
+        ],
+        "implications": [
+          "広く使われる暗号を運用する組織は、具体的な影響範囲が明かされない段階でも、耐量子暗号への移行計画と重要システムの完了時期を確認する文脈になる。"
+        ],
+        "caveats": [
+          "影響する方式・実装、発見手法、正確な発見時期は非公開で、一般利用者への差し迫った脅威はないと両社は説明している。"
+        ],
+        "nextChecks": [
+          "米政府、NSA、両社が追加開示する影響範囲と移行指針、ならびに両社の重要システム別の移行完了時期が判断を更新する情報となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "広く使われる暗号を運用する組織は、影響範囲の追加開示と2027年前半までに前倒しされた移行条件に応じて耐量子暗号への切替時期を判断します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "両社が脆弱性の詳細を公開せず、NIST標準と一般利用者への即時の脅威は対象外と説明する一方、自社の移行期限を具体的に前倒ししたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T23:03:20.000Z",
+        "httpStatus": 200,
+        "note": "Anthropicの共同声明を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-anthropic-id-wag",
+      "title": "Anthropic、エージェント別の短命認証で共有鍵を置き換えるWAGをベータ提供",
+      "sourceUrl": "https://claude.com/resources/articles/workload-authorization-grant",
+      "sourceName": "Claude by Anthropic",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "collectedAt": "2026-12-10T23:03:20.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "テクノロジー",
+        "セキュリティ"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Anthropicは12月8日、エージェントがツールやシステムへアクセスする際に、追跡可能なIDと限定した権限を使う公開標準Workload Authorization Grant（WAG）への対応を発表した。Claude TagとClaude Managed Agentsでベータ提供し、個人のログインや組織共用のAPIキーに依存していた認可を、エージェント単位の資格情報へ移すことを狙う。",
+        "WAGはOAuthを基礎とし、プラットフォームが各エージェントへ短命の資格情報を出す。エージェントはそれを認可サーバーへ提示し、サーバーが信頼するプラットフォーム由来かを確認して、権限範囲を絞ったアクセストークンを返す。共有鍵がなければ、特定のエージェントを失効させる際に他の配備の鍵まで交換する必要がなく、要求をエージェントごとに追跡できる。",
+        "Claude Tagは公開ベータだが、Claude Managed Agentsはホスト型・セルフホスト型とも非公開ベータである。Datadog、PostHog、Defaktoは対応を表明し、Oktaは開発中とされる。標準はAnthropic、Defakto、Okta、OpenAI、Ping Identityの技術者らによるIETF草案で、対応製品と標準化の進展が実際の適用範囲を決める。"
+      ],
+      "comment": "WAGは、エージェントが一人の利用者の代理を超えてチームや組織のために動くと、共有APIキーやサービスアカウントでは「どのエージェントか」「必要最小限の権限か」「一体だけ止められるか」を扱いにくい、という認可上の問題に向けたものだ。短命資格情報をエージェントごとに発行し、認可サーバーで信頼元を検証してスコープ付きトークンを返すため、失効も個別に行える。もっとも、これはすべてのエージェント環境で直ちに利用できる仕組みではない。Claude Tagは公開ベータ、Claude Managed Agentsは非公開ベータであり、MCPサーバーとID基盤もWAG対応が必要になる。IETF草案段階である点を含め、導入範囲は対応する実装の拡大に依存する。",
+      "articleDetail": {
+        "conclusion": "Anthropicは、エージェント別の短命資格情報で共有鍵を置き換え、個別追跡と権限失効を可能にするWAGをClaude製品でベータ提供した。",
+        "facts": [
+          "WAGはOAuthを基礎にした公開標準で、Claude TagとClaude Managed Agentsが対応する。",
+          "Claude Tagは公開ベータ、Claude Managed Agentsはホスト型・セルフホスト型とも非公開ベータである。"
+        ],
+        "background": [
+          "チームや組織を代行するエージェントが共有APIキーまたはサービスアカウントを使うと、呼び出し元の識別、最小権限、個別失効が困難になる。"
+        ],
+        "explanation": [
+          "プラットフォームが各エージェントへ短命資格情報を発行し、認可サーバーが信頼元を検証後、エージェントの権限に絞ったアクセストークンを返す。"
+        ],
+        "implications": [
+          "対応する企業は、共有鍵を一括交換せずに対象エージェントのアクセスを取り消し、MCPサーバーをまたぐ要求をエージェント単位で追跡できる。"
+        ],
+        "caveats": [
+          "標準はIETF草案で、対応はClaude製品のベータと一部のMCPサーバー・ID基盤に限られ、Oktaは開発中である。"
+        ],
+        "nextChecks": [
+          "IETF草案の進展、OktaなどID基盤の対応完了、Claude Managed Agentsの一般提供時期と、対応MCPサーバーの拡大が確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "複数のエージェントを運用する企業は、接続先のMCPサーバーとID基盤がWAGに対応した場合に限り、共有鍵を使わず個別のアクセス失効へ運用を変えられます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "エージェント別の短命資格情報による追跡・失効の仕組みは明確だが、提供はベータであり、対応製品と標準化はまだ限定的だからです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T23:03:20.000Z",
+        "httpStatus": 200,
+        "note": "Claudeの公式製品更新を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-google-nano-banana-3",
+      "title": "GoogleのNano Banana 3、画像をレイヤー分割し透明背景まで編集可能に",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "sourceName": "Google",
+      "publishedAt": "2026-12-08T17:00:00+00:00",
+      "collectedAt": "2026-12-10T23:08:14.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Googleは12月8日、画像モデル「Nano Banana 3」を発表した。画像内の物体を選んで他の場面を保ったまま編集する機能に加え、平面画像を編集可能なレイヤーへ分割し、透明背景の素材を作れるようにした。Geminiアプリ、Google AI Studio、Gemini API、Google Flowなどへ順次展開する。",
+        "レイヤー分割では、背景、物体、テキストを別々にし、分けた要素の背後に元は見えなかった部分を補うため、一つのレイヤーを直しても他を乱さないとしている。タップ、落書き、指示文で物体の画素境界を切り出す方式で、ネイティブ出力は1Kと2K、選択肢として4Kと8Kへのアップスケールを用意する。生成・編集画像にはSynthIDの不可視透かしとC2PA Content Credentialsを付ける。",
+        "利用できる製品面と機能は提供先ごとに異なり、開発者向けのGemini APIは有料ティアで提供する。Googleは直前世代との定量比較、ベンチマーク、API料金、地域別の完全な提供時期をこの発表で示していない。そのため、今回の内容は公式が示した編集機能と提供経路の範囲で読む必要がある。"
+      ],
+      "comment": "Nano Banana 3の変更点は、生成した一枚絵を再生成するだけでなく、物体・背景・テキストを別々に扱う編集工程へ寄せたことにある。レイヤーへ分ける際に隠れていた領域を補うため、特定の要素を直しても残りの場面を維持する仕組みを公式は説明している。透明背景の出力、4K・8Kへのアップスケール、複数ターンでの一貫性も同時に掲げた。利用経路はGeminiアプリ、Google AI Studio、Google Flow、APIなどに分かれ、APIは有料ティアであり、全機能がどの製品で使えるかは共通ではない。性能の数値比較や料金は発表に含まれない。",
+      "articleDetail": {
+        "conclusion": "GoogleはNano Banana 3で、物体単位の編集、隠れた領域を補うレイヤー分割、透明背景の作成を提供し、複数のGemini製品面へ展開する。",
+        "facts": [
+          "Nano Banana 3は、画像内の物体を選び、残りの場面を保ったまま編集できるとしている。",
+          "平面画像を背景・物体・テキストのレイヤーに分け、隠れていた部分を補う機能を示した。",
+          "ネイティブ出力は1Kと2Kで、4Kと8Kへのアップスケールを選べる。"
+        ],
+        "background": [
+          "公式発表では、ユーザーから寄せられた細かな制御、透明背景、一貫したキャラクター、複数ターン編集への要望に対応するモデルとして位置付けられている。"
+        ],
+        "explanation": [
+          "タップ、落書き、または文章の指示から物体の画素境界を認識して切り出し、画像をレイヤーに分けた際には各要素の背後を補うことで、対象だけを編集できるようにする。"
+        ],
+        "implications": [
+          "Geminiアプリ利用者、制作ツールの利用者、API開発者は、利用する製品と契約条件が対応する場合、全体を作り直さずに物体単位の編集や透明背景の素材作成を行える。"
+        ],
+        "caveats": [
+          "機能の提供は製品ごとに異なり、発表では直前世代とのベンチマーク比較、API料金、地域別の完全な提供日程は公表されていない。"
+        ],
+        "nextChecks": [
+          "Gemini APIの料金と各製品面での機能差、地域別の展開完了、第三者による編集品質・一貫性の評価が利用範囲を更新する情報となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Geminiの利用者、制作ツールの利用者、API開発者は、利用する製品と有料ティアがNano Banana 3の機能に対応した場合に物体単位の編集へ移れます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "レイヤー分割、透明背景、出力解像度、提供経路は公式に示される一方、性能比較、料金、製品別の全機能は未公表または製品ごとに異なるためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T23:08:14.000Z",
+        "httpStatus": 200,
+        "note": "Google公式発表を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-google-gemini-claude-openai",
+      "title": "Google、企業向けGemini agentを世界展開　Claudeを選択可能に",
+      "sourceUrl": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "sourceName": "Google",
+      "publishedAt": "2026-12-09T14:30:00+00:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Googleは、企業向けのGemini agentを世界展開し、Google Workspace内から複数段階の業務を開始できる機能を追加した。10月に一部顧客へ提供を始めた単一エージェントを、GmailやSheetsを含む日常の業務環境へ広げる変更である。",
+        "GmailのAI Inboxでは、許可を得た1クリックから返信の下書き、Sheetsへのデータ取り込み、日程調整を始められる。Jira、Microsoft 365、Salesforce、ServiceNow、Slackなどとも接続し、反復作業にはコード不要の専門エージェント「minis」を使う。個人用minisは個人のワークフロー向け、チーム用minisはチーム間の継続的な調整向けで、後者には専用のWorkspaceアカウントが与えられる。",
+        "管理者はGemini 4群に加え、Claude Opus 5.5とClaude Sonnet 5.5を選択でき、OpenAIモデルは翌週にプレビュー提供される予定だ。DatabricksとSnowflakeへの自然言語クエリ、Knowledge Catalogもプレビュー段階であり、利用可能地域、料金、OpenAIモデルの詳細、Googleが掲げる性能値の測定条件は今回の発表で明らかになっていない。"
+      ],
+      "comment": "今回の対象は、モデルを切り替えるチャット画面だけではなく、企業データと業務アプリへの接続、権限に基づく参照、作業を担うminisを一体で提供する点にある。GoogleはKnowledge Catalogが認可済みのレコードだけを見ると説明し、チーム用minisには独自のWorkspaceアカウントを持たせる。管理者はGemini 4に加えてClaude Opus 5.5またはClaude Sonnet 5.5を選択でき、OpenAIモデルは翌週プレビュー予定であるため、導入時のモデル選択とデータアクセス設定は同じ管理範囲で扱われる。",
+      "articleDetail": {
+        "conclusion": "GoogleはGemini agentを世界の企業へ広げ、Workspaceと業務アプリをまたぐ実行機能にClaudeを加え、OpenAIモデルのプレビューも予定した。",
+        "facts": [
+          "Googleは10月に一部顧客へ始めたGemini agent for businessを、12月9日から世界へ拡大した。",
+          "管理者はClaude Opus 5.5とClaude Sonnet 5.5を選べ、OpenAIモデルは翌週にプレビュー提供される予定である。"
+        ],
+        "background": [
+          "Googleによると、Fortune 100の約90%がGeminiを使い、AIサービス全体で知識労働向けシートを1億席超販売している。"
+        ],
+        "explanation": [
+          "エージェントはWorkspace、Jira、Microsoft 365、Salesforce、ServiceNow、Slackなどに接続し、権限を得た作業を一つのプロンプトから実行する。minisは個人用とチーム用に分かれ、チーム用は専用アカウントで協働する。"
+        ],
+        "implications": [
+          "利用企業では、各minisに必要な知識へのアクセスを与えた場合に、オンボーディング、週次パイプライン報告、ローンチ準備などの反復作業をエージェントへ割り当てられる。"
+        ],
+        "caveats": [
+          "DatabricksとSnowflakeへの自然言語クエリ、Knowledge Catalog、OpenAIモデルはプレビューを含む。回答精度約4倍、遅延最大33%低下、トークン最大75%減というGoogleの数値は測定条件が本文にない。"
+        ],
+        "nextChecks": [
+          "Googleが翌週予定したOpenAIモデルのプレビューで、対象モデル、地域、料金、管理者向けの権限設定を示すかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Google Workspaceを使う企業の管理者は、Claudeを含むモデル選択とminisのデータアクセスを設定し、OpenAIモデルのプレビューが翌週に始まる条件で運用を判断する必要があります。",
+        "currentReaction": null,
+        "assessment": "判断には早い",
+        "assessmentComment": "Workspaceと外部業務アプリへの接続、権限付きの企業データ参照、複数モデルの選択を同じ企業向けエージェントにまとめる発表であり、OpenAIモデルはまだ翌週のプレビュー予定だからです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Googleの公式発表を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-microsoft",
+      "title": "Microsoft、最先端AIの政府評価と公開停止権限を提言",
+      "sourceUrl": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "sourceName": "Microsoft",
+      "publishedAt": "2026-12-08T12:00:02+00:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Microsoftは、先端AIの安全に関する白書を公表し、公開前の政府評価と、危険と判断されたモデルの公開を停止・延期して安全改善を求める法的権限を提案した。企業による自己規制を補完する制度として、米議会に2027年前半の超党派による包括的なAI安全法制を求めている。",
+        "提言は五つの柱で、最も危険なAI能力の開発・利用への法的制限、先端モデルの政府評価、クラウド事業者による顧客確認を含む悪用対策、AIインシデントへの対応力、国際協力を挙げた。エージェントについては、データ、ツール、資格情報、重要操作に対する権限を知能部分から分離し、固有のIDと明示的な許可、外部から強制できる停止手段を置く構成を示している。",
+        "評価と公開停止の対象は「真の最先端」のモデルに限るべきだとし、小規模企業やオープンウェイトの生態系へ一律に広げれば過度な負担になるとしている。対象基準、評価機関、法案の具体的な手続きは未定であり、技術の進展に合わせて最先端の定義を更新する必要があるというのが同社の立場である。"
+      ],
+      "comment": "これは規制案であって、評価制度や公開停止権限がすでに導入されたという発表ではない。Microsoftは自主規制、第三者評価、取締役会の監督を政府評価が置き換えるのではなく補完すると位置付ける。また、オープンウェイトモデルの保護策をモデル内部だけに求めず、クラウド事業者と重要用途でのKYCへ広げる構図を示した。Microsoft Foundryでは標準アクセスのアカウント作成時にリスク比例の統制を行うと説明しており、提案はモデル開発者だけでなく、計算資源とアクセスを提供する主体にも及ぶ。",
+      "articleDetail": {
+        "conclusion": "Microsoftは、最先端AIを公開する前の政府評価と、危険なモデルの公開停止・延期を可能にする法的枠組みを提言した。",
+        "facts": [
+          "Microsoftは、危険なAI能力の制限、政府評価、顧客確認、インシデント対応、国際協力の五つを提案した。",
+          "危険と判断された最先端モデルについて、政府が公開を停止・延期し、追加の安全改善を要求できる明示的な法的権限を求めた。"
+        ],
+        "background": [
+          "同社は、米議会に2027年前半の包括的かつ野心的なAI安全法制を超党派で通すよう求めている。"
+        ],
+        "explanation": [
+          "企業の内部統制に政府評価を追加し、運用中のエージェントは知能とデータ・ツール・資格情報・重要操作への権限を分離する。外部の統制が権限境界を強制し、重要な活動を監視して停止、制約、隔離、終了できるようにする。"
+        ],
+        "implications": [
+          "最先端モデルを開発する企業は公開前評価と追加安全措置の対象になり得る。クラウド事業者は、モデル利用者の確認と高リスク能力へのアクセス統制を、悪用対策の一部として担うことが想定される。"
+        ],
+        "caveats": [
+          "提言は対象を真の最先端に絞るべきだとし、オープンウェイトモデルや小規模企業に同じ要件を広げることには反対している。具体的な基準、評価機関、法的手続きは未公表である。"
+        ],
+        "nextChecks": [
+          "2027年前半に向け、米議会でどの法案が出るか、政府評価の対象基準と公開停止の手続きがどう定義されるかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "最先端AIを開発する企業とクラウド事業者は、政府が危険と判断したモデルの公開を延期できる制度と、2027年前半の法制化に向けた対象基準を踏まえて運用を判断することになります。",
+        "currentReaction": null,
+        "assessment": "判断には早い",
+        "assessmentComment": "Microsoftの政策提言には政府評価と停止権限の方向性が示された一方、対象となる最先端の基準、評価主体、実際の法案はまだ決まっていないためです。"
+      },
+      "informationType": "意見",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Microsoftの公式ブログ記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-meta-muse-facebook-messenger",
+      "title": "Metaの個人AI「Muse」、FacebookとMessengerのチャットへ拡大",
+      "sourceUrl": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "sourceName": "TechCrunch",
+      "publishedAt": "2026-12-09T17:50:00Z",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Metaは、個人向けAIエージェントMuseを、スタンドアロンのMessengerアプリとFacebook上のMessengerチャットで使えるようにした。利用者はMuse専用アプリを開かず、既に使っているチャットスレッドからメッセージを送れるようになる。",
+        "Museは前月にInstagramのDMへ追加され、WhatsAppでも既に対応していた。今回の追加によってMetaのメッセージングサービス全体に接続面が広がる。MetaによるとMuseの利用者は1,000万人を超え、現時点で最も多い利用はショッピングである。",
+        "Metaは将来の収益化を想定し、今後数年で10億人超へ提供できる能力を構築中だと説明する一方、現在は計算資源を多く要するため、今後1年でコスト効率を10倍超に改善する目標を示した。提供地域、対象アカウント、チャット内の具体的な機能や段階的展開の条件は公表されていない。"
+      ],
+      "comment": "この変更は、Museの機能を新しい画面へ増やすというより、FacebookとMessengerで既に開いている会話の流れに入口を置く配布変更である。InstagramのDMとWhatsAppへの対応に続き、Messengerが加わったことで、利用者は専用アプリを別途開かずにMuseへメッセージを送れる。TechCrunchはMetaの説明として利用者1,000万人超とショッピング利用の多さを報じたが、地域や対象アカウント、提供開始の順序は示されていないため、実際に使えるかは各アカウントへの展開条件に左右される。",
+      "articleDetail": {
+        "conclusion": "Metaは個人向けAIエージェントMuseをFacebookとMessengerのチャットへ追加し、既存の会話画面から呼び出せるようにした。",
+        "facts": [
+          "MuseはスタンドアロンのMessengerアプリとFacebook上のMessengerチャットで利用できるようになった。",
+          "MetaによるとMuseの利用者は1,000万人超で、最も多い活動はショッピングである。"
+        ],
+        "background": [
+          "Museは前月にInstagramのDMに追加され、WhatsAppでもすでに利用できた。"
+        ],
+        "explanation": [
+          "専用アプリの画面へ移動する方式ではなく、FacebookまたはMessengerで開いているチャットスレッドにMuseへ送る入口を加えるため、会話画面からエージェントを使う形になる。"
+        ],
+        "implications": [
+          "MessengerとFacebookのチャット利用者は、対象アカウントに展開された場合、追加アプリを入れずに既存のメッセージング環境からMuseを利用できる。"
+        ],
+        "caveats": [
+          "利用者1,000万人超、ショッピングが最も多いという数値と説明はMetaによるものだ。提供地域、対象アカウント、具体的なチャット機能は今回の報道で確認できない。"
+        ],
+        "nextChecks": [
+          "Metaが提供地域と対象アカウント、段階的展開の条件、MessengerとFacebookのチャットで使える機能を公表するかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "FacebookとMessengerの利用者は、対象アカウントへの展開時に専用アプリを開かずMuseを使えるようになりますが、地域とロールアウト条件が公表されるまで利用可否は確定しません。",
+        "currentReaction": null,
+        "assessment": "判断には早い",
+        "assessmentComment": "Metaの既存メッセージング面にMuseの入口を増やす発表で、利用者数は同社が1,000万人超と説明する一方、提供地域と対象アカウント、具体的な機能範囲は明らかでないためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "TechCrunchの記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-azure-api-management-classic-cve-2026-139934-kev",
+      "title": "Azure API Management ClassicのCVE-2026-139934、基盤修正後も秘密情報のローテーションが必要",
+      "sourceUrl": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "sourceName": "CISA",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "CISAは12月4日、Microsoft Azure API Management（APIM）ClassicのCVE-2026-139934を、悪用の証拠に基づきKnown Exploited Vulnerabilities（KEV）Catalogへ加えた。Microsoftは同脆弱性をCritical、CVSS 3.1ベース9.8とし、ClassicのDeveloper、Basic、Standard、Premiumティアに対し、基盤修正だけで終わらない秘密情報のローテーションを案内している。",
+        "この問題は不適切な認可により、未認証の攻撃者が影響するAPIMインスタンスへ細工したネットワーク要求を送り、管理操作や秘密情報管理を行えるものだ。Microsoftはプラットフォーム側を11月19日に修正したが、すでに取得された資格情報を失効させる処理ではない。CISAのKEV記録では連邦民生機関の対応期限は12月7日で、悪用確認を優先度の根拠にしている。",
+        "対象外なのはAPIM v2とConsumptionティアであり、Classicでもローテーション済みの秘密情報を再度更新する必要はない。MicrosoftとCISAは被害組織数、取得された秘密情報の範囲、悪用の詳細を公開しておらず、Classic利用者はAzure Service Healthの通知で露出条件を確認することになる。"
+      ],
+      "comment": "今回のKEV追加は、クラウド基盤の修正と利用者側の復旧作業が別であることを明示している。CVE-2026-139934では、APIMの認可不備を通じて秘密情報管理に到達でき、11月19日のプラットフォーム修正は今後の侵入経路を閉じても、過去に露出した資格情報を無効にはしない。対象はClassicの4ティアで、v2とConsumptionは含まれない。CISAは悪用の証拠をKEV掲載理由としている一方、侵害件数や取得対象を公表していないため、各環境の適用範囲はService Health通知に記載された露出条件で区別される。",
+      "articleDetail": {
+        "conclusion": "APIM ClassicのCVE-2026-139934は基盤側で修正済みだが、露出した可能性のある資格情報と秘密情報は利用者側でローテーションが必要となる。",
+        "facts": [
+          "MicrosoftはCVE-2026-139934をCritical、CVSS 3.1ベース9.8として公表した。",
+          "CISAは12月4日にKEVへ追加し、連邦民生機関の期限を12月7日とした。"
+        ],
+        "background": [
+          "影響範囲はAzure API Management ClassicのDeveloper、Basic、Standard、Premiumティアで、APIM v2とConsumptionティアは対象外である。"
+        ],
+        "explanation": [
+          "未認証の攻撃者が細工したネットワーク要求で認可を迂回し、APIMサービスに対する管理操作と秘密情報管理を実行し得る。"
+        ],
+        "implications": [
+          "該当Classicインスタンスの運用者は、APIM内の資格情報・秘密情報と、APIMが参照するAzure Key Vaultの秘密情報について、露出条件に該当する場合の失効範囲を扱う必要がある。"
+        ],
+        "caveats": [
+          "公表資料は悪用件数、被害組織、取得済み秘密情報の範囲を示していない。"
+        ],
+        "nextChecks": [
+          "Azure Service Healthの追跡ID MZK9-GH0で各インスタンスの露出条件を確認し、既にローテーション済みの秘密情報が通知の対象時点に該当するかを確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Azure API Management ClassicのDeveloper、Basic、Standard、Premiumティアの運用者は、Service Healthで露出条件に該当した場合、基盤修正後でも資格情報と秘密情報をローテーションする時点で運用を変更します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "KEV掲載は悪用の証拠を前提とし、未認証で秘密情報管理へ到達し得るCritical脆弱性で、基盤修正だけでは過去の露出を解消しないためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "CISAのKEV追加とMicrosoftの脆弱性情報を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-pingidm-cve-2026-80325-80326-kev",
+      "title": "PingIDMのCVE-2026-80325／80326がKEV入り、更新後も権限操作の確認が残る",
+      "sourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "sourceName": "NVD",
+      "publishedAt": "2026-12-04T12:00:00Z",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "CISAは12月4日、Ping Identity PingIDMのCVE-2026-80325とCVE-2026-80326を、悪用の証拠に基づきKEV Catalogへ追加した。二つはいずれも認証済み利用者から権限境界を越え得る問題で、連邦民生機関向けのKEV記録では対応期限が12月7日とされた。更新によって入口を閉じても、過去に実行された操作の有無は別に扱う必要がある。",
+        "CVE-2026-80325はポリシーオブジェクトの検証を使い、認証済み利用者がIDMサーバー上で任意のスクリプトを実行できる不適切な権限割当てだ。CVE-2026-80326は管理対象オブジェクトをコピーする際にフィールド単位のアクセス制御を迂回でき、低権限利用者が権限昇格またはアプリケーションの不正制御に至り得る。CISAは二つを別々のCVEとして掲載している。",
+        "掲載資料は悪用件数、対象バージョン、侵害後の操作を明らかにしていない。したがって適用範囲はPingIDMの修正版とベンダー告知で判断する一方、認証済み利用者が前提となる二つの経路について、ポリシー検証とオブジェクト複製に関係する過去の権限・実行履歴が残るかは環境ごとに未確定である。"
+      ],
+      "comment": "CVE-2026-80325とCVE-2026-80326は、外部から無認証で入る同一型の脆弱性ではなく、いずれもPingIDMに認証済みの利用者が起点になる。前者はポリシーオブジェクト検証を通じたサーバー上の任意スクリプト実行、後者は管理対象オブジェクトのコピー時に起こるフィールド単位アクセス制御の迂回である。CISAのKEV追加は両方について悪用の証拠があることを示すが、公開資料には利用された版や侵害件数はない。このため修正版への更新と、過去に行われた権限変更・検証処理の事実確認は、同じ対応としては扱えない。",
+      "articleDetail": {
+        "conclusion": "PingIDMの二つのKEV脆弱性は認証済み利用者の権限境界を越える経路であり、更新後にも過去の権限操作と実行の事実確認が残る。",
+        "facts": [
+          "CISAは12月4日にCVE-2026-80325とCVE-2026-80326をKEVへ追加した。",
+          "KEV記録の連邦民生機関向け期限は12月7日である。"
+        ],
+        "background": [
+          "CVE-2026-80325は重要リソースへの不適切な権限割当て、CVE-2026-80326は権限の不適切な保持に分類される。"
+        ],
+        "explanation": [
+          "80325はポリシーオブジェクト検証で任意スクリプトを実行し、80326は管理対象オブジェクトのコピーでフィールド単位の制御を迂回する。"
+        ],
+        "implications": [
+          "PingIDMの運用者は、認証済み利用者が実行条件となる二つの経路について、更新適用と過去の権限・実行履歴を区別して扱うことになる。"
+        ],
+        "caveats": [
+          "公開資料は悪用件数、対象版、侵害後の操作範囲を示していない。"
+        ],
+        "nextChecks": [
+          "Ping IdentityのSECADV202607で修正版と対象範囲が更新されるか、またCISAが悪用に関する追加情報を公表するかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "PingIDMの運用者は、認証済み利用者がポリシー検証またはオブジェクト複製を使えた期間がある場合、更新後も当該操作の履歴を確認する時点で運用を変えます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "CISAが二つのCVEを悪用の証拠に基づきKEVへ掲載し、各CVEで異なる権限境界の迂回経路が示されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "CISAのKEV追加を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-jetbrains-teamcity-cve-2026-136858-12-10-kev",
+      "title": "TeamCityのCVE-2026-136858、ビルドエージェントなりすまし試行を受けKEV追加",
+      "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "sourceName": "BleepingComputer",
+      "publishedAt": "2026-12-04T14:18:19-05:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "JetBrains TeamCity On-PremisesのCVE-2026-136858は、公開翌日にビルドエージェントを奪おうとする野外の試行がwatchTowrにより観測された。CISAは12月10日にこの問題をKEV Catalogへ追加し、連邦民生機関向け対応期限を12月13日とした。影響はビルドサーバー自身だけでなく、そこへ割り当てられるジョブ、秘密情報、成果物にも及ぶ。",
+        "未認証でHTTP(S)到達可能な攻撃者は、既存の認可済みエージェントを偽装してジョブを受け取り得る。JetBrainsは、秘密情報の傍受、ビルド結果の偽装、改ざん済み成果物の公開を影響として挙げる。修正は2026.1.7、2026.2.3、2026.3に含まれ、2021.2以降には再起動不要のパッチプラグインがある。",
+        "対象はOn-Premisesであり、修正済みのTeamCity Cloudに利用者側の作業はない。JetBrainsは自社では能動的悪用を確認していないが、外部観測は試行を報告しており、成功件数や被害組織は未公表だ。server.logの非空トークンと、該当時刻の接続履歴・ビルド・成果物を突き合わせた場合にだけ成功の有無を判定できる。"
+      ],
+      "comment": "CVE-2026-136858で侵害対象になるのは、TeamCityの認可済みビルドエージェントとの信頼関係である。なりすました側がジョブを受け取れば、渡される秘密情報を読めるだけでなく、成功したように見える結果や後続工程が取り込む成果物を返せる。JetBrainsは修正版と2021.2以降のパッチプラグインを提示し、ログの非空トークンを試行の手掛かりとしている。watchTowrが公開翌日の試行を報告し、CISAも12月10日にKEVへ追加した一方、成功した侵害の件数は公開されていない。",
+      "articleDetail": {
+        "conclusion": "TeamCity On-Premisesの認可済みビルドエージェントを未認証で偽装できるため、修正とともにビルドの信頼性を履歴で確認する必要がある。",
+        "facts": [
+          "watchTowrは公開翌日に野外の試行を観測した。",
+          "CISAのKEV追加日は12月10日で、期限は12月13日である。"
+        ],
+        "background": [
+          "TeamCityのビルドエージェントはサーバーから割り当てられたジョブを実行するワーカーである。"
+        ],
+        "explanation": [
+          "攻撃者は既存エージェントのIDを推測して偽装し、そのエージェントへ送られるジョブを受け取る。"
+        ],
+        "implications": [
+          "On-Premises利用者は、秘密情報を渡すジョブと成果物を消費する後続ビルドについて、なりすましが成功した条件を確認することになる。"
+        ],
+        "caveats": [
+          "JetBrainsの自社観測とwatchTowrの外部観測は悪用確認の表現が異なり、成功件数は公開されていない。"
+        ],
+        "nextChecks": [
+          "server.logの非空トークンがある場合、その時刻の接続元IP、エージェント履歴、ビルド結果、成果物を照合して成功の有無を確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "TeamCity On-Premisesの運用者は、非空トークンを含むserver.log記録がある場合、該当時刻のエージェント接続と成果物を照合する時点で運用を変更します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "公開翌日の野外試行とKEV追加があり、秘密情報とビルド成果物を扱うエージェントの信頼境界に影響するためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "報道とJetBrainsの修正情報を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-veeam-service-provider-console-critical-2",
+      "title": "Veeam Service Provider ConsoleのCritical 2件、悪用警告は管理面の信頼を問う",
+      "sourceUrl": "https://blog.illusioncloud.biz/2026/12/03/veeam-console-exploitation-agent-trust/",
+      "sourceName": "IllusionCloud",
+      "publishedAt": "2026-12-03T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "カナダCyber Centreの12月2日更新は、Veeam Service Provider ConsoleのCVE-2026-58072とCVE-2026-58073が野外で悪用されているとした。二つは8月に公開・修正済みだった問題で、警告は新しいパッチではなく、既知の修正境界に対する悪用評価を変えた。バックアップの成否だけでは、管理コンソールとエージェントの信頼を確認できない。",
+        "CVE-2026-58073は未認証攻撃者が管理対象エージェントを偽装して資格情報を取得できる問題で、CVSS v4.0は9.5である。CVE-2026-58072は管理サーバーへの任意ファイル書込みからリモートコード実行に至り得る問題で9.0だ。Veeamは9.2.1.33875以前のversion 9を対象とし、9.3.0.35057から修正した。",
+        "Service Provider Consoleは顧客、バックアップ方針、ジョブ、対応製品の遠隔操作を集中管理する。公開資料は二つのCVEが一つの攻撃連鎖で使われたこと、被害件数、侵害の開始日を示していないため、各事業者の露出はコンソールの正確なビルドと管理環境への過去のアクセス記録で判断することになる。"
+      ],
+      "comment": "この二つは同じ製品にあるが、越える信頼境界は異なる。CVE-2026-58073は未認証で管理対象エージェントを偽装し資格情報を得る問題、CVE-2026-58072は追加条件付きの任意ファイル書込みから管理サーバーへ影響し得る問題である。Veeamの修正開始ビルドは9.3.0.35057で、12月の警告は新規パッチの告知ではない。管理対象が多数の顧客環境へ広がるコンソールでは、正常なバックアップジョブの結果と、管理IDやエージェント信頼が保たれていることは別の事実になる。なお、公開資料は二つを組み合わせた攻撃や被害件数を示していない。",
+      "articleDetail": {
+        "conclusion": "Service Provider Consoleの二つのCritical脆弱性は管理面の別々の信頼境界に影響し、修正版かどうかと過去の管理アクセスを分けて確認する対象となる。",
+        "facts": [
+          "CVE-2026-58073のCVSS v4.0は9.5、CVE-2026-58072は9.0である。",
+          "二つは9.3.0.35057から修正されている。"
+        ],
+        "background": [
+          "Service Provider Consoleはバックアップ・DRサービスを集中管理する。"
+        ],
+        "explanation": [
+          "エージェントなりすましは資格情報を露出させ、任意ファイル書込みは管理サーバー上のコード実行につながり得る。"
+        ],
+        "implications": [
+          "影響するversion 9を使う事業者は、コンソールのビルドと管理環境へのアクセス履歴を別々に扱う必要がある。"
+        ],
+        "caveats": [
+          "二つのCVEを組み合わせた攻撃、被害件数、攻撃者、最初の悪用日は公開されていない。"
+        ],
+        "nextChecks": [
+          "実際のService Provider Consoleビルドが9.3.0.35057以降か、管理環境のアクセス記録に不審な操作がないかが更新材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Veeam Service Provider Consoleを使うホスティング事業者は、9.3.0.35057より前のversion 9を確認した場合、管理環境への過去のアクセスを照合する時点で運用を変えます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "野外悪用の警告があり、エージェント資格情報と管理サーバーという別の管理境界にCriticalの影響が示されているためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Cyber Centre更新とVeeam KB4893を照合"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-11T06:59:09+09:00",
+        "reason": "Veeam Service Provider ConsoleのCritical 2件は12/03公表で前回版に未掲載だったため、findings照合で今回版へ回収した。",
+        "currentNewsValue": "野外で悪用中とされ、サービスプロバイダ環境の即時対応判断に現在も直結する。"
+      }
+    },
+    {
+      "id": "2026-12-11-n-able-n-central-4everable2shell-hotfix",
+      "title": "N-able N-centralの4EverAble2Shell、Hotfix後も過去のroot取得を残す",
+      "sourceUrl": "https://cybersecuritynews.com/4everable2shell-flaw/",
+      "sourceName": "Cyber Security News",
+      "publishedAt": "2026-12-04T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "N-able N-centralの「4EverAble2Shell」連鎖では、稼働中サーバーへのMoneroマイナー導入が11月12日に確認された。N-ableは11月16日、Legacy APIを恒久的に無効化する2026.4 Hotfix 3を出したが、修正は新規侵入を止める措置であり、適用前にrootを取得されたサーバー上の常駐物や変更を取り消すものではない。",
+        "攻撃はLegacy APIが有効なとき、Apache AxisのCVE-2026-90436を使いログインなしでコードを実行し、N-centralサービスアカウントからrootへ昇格する。Huntbackは7種類の昇格スクリプトを数え、資格情報・トークン・クラウド資格情報を含み得る環境変数を探す操作、11月24日の遠隔操作用Linuxインプラント、11月27日のマイナー導入を記録した。初期キャンペーンの公開プールでは11月12日に21台が見えた。",
+        "影響を検討する対象は、11月12日以降にインターネット公開だったオンプレミスN-centralで、すでにHotfixを適用したサーバーも含む。おとり環境で得た後続試行は本番感染を証明せず、21台の観測値減少も完全復旧を意味しない。管理対象デバイスへ送られたジョブ・スクリプトまでの影響は、このキャンペーンでは報告されていない。"
+      ],
+      "comment": "この事案でHotfixの有無だけでは状態を表せないのは、侵入経路と侵入後の状態が異なるためだ。Legacy APIが有効なN-centralでは、Apache Axisの問題から無認証コード実行を得てrootへ昇格する。Hotfix 3はLegacy APIを恒久的に無効化するが、すでに置かれたマイナー、遠隔操作用インプラント、管理サーバー上の変更を削除しない。Huntbackは11月12日に公開プール上で21台を見たが、その後の減少理由は不明である。また、おとり環境への後続試行は本番サーバーの感染を直接示すものではない。",
+      "articleDetail": {
+        "conclusion": "N-centralのHotfixは既知の侵入経路を閉じるが、適用前にrootを取得された可能性はサーバーの状態と管理対象への変更履歴で別に扱う必要がある。",
+        "facts": [
+          "11月12日にMoneroマイナー導入が確認され、公開プールでは21台が観測された。",
+          "Hotfix 3のbuild 2026.4.1.39は11月16日に公開され、Legacy APIを恒久的に無効化した。"
+        ],
+        "background": [
+          "N-centralは遠隔IT管理に使われ、顧客デバイスの資格情報や統合トークンを保持し得る。"
+        ],
+        "explanation": [
+          "Legacy APIのApache Axis問題を足掛かりにし、別の権限昇格でサービスアカウントからrootへ到達する。"
+        ],
+        "implications": [
+          "11月12日以降にインターネット公開だったオンプレミスN-centralは、パッチ済みでもサーバー上の侵害痕跡と管理対象へ送った変更を確認する対象となる。"
+        ],
+        "caveats": [
+          "おとり環境の試行記録は本番感染の証拠ではなく、観測台数の減少理由も公開されていない。"
+        ],
+        "nextChecks": [
+          "対象サーバーの公開状態、Legacy API無効化のbuild、Web・proxy・sudoログ、管理対象へ送ったジョブやスクリプトを11月12日以降で照合することが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "N-able N-centralのオンプレミス運用者は、11月12日以降にサーバーをインターネット公開していた場合、Hotfix 3適用後もroot取得の痕跡を確認する時点で運用を変えます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "実サーバーへのマイナー導入と無認証コード実行からroot昇格する連鎖が報告され、修正後も過去の侵害状態は残り得るためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Huntback観測を報じた記事を確認"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-11T06:59:09+09:00",
+        "reason": "N-ableの悪用事例は対象期間開始直前の公表で、findings台帳の週次照合で未掲載の拾い漏れとして確認したため今回版に含めた。",
+        "currentNewsValue": "Hotfix適用済みサーバーでもマイニング被害が出ており、パッチ適用だけで安心できない点が現在の運用判断に効く。"
+      }
+    },
+    {
+      "id": "2026-12-11-veeam-backup-replication-kb4948-critical-7-24-13-0-x",
+      "title": "Veeam Backup & Replicationの24件、13.0.xは13.1.2へ移行",
+      "sourceUrl": "https://www.veeam.com/kb4948",
+      "sourceName": "Veeam",
+      "publishedAt": "2026-12-03T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "VeeamはKB4948を更新し、Veeam Backup & Replication 13.1.2で解消した脆弱性を24件掲載した。7件はCriticalで、13.0.xには修正を出さない項目があるため、該当環境は13.1.2以降への移行が必要になる。対象にはWindows版のBackup ServerとVeeam Software Applianceが含まれる。",
+        "たとえばCVE-2026-108142はCDP Coordinator Serviceの認可を未認証の攻撃者が回避でき、CVSS v4.0は9.1である。CVE-2026-108144では、Enterprise Managerの登録が保留中なら未認証のリモート攻撃者がWindows Backup ServerのBackup Administrator権限を取得し得る。Criticalには、Backup Operatorによるサービス権限でのコマンド実行や、保存済み資格情報の回復に至る問題も含まれる。",
+        "KB4948が示す修正版は13.1.2 build 13.1.2.57であり、項目ごとに影響を受ける配置と旧ビルドが異なる。12.xは影響しないと注記された項目がある一方、サポート外版は未試験ながら影響を受ける可能性があるとする項目もある。実悪用の有無と各組織での露出状況は同KBでは公表されていない。"
+      ],
+      "comment": "今回の一覧は、バックアップ処理の失敗ではなく、Backup Serverとその周辺サービスの権限境界にある問題をまとめたものだ。CVE-2026-108142はCDP Coordinator Serviceの認可回避、CVE-2026-108144は保留中のEnterprise Manager登録という状態を条件にしており、同じ製品名でも経路と対象配置は一律ではない。13.0.xへ修正を供給しない項目では13.1.2以降への移行が示され、13.1.1.18以前を対象にする項目が並ぶ。なお、KB4948は24件の詳細と修正版を示す一方、野外での悪用や影響組織数は記載していない。",
+      "articleDetail": {
+        "conclusion": "Veeam Backup & Replicationの24件には7件のCriticalがあり、13.0.xに修正を出さない項目では13.1.2以降への移行が必要になる。",
+        "facts": [
+          "KB4948は24件の脆弱性を掲載し、7件をCriticalと分類している。",
+          "CVE-2026-108142は未認証の認可回避でCVSS v4.0 9.1、CVE-2026-108144は登録保留中のWindows Backup Serverにおける未認証の管理者権限取得である。"
+        ],
+        "background": [
+          "Veeam Backup & Replicationはバックアップサーバー、管理対象ホスト、Enterprise Manager、Software Applianceなど複数の構成要素で運用される。"
+        ],
+        "explanation": [
+          "掲載された問題は、サービスの認可回避、相対パストラバーサル、保存済みSSH資格情報の不正利用などを通じ、ロールや配置ごとに異なる権限境界へ到達する。"
+        ],
+        "implications": [
+          "Windows版またはSoftware Applianceの13系環境では、該当ビルドと機能を使う場合、バックアップサーバー権限や保存済み資格情報に関わる影響条件を確認する対象となる。"
+        ],
+        "caveats": [
+          "12.xを非影響とする項目と、サポート外版を未試験だが影響の可能性ありとする項目があり、全CVEの対象範囲は同一ではない。実悪用の有無もKB4948にはない。"
+        ],
+        "nextChecks": [
+          "各環境の製品ビルド、Windows版・Software Appliance・Enterprise Managerの配置、13.1.2 build 13.1.2.57への移行可否が確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Veeam Backup & Replicationの運用者は、13.0.xを使う項目で修正が提供されないため、13.1.2以降へ移行できる時点で対応判断を変える必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "Criticalが7件あり、未認証の認可回避や管理者権限取得を含むうえ、13.0.xには修正版がない項目があるためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "VeeamのKB4948を確認"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-11T06:59:09+09:00",
+        "reason": "KB4948の拡大は12/03で前回版の対象期間末に当たるが、前回版に未掲載だったためfindings照合で回収した。",
+        "currentNewsValue": "Critical 7件を含み13.0.xに修正が出ない項目があるため、移行判断は現在も有効である。"
+      }
+    },
+    {
+      "id": "2026-12-11-exchange-server-se-owa-cve-2026-145693-kev-12",
+      "title": "Exchange SEのOWA脆弱性、実悪用に緩和策で対応し恒久修正は未提供",
+      "sourceUrl": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+      "sourceName": "Microsoft Exchange Team",
+      "publishedAt": "2026-12-06T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Microsoftは、Exchange Server Subscription Edition（SE）のOutlook Web Access（OWA）にあるCVE-2026-145693の実悪用を検知したと12月6日に公表した。細工したメールをOWAで開いた利用者の操作条件がそろうと、ブラウザー文脈で任意のJavaScriptが実行され得る。Exchange Onlineは対象外で、オンプレミスのSEは更新レベルを問わず影響を受ける。",
+        "緩和はExchange Emergency Mitigation Service（EEMS）による定義の自動適用、またはExchange on-premises Mitigation Tool（EOMT）で行う。EEMSは2026年6月以降のバージョンで有効なら自動適用されるが、Internet ExplorerまたはEdgeのIEモードではContent Security Policyをサポートしないため緩和が機能しない。従来のCVE-2026-42897向け緩和を残しているサーバーは、今回の問題にも緩和済みとされる。",
+        "MicrosoftはSE向け恒久セキュリティ更新を将来公開するとしており、この記事の更新時点では緩和が前提である。緩和後はOWAのカレンダー印刷、閲覧ペインのインライン画像、公開カレンダーに既知の機能影響がある。実悪用の件数、被害組織、恒久修正の公開日は公表されていない。"
+      ],
+      "comment": "CVE-2026-145693の対象はメールサーバー全体ではなく、オンプレミスExchange SEで利用者が開くOWAのブラウザー文脈である。Microsoftは実悪用を検知した一方、12月時点で示したのはEEMSまたはEOMTによる緩和で、恒久修正は将来の更新とした。EEMSが自動で適用できるのは2026年6月以降のサーバーであり、切断・隔離環境はEOMTの対象になる。さらにIE系クライアントではCSPによる緩和が動かず、適用後にもカレンダー印刷などの既知の制約があるため、緩和の有効状態とクライアント条件を分けて把握する必要がある。",
+      "articleDetail": {
+        "conclusion": "Exchange Server SEのOWA脆弱性は実悪用が検知され、EEMSまたはEOMTの緩和で対処する段階で、恒久修正は未提供である。",
+        "facts": [
+          "CVE-2026-145693は、細工したメールをOWAで開き一定条件を満たすと任意JavaScriptの実行につながる。",
+          "Microsoftは12月6日に実悪用を公表し、Exchange Onlineは非影響、オンプレミスSEは全更新レベルが対象とした。"
+        ],
+        "background": [
+          "OWAはオンプレミスExchangeでブラウザーからメールへアクセスする機能である。"
+        ],
+        "explanation": [
+          "EEMSは緩和定義を配布してOWAにCSPを適用し、利用できない環境ではEOMTが同じ緩和をサーバー単位または一括で適用する。"
+        ],
+        "implications": [
+          "SEを運用する組織では、EEMSを有効にした2026年6月以降のサーバーは自動緩和を確認し、それ以外はEOMTでの適用条件を確認する対象となる。"
+        ],
+        "caveats": [
+          "IEまたはEdgeのIEモードではCSPをサポートせず緩和が機能しない。恒久修正の日付、実悪用の規模と被害組織は未公表である。"
+        ],
+        "nextChecks": [
+          "MicrosoftによるSE向け恒久更新の公開時期と、各サーバーでEEMSの緩和が適用済みか、OWAクライアントにIE系が含まれるかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "オンプレミスExchange Server SEの運用者は、EEMSが2026年6月以降のサーバーで緩和を適用できるか、恒久更新が公開されるまで確認する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "実悪用が検知され、全更新レベルのオンプレミスSEが対象である一方、恒久修正は将来提供とされているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Microsoft Exchange Teamの案内を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-iis-asp-net-framework-cve-2026-142748-kev",
+      "title": "IISのASP.NET動的コンパイルに任意コード実行、CISAがKEVへ追加",
+      "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+      "sourceName": "Microsoft Security Response Center",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Microsoft .NET FrameworkのCVE-2026-142748は、IIS上のASP.NETアプリケーションの動的コンパイル処理にあるコードインジェクションである。CISAは12月9日にKnown Exploited Vulnerabilities（KEV）Catalogへ追加し、ランサムウェアのキャンペーンでの利用をKnownと記録した。",
+        "未認証の攻撃者は、影響を受けるアプリケーションが処理する細工したHTTPリクエストパスを通じて任意コードを実行できる。これはIIS自体の単純な公開有無ではなく、.NET FrameworkのASP.NET動的コンパイルを使うアプリケーションの処理経路に関わる。CISAの連邦民生機関向け対応期限は12月12日で、フォレンジックトリアージも必要と指定された。",
+        "攻撃者、影響組織数、悪用されたアプリケーションの具体的な構成は公表されていない。公開済みのIISとASP.NET Frameworkの組み合わせがすべて同じ条件で悪用されるとは示されておらず、個別環境での影響と侵害有無はサーバー側の調査で確定する。"
+      ],
+      "comment": "CVE-2026-142748は、IISでホストするASP.NETアプリケーションの動的コンパイル処理へ、HTTPリクエストパスを入力として届かせる問題である。CISAが12月9日にKEVへ加え、ランサムウェアでの利用をKnownとしたため、単なる修正情報ではなく実悪用を前提とする脆弱性として位置付けられる。連邦民生機関向け期限は12月12日で、フォレンジックトリアージも指定された。一方、公開資料は攻撃者や被害組織、悪用されたアプリ構成を明らかにしておらず、IISを使う全サーバーに同じ露出条件があるとは記載していない。",
+      "articleDetail": {
+        "conclusion": "ASP.NETの動的コンパイル経路で未認証の任意コード実行に至るCVE-2026-142748は、実悪用とランサムウェア利用が記録されKEVへ追加された。",
+        "facts": [
+          "CISAは12月9日にKEVへ追加し、期限を12月12日、ランサムウェア利用をKnownと記録した。",
+          "細工したHTTPリクエストパスにより未認証の任意コード実行が可能になる。"
+        ],
+        "background": [
+          "ASP.NETアプリケーションはIIS上で動作し、動的コンパイル処理がリクエストを処理する構成がある。"
+        ],
+        "explanation": [
+          "細工したパスが影響を受ける動的コンパイル処理へ入ることで、攻撃者がアプリケーションを介して任意コード実行へ到達する。"
+        ],
+        "implications": [
+          "IISで.NET FrameworkのASP.NETアプリケーションを公開する組織は、該当する処理経路があれば修正と侵害調査の対象となる。"
+        ],
+        "caveats": [
+          "攻撃者、侵害組織数、悪用された個別構成は公表されていない。"
+        ],
+        "nextChecks": [
+          "Microsoftの更新情報と、各サーバーでのASP.NET動的コンパイル利用、12月12日までの対応および侵害調査結果が確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "IIS上でASP.NET Frameworkを運用する組織は、動的コンパイルを使う公開アプリケーションがある場合、12月12日のKEV期限までに対応判断を変える必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "未認証の任意コード実行が実悪用され、ランサムウェア利用もKnownとしてKEVに記録されたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "MSRCとCISA KEVの記載を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-windows-iis-cve-2026-105519-kev",
+      "title": "IISのパス解決不備、Forms認証の保護エンドポイントでコード実行",
+      "sourceUrl": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+      "sourceName": "Microsoft Security Response Center",
+      "publishedAt": "2026-12-10T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Windows IISのCVE-2026-105519は、パス等価性を不適切に解決する欠陥で、未認証の攻撃者がネットワーク経由でコードを実行できる。CISAは12月10日にKEV Catalogへ追加し、Microsoftはこの問題向けの帯域外セキュリティ更新を案内している。",
+        "悪用が成立するのは、影響を受けるアプリケーションがASP.NET Forms認証と、保護エンドポイントに対する設定ベースのアクセス制限を使う場合である。パス解決のずれがこの保護境界を扱う処理に関わるため、IISを稼働させているだけでは条件を判断できず、アプリケーション構成まで必要になる。",
+        "CISAの連邦民生機関向け期限は12月13日で、フォレンジックトリアージも必要とされる。ランサムウェア利用はUnknownで、攻撃者、侵害件数、悪用された具体的構成は公表されていない。各組織ではインターネット露出と対象エンドポイントを含めた確認が必要になる。"
+      ],
+      "comment": "CVE-2026-105519はIIS一般の設定不備ではなく、ASP.NET Forms認証と構成ベースのアクセス制限を組み合わせた保護エンドポイントが悪用条件になる。CISAは12月10日にKEVへ加え、連邦民生機関には12月13日までの対応とフォレンジックトリアージを求めている。Microsoftは帯域外更新を案内しており、通常の更新サイクル外で扱われた問題である。公開されているKEV記載ではランサムウェア利用はUnknownで、攻撃者や侵害規模、実際に悪用されたアプリケーション設定は特定されていない。",
+      "articleDetail": {
+        "conclusion": "CVE-2026-105519はForms認証と構成ベースのアクセス制限を使うIISアプリケーションで、未認証のネットワーク経由コード実行に至り得るKEV追加済みの問題である。",
+        "facts": [
+          "CISAは12月10日にKEVへ追加し、対応期限を12月13日とした。",
+          "未認証の攻撃者がネットワーク経由でコードを実行できる。"
+        ],
+        "background": [
+          "IISはWindowsでWebアプリケーションを提供し、ASP.NET Forms認証はアプリケーションで利用できる認証方式である。"
+        ],
+        "explanation": [
+          "パスの等価性を不適切に解決する処理が、構成で保護されたエンドポイントのアクセス制限に関わる。"
+        ],
+        "implications": [
+          "対象の認証・アクセス制限構成を持つIIS運用者は、インターネット露出を含め緊急更新と調査の対象を識別する必要がある。"
+        ],
+        "caveats": [
+          "ランサムウェア利用はUnknownで、攻撃者、侵害件数、悪用構成は公表されていない。"
+        ],
+        "nextChecks": [
+          "帯域外更新の適用状況と、各アプリケーションのForms認証・保護エンドポイント構成、12月13日までの調査結果が確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ASP.NET Forms認証を使うIISアプリケーションの運用者は、保護エンドポイントに設定ベースの制限がある場合、12月13日までに帯域外更新を判断する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "未認証のコード実行につながり得る問題がKEVへ追加され、フォレンジックトリアージも指定されたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "MSRCとCISA KEVの記載を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-f5-big-ip-apm-cve-2026-145717-vdi",
+      "title": "BIG-IP APMのVDIプロファイル構成で未認証コード実行、KEV追加",
+      "sourceUrl": "https://my.f5.com/manage/s/article/K000163963",
+      "sourceName": "F5",
+      "publishedAt": "2026-12-09T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "F5 BIG-IP Access Policy Manager（APM）のCVE-2026-145717は、APMをプロビジョニングしVirtual Desktop Infrastructure（VDI）プロファイルを構成した装置で、未認証のリモート攻撃者がコードを実行できる問題である。CISAは12月9日にKEV Catalogへ追加し、実悪用を前提に扱っている。",
+        "問題は動的に評価するコードのディレクティブを適切に無害化しないことにあり、細工したリクエストでTraffic Management Microkernel（TMM）に攻撃者指定コードを実行させ得る。したがって対象条件はBIG-IP全体ではなく、APMのプロビジョニングとVDIプロファイル構成がそろう装置である。CISAはフォレンジックトリアージも必要とした。",
+        "連邦民生機関向け対応期限は12月12日である。CISAの記載はランサムウェア利用をUnknownとし、攻撃者、被害組織数、悪用されたバージョンや構成詳細を公表していない。個別のBIG-IPで該当プロファイルを使うか、悪用済みかは公開情報だけでは確定しない。"
+      ],
+      "comment": "CVE-2026-145717の成立条件は、BIG-IPにAPMがあることだけではなく、APMをプロビジョニングしたうえでVDIプロファイルを構成していることである。動的評価コードのディレクティブ処理を通じ、細工したリクエストがTMMでの攻撃者指定コード実行につながる。CISAは12月9日にKEVへ追加し、12月12日の期限とフォレンジックトリアージを記録した。公開情報ではランサムウェア利用はUnknownで、攻撃者、影響組織、実際に悪用されたBIG-IPの構成詳細は示されていない。",
+      "articleDetail": {
+        "conclusion": "BIG-IP APMでVDIプロファイルを構成する場合、CVE-2026-145717は未認証の要求からTMMの攻撃者指定コード実行へ至り得るKEV追加済みの問題である。",
+        "facts": [
+          "CISAは12月9日にKEVへ追加し、期限を12月12日とした。",
+          "APMがプロビジョニングされVDIプロファイルがある場合、未認証のリモート攻撃者がTMMにコードを実行させ得る。"
+        ],
+        "background": [
+          "APMはBIG-IPのアクセス制御機能で、TMMはトラフィック処理を担うコンポーネントである。"
+        ],
+        "explanation": [
+          "動的評価コードのディレクティブが無害化されないため、細工したリクエストがTMMで攻撃者指定コードを実行する経路を作る。"
+        ],
+        "implications": [
+          "APMとVDIプロファイルを併用するBIG-IPの運用者は、該当装置を修正とフォレンジックトリアージの対象として識別する必要がある。"
+        ],
+        "caveats": [
+          "ランサムウェア利用はUnknownで、攻撃者、被害規模、悪用されたバージョンは公表されていない。"
+        ],
+        "nextChecks": [
+          "各BIG-IPでAPMのプロビジョニングとVDIプロファイルの有無、F5の修正情報、12月12日までの調査結果が確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "BIG-IP APMでVDIプロファイルを使う運用者は、該当構成がある場合、12月12日のKEV期限までに修正と調査の判断を変える必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "未認証のリモート攻撃者によるコード実行が条件付きで可能となり、KEV追加とフォレンジックトリアージが記録されたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "F5のK000163963とCISA KEVの記載を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-cisco-secure-email-gateway-cve-2026-131530-anti-spam",
+      "title": "CiscoメールゲートウェイのSMTPヘッダー処理にroot実行の脆弱性、修正版を公開",
+      "sourceUrl": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "sourceName": "Cisco",
+      "publishedAt": "2026-12-09T00:00:00+09:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "CiscoはCisco Secure Email Gateway向けAsyncOS SoftwareのAnti-SpamエンジンにあるCVE-2026-131530を公表し、Security Impact RatingをCriticalとした。受信メールのSMTPヘッダーを入口に、認証されていない遠隔の攻撃者が基盤OSでroot権限のコマンドを実行し得る問題で、修正版を公開している。",
+        "原因はメールヘッダー解析ロジックの保護不足である。攻撃者は任意コードを隠した特定のSMTPヘッダーを含むメールを影響対象デバイスへ送る。Ciscoは個々には最大Mediumと評価される複数の弱点が組み合わさってroot権限へ昇格する連鎖だと説明し、修正版は連鎖全体を遮断するとしている。",
+        "対象はCisco Secure Email GatewayのAsyncOS Softwareとされ、メールを受け取る経路にある機器が条件となる。Ciscoはワークアラウンドはないとしており、公開資料本文では影響を受ける具体的な版や悪用実績、侵害指標をこの時点で特定できないため、更新対象と適用済み版の照合が残る。"
+      ],
+      "comment": "Secure Email Gatewayは外部から届くメールを処理する位置にあり、この問題ではSMTPヘッダーが入力経路になる。Ciscoの説明は、単独では最大Mediumの弱点を組み合わせた連鎖がroot権限に至るというもので、評価がCriticalとなった理由もそこにある。修正版は連鎖全体を遮断するとされる一方、代替の回避策は示されていない。対象機器では、受信経路にあるAsyncOSの版と修正版の適用状況を突き合わせることが、この公表内容を運用へ結び付ける前提になる。",
+      "articleDetail": {
+        "conclusion": "SMTPヘッダーを処理するAnti-Spamエンジンの弱点連鎖により、Cisco Secure Email Gatewayでroot権限のコマンド実行へ至り得るため、Ciscoの修正版で連鎖を遮断する必要がある。",
+        "facts": [
+          "CiscoはCVE-2026-131530をSecurity Impact Rating Criticalとして公表し、修正版を公開した。",
+          "細工したSMTPヘッダーを含むメールを送ると、未認証の遠隔攻撃者が基盤OSでroot権限のコマンドを実行し得る。"
+        ],
+        "background": [
+          "Cisco Secure Email Gatewayは受信メールをAnti-Spamエンジンで処理するため、SMTPヘッダーが外部入力となる。"
+        ],
+        "explanation": [
+          "メールヘッダー解析の保護不足を起点に、個別には最大Mediumの複数の弱点が連鎖し、任意コード注入からroot権限昇格へつながる。"
+        ],
+        "implications": [
+          "影響対象のAsyncOSを搭載しメールを受信する機器では、認証なしの攻撃者がメールを送れる条件でOS権限を奪われ得る。"
+        ],
+        "caveats": [
+          "Ciscoの公開資料本文からは、影響を受ける具体的なAsyncOS版、悪用実績、侵害指標をこの時点で特定できない。"
+        ],
+        "nextChecks": [
+          "Ciscoが示す修正版一覧と各機器のAsyncOS版を照合し、更新後に該当する受信経路へ修正版が反映されたかを確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Cisco Secure Email Gatewayの運用者は、外部メールを受けるAsyncOS機器でワークアラウンドがなく、Ciscoの修正版が適用されるまで更新判断を変える必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "認証なしの攻撃者がメール入力から基盤OSのroot権限へ至り得るうえ、CiscoがCriticalとし、回避策ではなく修正版を唯一の遮断手段としているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Ciscoの一次アドバイザリを確認"
+      }
+    },
+    {
+      "id": "2026-12-11-palo-alto-pan-os-cve-2026-0342-saml-kev",
+      "title": "PAN-OSのSAML署名検証不備、未認証のSAML応答でDoSの条件",
+      "sourceUrl": "https://security.paloaltonetworks.com/CVE-2026-0342",
+      "sourceName": "Palo Alto Networks",
+      "publishedAt": "2026-12-09T22:20:00.000Z",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Palo Alto Networksは、PAN-OSのSAML認証機能にあるCVE-2026-0342を2026年12月9日22時20分UTCに公開した。SAMLレスポンスの署名を適切に検証しない問題で、未認証の利用者が特別に細工したレスポンスを送るとサービス拒否を起こし得る。版の選定ではKEV掲載を確認済みの脆弱性として扱われる。",
+        "露出条件は、PAN-OSファイアウォールまたはPanoramaでSAML Authentication Profileが設定され有効であることだ。Palo Alto Networksは固定版への更新に加え、Applications and Threats content version 9183-10399以降のThreat ID 510056、510059、510060を保護策として示す。管理インターフェースのSAML通信を検査する場合だけ、これらのThreat IDにはSSL Decryptionが必要となる。",
+        "Cloud NGFWは影響を受けない。GlobalProtect portal、gateway、User-ID Authentication PortalについてはThreat IDでの防御にSSL Decryptionは不要とされるが、Captive Portalでは回避策または更新が必要である。実際の悪用事例、停止時間、環境ごとの露出可否は公表されておらず、SAML設定と外部到達性の照合が適用範囲を決める。"
+      ],
+      "comment": "この問題の対象は、単にPAN-OSを使う全機器ではなく、有効なSAML Authentication Profileを持つファイアウォールとPanoramaである。細工したSAMLレスポンスを未認証者が送れることがサービス拒否への入口となる。Palo Alto Networksは固定版に加え、content version 9183-10399以降の三つのThreat IDを示した。ただし管理インターフェースでSAML通信を検査する場合にはSSL Decryptionが必要で、Captive PortalはThreat IDの保護対象外とされるため、設定した認証経路ごとに対処が異なる。",
+      "articleDetail": {
+        "conclusion": "有効なSAML Authentication Profileを使うPAN-OS機器では、未認証者が細工したSAMLレスポンスでサービス拒否を起こし得るため、固定版または条件に合うThreat IDの適用が必要となる。",
+        "facts": [
+          "CVE-2026-0342はPAN-OSのSAML認証機能にある署名検証不備で、未認証者によるサービス拒否を許し得る。",
+          "Cloud NGFWは非影響で、PAN-OSファイアウォールとPanoramaは有効なSAML Authentication Profileがある場合に影響を受ける。"
+        ],
+        "background": [
+          "SAML認証では受信したレスポンスの署名を検証し、認証に使う情報が信頼できることを確かめる。"
+        ],
+        "explanation": [
+          "署名検証が不適切な認証経路へ特別に細工したSAMLレスポンスを送ると、未認証の送信者でもサービス停止につながる処理を誘発し得る。"
+        ],
+        "implications": [
+          "SAML Authentication Profileを稼働させるPAN-OS管理者は、外部から到達するSAML経路では可用性低下の条件を持つ。"
+        ],
+        "caveats": [
+          "実際の悪用事例と停止時間は公表されておらず、Threat IDによる防御はCaptive Portalには適用されない。"
+        ],
+        "nextChecks": [
+          "有効なSAMLプロファイル、公開経路、content versionが9183-10399以降かを確認し、対象版はPalo Alto Networksが示す固定版へ更新する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "PAN-OSファイアウォールとPanoramaの管理者は、有効なSAML Authentication Profileを持つ機器でcontent version 9183-10399以降または固定版を適用する条件に応じて運用を変える必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "未認証の入力で可用性を損なう条件が示され、選定時点でKEV掲載も確認されている一方、影響は有効なSAML設定を持つ機器に限定されるためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Palo Alto Networksの一次アドバイザリを確認"
+      }
+    },
+    {
+      "id": "2026-12-11-vcf-recovery-coordinator-gui",
+      "title": "VCF Recovery Coordinator、依存関係を保った復旧の実行状況をPowerShell UIに集約",
+      "sourceUrl": "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/",
+      "sourceName": "VMware Cloud Foundation Blog",
+      "publishedAt": "2026-12-08T10:24:04+00:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Broadcomは12月8日、VMware Cloud Foundation（VCF）の復旧計画、入力値、PowerShellのライブ出力を一つの画面に集めるPowerShell UI「VCF Recovery Coordinator」を紹介した。復旧cmdletを実行しながら、完了、実行中、注意が必要なタスクを表示し、開始前に計画を確認できる。",
+        "Instance Backup & Restoreでは管理ドメイン、ワークロードドメイン、追加クラスタ、fleet componentsを対象にし、Fleet Disaster Recoveryにはfleet componentのfailoverとfailback用の計画を用意する。Management Domain RecoveryではSDDC Manager、vCenter、NSX Managerを別スレッドで進め、独立タスクを並列化し、依存タスクは前提完了まで待機させる。",
+        "実行が失敗した場合はAdvisories、コンソール出力、ログで失敗タスクを調べ、安全に再実行できることを確認してRetryする。Coordinatorは完了済みタスクを飛ばして失敗タスクを先頭から再実行する。提供開始日、全対応版、配布形態は記事で明示されず、Engineering modeの個別実行はBroadcom Engineeringの指導下という条件がある。"
+      ],
+      "comment": "復旧手順では、実行できる工程と依存待ちの工程が混在し、失敗後にどこから再開するかが別の管理対象になる。Recovery Coordinatorは、Management Domain RecoveryでSDDC Manager、vCenter、NSX Managerを別スレッドにし、独立作業を並列化する一方で依存タスクを保留する。Retry時にDoneのタスクを飛ばすため、同じセッションで失敗タスクを再実行できる。個別タスクの順不同実行は前提変更を壊し得るため、Engineering modeではBroadcom Engineeringの指導を条件としている。",
+      "articleDetail": {
+        "conclusion": "VCF Recovery Coordinatorは、復旧cmdletの実行と依存関係・進捗の表示を一つのPowerShell UIにまとめ、失敗タスクからの再開を扱う。",
+        "facts": [
+          "Coordinatorは復旧計画、入力値、PowerShellのライブ出力を同じUIで表示する。",
+          "IBRとFDRの組み込み計画を持ち、Retryは完了済みタスクを飛ばして失敗タスクを再実行する。"
+        ],
+        "background": [
+          "VCF復旧では管理ドメイン、ワークロードドメイン、fleet componentsなど、対象ごとに前後関係のある作業が生じる。"
+        ],
+        "explanation": [
+          "Management Domain RecoveryはSDDC Manager、vCenter、NSX Managerを別スレッドに分け、独立作業を並列にしつつ依存タスクを前提完了まで止める。"
+        ],
+        "implications": [
+          "VCF復旧チームは、進行中のタスクと依存待ちを同じ画面で追い、失敗後には完了済みの工程を繰り返さずに再開できる。"
+        ],
+        "caveats": [
+          "全対応VCF版、提供開始日、配布形態は紹介記事で明示されず、Engineering modeの順不同実行はBroadcom Engineeringの指導下に限られる。"
+        ],
+        "nextChecks": [
+          "対象環境のVCF版と配布・サポート条件を確認し、復旧計画で依存タスクとRetry時の安全確認をどこまでCoordinatorが扱うかを検証する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "VCFの復旧チームは、管理ドメインやfleet componentの復旧で依存タスクが前提完了を待つ条件に合わせて、並列実行とRetryの運用を変える必要があります。",
+        "currentReaction": null,
+        "assessment": "判断には早い",
+        "assessmentComment": "復旧計画と再開の扱いは具体的に示される一方、全対応版、提供開始日、配布形態が記事で明示されておらず、実環境への適用範囲をまだ確定できないためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "VMware Cloud Foundation Blogの一次記事を確認"
+      },
+      "vcfReview": {
+        "products": [
+          "VCF Recovery Coordinator",
+          "VMware Cloud Foundation"
+        ],
+        "versions": [
+          "対応するVCFの全バージョンは紹介記事で未公表"
+        ],
+        "affectedUsers": "管理ドメイン、ワークロードドメイン、追加クラスタ、fleet componentsのVCF復旧を担うチーム。",
+        "operationalImpact": "依存タスクを前提完了まで待機させながら独立タスクを並列実行し、失敗時は完了済みタスクを飛ばして失敗タスクからRetryできる。",
+        "knownConstraints": [
+          "全対応VCF版、提供開始日、配布形態は紹介記事に明示されていない。",
+          "Engineering modeでの順不同の個別タスク実行は、Broadcom Engineeringの指導下に限られる。"
+        ],
+        "officialSources": [
+          "https://blogs.vmware.com/cloud-foundation/2026/12/08/introducing-the-vcf-recovery-coordinator/"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "Instance Backup & RestoreとFleet Disaster Recoveryの組み込み復旧計画を持つ。",
+            "Management Domain Recoveryでは依存タスクを待機させ、独立タスクを並列実行する。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "対象VCF版、提供開始日、配布形態とサポート条件が公式に公開されるか。",
+          "各復旧計画で利用可能なRetryの範囲と、保存済み復旧の再開条件が示されるか。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-11-vcf-upgrade-planning-tool-9-1-2",
+      "title": "VCF 9.1.2向け更新計画ツール、トポロジー別に依存順チェックリストを生成",
+      "sourceUrl": "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/",
+      "sourceName": "VMware Cloud Foundation Blog",
+      "publishedAt": "2026-12-09T09:29:30+00:00",
+      "collectedAt": "2026-12-11T00:00:00.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Broadcomは12月9日、VCF Upgrade Planning ToolをVMware Cloud Foundation（VCF）9.1.2向けに更新した。開始版、目標版、任意コンポーネントを選ぶと、環境ごとの更新またはパッチ適用の順序を含むチェックリストを生成する。VCF 9.1.0.xと9.1.1.xについては、いずれも9.1.2へコンポーネントをpatchする経路として案内する。",
+        "ツールはVCF 5.2.x、9.0.x、9.1.xからの更新・patchと、既存vSphere 8.x/9.0.x環境のconverge/importを開始点として選べる。VCF 9.1.0から9.1.2への例では、互換性、バックアップ、snapshot、bundleを確認する第1段階の後、VCF OperationsとFleet Lifecycle、次にSDDC Manager、NSX、vCenter Server、ESXi、最後にVCF AutomationやVKSなどの追加コンポーネントを依存順に並べる。",
+        "出力は各トポロジー用の順序とTechDocs手順へのリンクを示すが、環境の互換性結果、停止時間、実行可能性を保証するものとは記事でされていない。複数のvSphere展開が一つのNSX Managerを共有する環境では、生成計画に加えてShared NSX Manager向けの更新手順を確認する条件がある。"
+      ],
+      "comment": "この更新は、版番号だけから一律の手順を示すのではなく、開始点と任意コンポーネントを選んでトポロジー固有の順序を出す点にある。VCF 9.1.0から9.1.2への例では、互換性・バックアップ・bundleを確認してから管理コンポーネント、SDDC Manager、NSX、vCenter Server、ESXiへ進み、追加コンポーネントを後段に置く。複数のvSphere展開でNSX Managerを共有する場合は別の更新手順も必要とされるため、生成結果は環境情報とこの共有構成の有無を反映して読む必要がある。",
+      "articleDetail": {
+        "conclusion": "VCF Upgrade Planning Toolは、開始環境と目標を選択してVCF 9.1.2への更新・パッチ順をトポロジー別のチェックリストとして出力する。",
+        "facts": [
+          "VCF Upgrade Planning ToolはVCF 9.1.2向けに更新され、VCF 5.2.x、9.0.x、9.1.xとvSphere 8.x/9.0.xを開始点として選べる。",
+          "9.1.0から9.1.2への例では、事前確認、Fleet Management、VCF core、追加コンポーネントの4段階を出力する。"
+        ],
+        "background": [
+          "VCF更新ではリリースノート、相互運用性、コンポーネント間の依存関係を環境構成と合わせて確認する必要がある。"
+        ],
+        "explanation": [
+          "開始版、目標版、任意コンポーネントを入力すると、ツールが互換性確認とbundle準備から管理・core・追加コンポーネントまでを依存順に並べる。"
+        ],
+        "implications": [
+          "VCFを9.1.2へ移す運用者は、自環境の更新順と各段階のTechDocs手順リンクを一つの計画として確認できる。"
+        ],
+        "caveats": [
+          "共有NSX Managerを使う複数vSphere展開では別の更新手順が必要で、記事は互換性判定結果、停止時間、実行の成功を保証していない。"
+        ],
+        "nextChecks": [
+          "開始版、共有NSX Managerの有無、任意コンポーネントを入力して生成結果を確認し、実環境の互換性・バックアップ・bundle準備の結果と照合する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "VCF 5.2.x、9.0.x、9.1.xまたはvSphere環境の運用者は、Shared NSX Managerを共有する構成かどうかを含め、9.1.2への生成順が自環境に適合する条件で更新計画を変える必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "開始版とトポロジーに応じた具体的な順序を示す一方、共有NSX Manager構成では追加手順が必要で、生成結果だけでは環境固有の互換性を確定できないためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "relatedArticleIds": [],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-11T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "VMware Cloud Foundation Blogの一次記事を確認"
+      },
+      "vcfReview": {
+        "products": [
+          "VCF Upgrade Planning Tool",
+          "VMware Cloud Foundation",
+          "VCF Operations",
+          "Fleet Lifecycle"
+        ],
+        "versions": [
+          "VMware Cloud Foundation 9.1.2",
+          "VCF 5.2.x",
+          "VCF 9.0.x",
+          "VCF 9.1.x",
+          "vSphere 8.x/9.0.x"
+        ],
+        "affectedUsers": "VCF 5.2.x、9.0.x、9.1.xまたは既存vSphere環境からVCF 9.1.2への更新・patchを計画する運用者。",
+        "operationalImpact": "開始版、目標版、任意コンポーネントを選び、事前確認から管理コンポーネント、VCF core、追加コンポーネントまでの依存順チェックリストを得られる。",
+        "knownConstraints": [
+          "複数のvSphere展開が一つのNSX Managerを共有する場合は、生成計画に加えてShared NSX Manager向け更新手順を確認する必要がある。",
+          "記事はツール出力が環境の互換性、停止時間、更新の成功を保証するものとは示していない。"
+        ],
+        "officialSources": [
+          "https://blogs.vmware.com/cloud-foundation/2026/12/09/modernizing-infrastructure-plan-your-vmware-cloud-foundation-9-1-2-upgrade-sequence/"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "ツールはVCF 5.2.x、9.0.x、9.1.xとvSphere 8.x/9.0.xを開始点として選択できる。",
+            "9.1.0から9.1.2の例は事前確認、Fleet Management、VCF core、追加コンポーネントの4段階で構成される。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "各環境の開始版、任意コンポーネント、Shared NSX Managerの有無を入力した結果を公式手順と照合する。",
+          "更新前の互換性、バックアップ、snapshot、bundle準備が生成された事前確認に沿って完了しているか確認する。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-11-avi-load-balancer-31-x-13-2027",
+      "title": "Avi Load Balancer 31.x、保守終了を2027年末へ前倒し",
+      "sourceUrl": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/ReleaseAnnouncements/VMware-Avi-Load-Balancer-31-x-End-of-Service-Update/39627",
+      "sourceName": "Broadcom Support Portal",
+      "publishedAt": "2026-12-01T00:00:00+09:00",
+      "collectedAt": "2026-12-10T22:41:25.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Broadcomは、VMware Avi Load Balancer 31.xのサービス終了日を2029年1月31日から2027年12月31日に変更した。従来予定より13か月早く保守対象から外れることになり、31.xを使う顧客には期限を基準にした移行計画の更新が必要になる。",
+        "同社は後継として32.1.x系列、特に32.1.5へのアップグレードを案内した。告知では、VCF 9.1でのVMベースとVKSベースのワークロード向け統合、AIテストモデルで見つかった脆弱性に対する修正・パッチ、Intel QATアクセラレーション利用時に最大6倍とするSSL性能向上を32.1.xの要素として挙げている。",
+        "この変更の対象はAvi Load Balancer 31.xであり、通知は個別の構成に必要な移行手順や、終了日を早めた理由を示していない。32.1.x以外の系列のサポート期限もこの通知だけでは確定できず、31.x利用環境は2027年12月31日までの対応範囲を製品・契約条件ごとに確認することになる。"
+      ],
+      "comment": "今回の通知は、Avi Load Balancer 31.xの保守終了日だけを2029年1月31日から2027年12月31日に更新したものです。後継として示された32.1.xでは、VCF 9.1上のVMベースとVKSベースのワークロードへの統合、AIテストで検出された脆弱性への修正・パッチ、Intel QAT利用時のSSL性能向上が列挙されています。一方で、31.xからの移行手順や前倒しの理由は通知中にありません。対象となるのは31.xを使う顧客であり、製品構成とサポート契約に照らして2027年末までの保守範囲を確認するための更新です。",
+      "articleDetail": {
+        "conclusion": "Avi Load Balancer 31.xは、従来の2029年1月31日ではなく2027年12月31日にサービス終了となる。",
+        "facts": [
+          "Broadcomは31.xのサービス終了日を2029年1月31日から2027年12月31日に変更した。",
+          "推奨先として32.1.x、具体的な版として32.1.5を示した。"
+        ],
+        "background": [
+          "対象製品は、以前はVMware NSX Advanced Load Balancerと呼ばれていたVMware Avi Load Balancerである。"
+        ],
+        "explanation": [
+          "告知はBroadcom Support Policy and Termsに基づく書面通知として保守終期を更新し、31.xから最新の推奨リリース系列へ移す構成である。"
+        ],
+        "implications": [
+          "31.xを運用する顧客は、保守を継続するには2027年12月31日までに対象環境の移行時期を見直すことになる。"
+        ],
+        "caveats": [
+          "終了日を前倒しした理由、31.xからの移行手順、32.1.x以外の系列のサポート期限は通知に記載されていない。"
+        ],
+        "nextChecks": [
+          "Broadcomが31.x向けの移行ガイドまたは終了日変更の理由を公表するか、32.1.xのリリースノートで対応範囲がどう示されるかを確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Avi Load Balancer 31.xの運用担当者は、保守を必要とする構成を2027年12月31日までに移す判断が必要です。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "既存の31.x利用環境に対し、サービス終了日を13か月早める具体的な期限変更であり、32.1.xへの移行案内も同時に示されたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "vcfReview": {
+        "products": [
+          "VMware Avi Load Balancer"
+        ],
+        "versions": [
+          "31.x",
+          "32.1.x",
+          "32.1.5",
+          "VCF 9.1"
+        ],
+        "affectedUsers": "VMware Avi Load Balancer 31.xを運用し、サービス終了後も保守を必要とする顧客。",
+        "operationalImpact": "31.xの保守終了が2027年12月31日に前倒しされ、32.1.xへの更新計画、既存構成との互換性、切替時期の確認に使える期間が従来予定より13か月短くなる。",
+        "knownConstraints": [
+          "告知には31.xから32.1.xへ移すための具体的な移行手順や停止条件がない。",
+          "サービス終了日を13か月前倒しした事業上または技術上の理由は公表されていない。",
+          "32.1.x以外のリリース系列のサポート期限は示されていない。"
+        ],
+        "officialSources": [
+          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/ReleaseAnnouncements/VMware-Avi-Load-Balancer-31-x-End-of-Service-Update/39627"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "31.xのサービス終了日は2029年1月31日から2027年12月31日に変更された。",
+            "Broadcomは32.1.x、特に32.1.5へのアップグレードを案内した。"
+          ],
+          "fieldReports": [],
+          "inference": [
+            "31.xを保守付きで継続する環境では、終了日に合わせた移行計画の見直しが必要になる。"
+          ]
+        },
+        "nextChecks": [
+          "31.xの移行ガイドと、32.1.xでの既存構成の互換性情報が公開されるかを確認する。"
+        ]
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:41:25.000Z",
+        "httpStatus": 200,
+        "note": "Broadcomの公式サポート通知を確認"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-11T06:59:09+09:00",
+        "reason": "Avi 31.xのサポート終了前倒しは12/01公表で前回週次版（12/04）の対象期間にあったが、findingsの拾い漏れ照合で未掲載と判明したため今回版で回収した。",
+        "currentNewsValue": "サポート終了が2027年末へ13か月前倒しされ、アップグレード計画の見直し期限が迫っているため現在もニュース価値がある。"
+      }
+    },
+    {
+      "id": "2026-12-11-broadcom-kb-enterprise-kb",
+      "title": "Broadcom KB、製品権限とEnterpriseログインを閲覧条件に",
+      "sourceUrl": "https://community.broadcom.com/discussion/changes-to-kb-article-access",
+      "sourceName": "Broadcom Community",
+      "publishedAt": "2026-12-08T00:00:00+09:00",
+      "collectedAt": "2026-12-10T22:41:25.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Broadcomは、Knowledgebase（KB）記事へのアクセス方法を変更したと案内した。KBを読むには記事が属する製品の少なくとも一つへの権限に加え、basic userではなくenterprise userとしてログインしていることが必要になる。",
+        "閲覧可否は、記事ごとに関連付けられた製品とアカウントのentitlementを照合する仕組みになった。単にBroadcomアカウントを持つだけでは条件を満たさず、basic userのアカウントはenterpriseへのアップグレード手順に従うよう、案内からリンクされている。",
+        "対象はBroadcom KBを参照する利用者で、個別のKB URLを追跡する運用でも製品権限とアカウント種別が前提となる。案内には適用開始時刻、対象となる記事の範囲、権限のない利用者に既存リンクや検索結果がどのように見えるかは記されていない。"
+      ],
+      "comment": "これはKBの内容を更新した告知ではなく、記事を開く前の認証・認可条件を変えた案内です。閲覧にはenterprise userとしてのログインだけでなく、記事が属する製品の少なくとも一つへのentitlementも必要とされています。そのため、障害対応や製品運用で個別KBのURLを保存・共有していても、受け手のアカウントがbasic userである場合や製品権限を持たない場合は本文を確認できません。掲載された案内はenterpriseへの切替手順を示す一方、適用開始時刻や対象KBの全範囲までは明らかにしていません。",
+      "articleDetail": {
+        "conclusion": "Broadcom KBの閲覧には、関連製品の権限とenterprise userでのログインの両方が必要になった。",
+        "facts": [
+          "KBへのアクセス方法が変更され、記事が属する製品の少なくとも一つに対するentitlementが必要になった。",
+          "basic userではなくenterprise userとしてログインすることも閲覧条件である。"
+        ],
+        "background": [
+          "案内はBroadcomのKnowledgebaseを管理する部署から伝達された内容として、IT Management Suiteのコミュニティに掲載された。"
+        ],
+        "explanation": [
+          "記事に紐づく製品の権限を確認し、さらにenterpriseアカウントで認証済みかを組み合わせてKBの閲覧を制御する。"
+        ],
+        "implications": [
+          "個別KBを参照する運用担当者は、URLの有無だけでなく閲覧者が対象製品のentitlementとenterprise user資格を持つか確認する必要がある。"
+        ],
+        "caveats": [
+          "適用開始時刻、対象KB記事の全範囲、既存リンクや検索結果で権限不足時に表示される内容は掲載文から分からない。"
+        ],
+        "nextChecks": [
+          "Broadcomが対象製品・KBの範囲、権限不足時の表示、enterpriseへの切替後にアクセス可能になる時点を追加で示すか確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Broadcom KBを参照する運用担当者は、対象製品の権限とenterprise user資格がない場合に個別記事を開けなくなります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "KB本文への到達条件が製品権限とアカウント種別の二条件に変わり、保存済みの個別URLを使う運用にも直接関係するためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "vcfReview": {
+        "products": [
+          "Broadcom Knowledgebase"
+        ],
+        "versions": [
+          "バージョン指定なし"
+        ],
+        "affectedUsers": "Broadcom KBを参照する利用者、特に製品権限を持たないbasic userのアカウント。",
+        "operationalImpact": "個別KBのURLを障害対応や製品運用で共有していても、閲覧者がenterprise userであり、記事に紐づく製品のentitlementを持たなければ本文を確認できない。",
+        "knownConstraints": [
+          "適用開始時刻と対象KB記事の全範囲は掲載文で示されていない。",
+          "権限が不足する利用者に既存URLや検索結果がどう表示されるかは不明である。"
+        ],
+        "officialSources": [
+          "https://community.broadcom.com/discussion/changes-to-kb-article-access"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "KBの閲覧には関連製品の少なくとも一つへのentitlementが必要である。",
+            "閲覧にはbasic userではなくenterprise userとしてのログインも必要である。"
+          ],
+          "fieldReports": [],
+          "inference": [
+            "個別KB URLを共有する運用では、閲覧者の製品権限とアカウント種別が到達性の条件になる。"
+          ]
+        },
+        "nextChecks": [
+          "対象範囲、適用時刻、enterprise切替後のアクセス挙動についてBroadcomが追加情報を出すか確認する。"
+        ]
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:41:25.000Z",
+        "httpStatus": 200,
+        "note": "Broadcom Communityの掲載内容を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-hcp-terraform-saas-terraform",
+      "title": "HCP Terraformで不正アクセス、SaaS停止とCI調査を継続",
+      "sourceUrl": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1",
+      "sourceName": "HashiCorp Discuss",
+      "publishedAt": "2026-12-07T18:51:49Z",
+      "collectedAt": "2026-12-10T22:41:25.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "HashiCorpは2026年12月9日16:13 UTC、HCP Terraform環境で不正アクセスを確認したと発表し、封じ込めの一環としてサービスを停止した。発端は12月5日に把握したCIシステム上の悪意ある活動で、同社は不正活動の範囲と、ビルド・署名・配布に使う認証情報へのアクセスを調査している。",
+        "同社は12月4日から8日のリリース署名記録を確認し、不正な成功署名は見つからなかったとした。Signore1署名鍵の漏えい・持ち出しの証拠はなく、公開・非公開リポジトリのmainおよびreleaseブランチのコミット、GitHub Actionsとワークフローログ、Vaultの対象バイナリの検証でも、公開済みリリースの改ざんを示す証拠は確認されていない。",
+        "影響範囲はHCP TerraformのSaaS環境で、Vault Self HostedとTerraform Self Hostedは対象外とされた。releases.hashicorp.comとIBM Passport Advantage経由のVault、Terraform、Packer、Boundary、Consul、Nomadのリリース、およびHashiCorp維持のTerraform ProviderとVault Pluginも真正性確認済みだが、調査全体、サービス再開時刻、顧客または顧客データへの影響は未確定である。"
+      ],
+      "comment": "この発表は、CIシステム上の悪意ある活動の調査と、HCP Terraform環境で確認された不正アクセスを分けて説明しています。SaaSのHCP Terraformは停止しましたが、自前運用のVault Self HostedとTerraform Self Hostedは対象外です。HashiCorpは署名記録、Signore1署名鍵、リポジトリのコミットとワークフローログ、対象Vaultバイナリを確認し、公開済みリリースが改ざんされた証拠はないとしています。一方、他の認証情報や配布プロセスまで含む調査は継続中で、HCP Terraformの再開時刻と顧客データへの影響はこの更新では確定していません。",
+      "articleDetail": {
+        "conclusion": "HashiCorpはHCP Terraformの不正アクセスを受けてSaaSを停止し、公開済みリリースの改ざんは確認していないが、調査全体は継続している。",
+        "facts": [
+          "2026年12月9日16:13 UTC、HashiCorpはHCP Terraform環境の不正アクセスと、サービス停止を公表した。",
+          "12月4日から8日のリリース署名活動に不正な成功署名はなく、Signore1署名鍵の漏えい・持ち出しも確認されなかった。",
+          "Vault Self HostedとTerraform Self Hostedは不正アクセスの対象外とされた。"
+        ],
+        "background": [
+          "HashiCorpは12月5日にCIシステムに関わる悪意ある活動を把握し、ビルド、署名、配布用の認証情報への不正アクセスの可能性を調査している。"
+        ],
+        "explanation": [
+          "HCP Terraformを停止して活動を封じ込めながら、署名記録、署名鍵、リポジトリとCIワークフローのログ、配布済みバイナリを検証して公開リリースへの影響を切り分けている。"
+        ],
+        "implications": [
+          "HCP TerraformのSaaS利用者は停止の影響を受けるが、Vault Self HostedとTerraform Self Hostedの利用者は対象外であり、確認済みの公式リリースも改ざんなしとされた。"
+        ],
+        "caveats": [
+          "この検証結果は調査済みのシステム、認証情報、ソフトウェア成果物に限られ、他の認証情報・リリース・配布プロセスの評価は継続している。"
+        ],
+        "nextChecks": [
+          "HashiCorpがHCP Terraformのサービス再開、顧客または顧客データへの影響、未検証の認証情報とリリースに関する追加結果を公表するか確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "HCP TerraformのSaaS利用者は、サービス再開時刻と顧客データへの影響がHashiCorpから示されるまで停止の範囲を確認する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "HCP Terraformを停止する不正アクセスである一方、Self Hosted製品と確認済みの公開リリースの対象外範囲が当事者から具体的に示されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:41:25.000Z",
+        "httpStatus": 200,
+        "note": "HashiCorpの公式セキュリティ更新を確認"
+      }
+    },
+    {
+      "id": "2026-12-11-vcf-9-1-vpc-part-5-4-vpc",
+      "title": "VCF 9.1 VPC通信、4段階の制御と既存VPCの既定ルール",
+      "sourceUrl": "https://blogs.vmware.com/cloud-foundation/2026/12/09/vcf-9-1-vpc-networking-part-5-four-gates-for-vpc-traffic/",
+      "sourceName": "VMware Cloud Foundation Blog",
+      "publishedAt": "2026-12-10T03:55:35+00:00",
+      "collectedAt": "2026-12-10T22:41:25.000Z",
+      "editionDate": "2026-12-11",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "VMware Cloud FoundationのVCF 9.1 VPC NetworkingシリーズPart 5は、VPC通信を最大4段階の制御として整理した。サブネットのaccess mode、Transit Gatewayのconnectivity policy、VPC north-south firewall、VMインターフェースで動く分散ファイアウォールが順に関わり、前の段階を通った通信だけを次の段階が判定する。",
+        "最初の二つは到達可能性の制御で、Private-VPC、Private-TGW、Publicというサブネットaccess modeと、Isolated、Community、Promiscuousのconnectivity policyを使う。policyは静的なVPCグループに一つだけ設定でき、既に到達可能な範囲を許可・拒否するもので、Private-VPCサブネットを他VPCから到達可能にするものではない。後半の二つはポートやアプリケーションを扱うファイアウォールで、分散ファイアウォールだけがすべてのVMインターフェース上の通信を見る。",
+        "新規VPCの既定east-westルールは送信を許可し受信を拒否するため、VPC間のサービス公開は受信側で明示的に許可する必要がある。分散ファイアウォールのセキュリティライセンスを後から適用した既存VPCは、この既定ルールが自動で有効にならず手動設定を要する。Part 6ではnorth-south firewallと適用外経路を扱う予定で、同一Applicationカテゴリ内の規則順序はラボ観察であり文書化された保証ではない。"
+      ],
+      "comment": "この解説は、VPC間通信の可否を一つのファイアウォール規則だけで捉えず、経路、VPC間の到達範囲、ゲートウェイ、VM側の順に分けています。connectivity policyはVPC間の粗い境界であり、ポート単位の許可は扱いません。既定east-westルールは送信を許可し受信を拒否するため、送信側が到達可能でも受信側が許可しなければサービス通信は成立しません。さらに、分散ファイアウォールのライセンスを後から適用した既存VPCでは既定east-westルールがオフのまま残ると説明されています。記事はPart 5であり、north-south firewallの詳細と適用外経路は次回扱う予定です。",
+      "articleDetail": {
+        "conclusion": "VCF 9.1のVPC通信は、経路制御二段とファイアウォール二段を順に通り、既存VPCではeast-west既定ルールの有効状態が重要になる。",
+        "facts": [
+          "VPC通信の4段階はsubnet access mode、connectivity policy、VPC north-south firewall、分散ファイアウォールである。",
+          "新しいVPCの既定east-westルールは送信を許可し、受信を拒否する。",
+          "既存VPCはセキュリティライセンスを後から適用しても、既定east-westルールを手動で有効化するまでオフのまま残る。"
+        ],
+        "background": [
+          "これは6部構成のVCF 9.1 VPC Networking Mental ModelのPart 5で、前の各回はVPCへの外部接続、IP block、Transit Gateway、VLAN extensionを扱った。"
+        ],
+        "explanation": [
+          "subnet access modeが経路の有無を決め、connectivity policyが同じTransit Gateway上のVPC間を絞り、north-south firewallと分散ファイアウォールが通過する通信を別の位置で判定する。"
+        ],
+        "implications": [
+          "VPC管理者、プロジェクト管理者、プロバイダーは、通信障害や公開範囲を確認する際に、経路、policy、ゲートウェイ、VM側規則と既定east-westルールの有効状態を区別する必要がある。"
+        ],
+        "caveats": [
+          "同じApplicationカテゴリ内で既定空間の規則とVPC規則のどちらが先かは、一つのラボとビルドでの観察であり、製品文書による保証ではない。"
+        ],
+        "nextChecks": [
+          "Part 6で予定されるVPC north-south firewall、Distributed Transit Gatewayでの変更、VPC firewall適用外経路の説明と、同一カテゴリ内の規則順序に関する公式文書を確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "VCF 9.1のVPC運用担当者は、既存VPCでeast-west既定ルールがオフのままなら手動で有効化する条件を確認する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "VPC間通信を経路・policy・二種類のファイアウォールへ分解し、既存VPCだけに残り得る既定east-westルールの状態を具体的に説明しているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "vcfReview": {
+        "products": [
+          "VMware Cloud Foundation",
+          "VCF 9.1 VPC Networking",
+          "vDefend"
+        ],
+        "versions": [
+          "VCF 9.1",
+          "vDefend 9.1"
+        ],
+        "affectedUsers": "VCF 9.1でVPC、Transit Gateway、分散ファイアウォールを設計または運用するVPC管理者、プロジェクト管理者、プロバイダー。",
+        "operationalImpact": "VPC通信の確認では経路制御二段とファイアウォール二段を別々に追い、既存VPCでは分散ファイアウォールの既定east-westルールが有効かも確認する必要がある。",
+        "knownConstraints": [
+          "connectivity policyはVPCへの新しい到達可能性を追加せず、Private-VPCサブネットを他VPCから到達可能にはできない。",
+          "VPCは一つのconnectivity policyにしか属せず、メンバー指定は静的でタグベースにはできない。",
+          "既存VPCは後からセキュリティライセンスを適用しても、既定east-westルールを手動で有効化するまでオフである。",
+          "同一Applicationカテゴリ内の既定空間規則とVPC規則の順序はラボ観察であり、文書化された保証ではない。"
+        ],
+        "officialSources": [
+          "https://blogs.vmware.com/cloud-foundation/2026/12/09/vcf-9-1-vpc-networking-part-5-four-gates-for-vpc-traffic/"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "VPC通信はsubnet access mode、connectivity policy、VPC north-south firewall、分散ファイアウォールの最大4段階を通る。",
+            "新しいVPCの既定east-westルールは送信許可・受信拒否である。",
+            "既存VPCでは後からセキュリティライセンスを適用しても既定east-westルールが自動では有効化されない。"
+          ],
+          "fieldReports": [
+            "既定空間のApplication規則がVPCのeast-west規則より先に評価されたという説明は、著者らの一つのラボとビルドでの観察である。"
+          ],
+          "inference": [
+            "通信障害の調査では、単一のファイアウォール規則ではなく4段階のどこで到達性または許可が失われたかを切り分ける必要がある。"
+          ]
+        },
+        "nextChecks": [
+          "Part 6で予定されるnorth-south firewall、Distributed Transit Gatewayの変更、VPC firewall適用外経路の説明を確認する。",
+          "同一Applicationカテゴリ内の規則順序について公式の保証または製品文書が追加されるか確認する。"
+        ]
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-10T22:41:25.000Z",
+        "httpStatus": 200,
+        "note": "VMware Cloud Foundation Blogの公式技術解説を確認"
+      }
+    }
+  ]
+}
