@@ -53,6 +53,10 @@ export function summarizeFrames(edition: Edition): {
   };
 }
 
+export function hasEnoughTop5Categories(categories: Iterable<string>): boolean {
+  return new Set(categories).size >= 4;
+}
+
 export function validateMonitoringCoverage(edition: Edition, registry: MonitoringRegistry): string[] {
   if (edition.date < registry.enforcementStartDate) return [];
 
@@ -138,7 +142,7 @@ export function validateMonitoringCoverage(edition: Edition, registry: Monitorin
   const top5Sources = new Set(top5.map((article) => article.sourceName));
   const top5Categories = new Set(top5.flatMap((article) => article.categories));
   if (top5Sources.size < 4) errors.push(`${edition.date}: Top 5は4媒体以上が必要です`);
-  if (top5Categories.size < 4) errors.push(`${edition.date}: Top 5は4分野以上が必要です`);
+  if (!hasEnoughTop5Categories(top5Categories)) errors.push(`${edition.date}: Top 5は4分野以上が必要です`);
 
   return errors;
 }

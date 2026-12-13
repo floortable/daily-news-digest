@@ -18,6 +18,8 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fetchText, verifyPublishedAt } from './verify-published-at.ts';
+import { hasEnoughTop5Categories } from './monitoring-validation.ts';
+import { computeProjection, DEFAULT_RESERVE_NARRATION, DEFAULT_RESERVE_REMEDIATION, STAGE_CAPS, WEEKLY_TOTAL_BUDGET } from './check-token-budget.ts';
 
 export type PublishedAtStatus = 'confirmed' | 'date-only' | 'placeholder-suspect' | 'missing' | 'invalid';
 
@@ -100,6 +102,9 @@ export function checkFinalLedger(ledger: { candidates?: LedgerEntry[]; selection
       }
     }
   }
+  const top5Categories = included.filter((entry) => typeof entry.top5Rank === 'number')
+    .flatMap((entry) => Array.isArray(entry.plannedCategories) ? entry.plannedCategories.filter((category): category is string => typeof category === 'string' && category.length > 0) : []);
+  if (!hasEnoughTop5Categories(top5Categories)) violations.push('Top 5は4分野以上が必要です');
   const ranks = included.filter((entry) => typeof entry.top5Rank === 'number').map((entry) => entry.top5Rank).sort();
   if (JSON.stringify(ranks) !== JSON.stringify([1, 2, 3, 4, 5])) {
     violations.push(`Top 5 の順位は 1〜5 を重複なく全て持つ必要があります: ${JSON.stringify(ranks)}`);
@@ -110,6 +115,16 @@ export function checkFinalLedger(ledger: { candidates?: LedgerEntry[]; selection
     if (JSON.stringify(notes.top5) !== JSON.stringify(rankedIds)) {
       violations.push(`selectionNotes.top5 と top5Rank の対応が一致しません: notes=${JSON.stringify(notes.top5)} ranks=${JSON.stringify(rankedIds)}`);
     }
+  }
+  // Selection is budgeted at its stage cap; this is a planning estimate, not actual usage.
+  const estimate = computeProjection({
+    total: STAGE_CAPS.selection,
+    stages: { selection: 0, writing: 0, narration: 0, remediation: 0, other: 0 },
+    remainingArticles: included.length, writtenArticles: 0,
+    reserveNarration: DEFAULT_RESERVE_NARRATION, reserveRemediation: DEFAULT_RESERVE_REMEDIATION,
+  });
+  if (estimate.projection >= WEEKLY_TOTAL_BUDGET) {
+    warnings.push(`選定時の予算概算が総量予算に到達します（${included.length}件、概算 ${estimate.projection} / 予算 ${WEEKLY_TOTAL_BUDGET}、選定工程は上限を予約）`);
   }
   const mediaCounts = new Map<string, number>();
   for (const entry of included) {

@@ -37,23 +37,33 @@ function attribute(tag: string, name: string): string | null {
 function isDateOnly(value: string): boolean { return /^\d{4}-\d{2}-\d{2}$/.test(value); }
 function hasTimeZone(value: string): boolean { return /(?:Z|[+-]\d{2}:\d{2})$/i.test(value); }
 
-/** Extract in source-order priority, preferring timezone-qualified timestamps globally. */
+/** Prefer structured publication dates, then the time in the main article. */
 export function extractPublishedAt(html: string): string | null {
-  const candidates: string[] = [];
+  const structured: string[] = [];
   for (const match of html.matchAll(/<script\b[^>]*type\s*=\s*(["'])application\/ld\+json\1[^>]*>([\s\S]*?)<\/script>/gi)) {
-    try { candidates.push(...jsonLdDates(JSON.parse(match[2]))); } catch { /* Ignore malformed structured data. */ }
+    try { structured.push(...jsonLdDates(JSON.parse(match[2]))); } catch { /* Ignore malformed structured data. */ }
   }
+  if (structured.length) return structured.find(hasTimeZone) ?? structured[0];
+
+  // An article element is a stronger signal than a page-wide time in a related-story carousel.
+  // Do not guess when there are multiple article elements or no identifiable article and
+  // multiple times: a missing result is safer than attributing another story's date.
+  const articles = [...html.matchAll(/<article\b[^>]*>([\s\S]*?)<\/article\s*>/gi)];
+  const scope = articles.length === 1
+    ? articles[0][1].replace(/<aside\b[^>]*>[\s\S]*?<\/aside\s*>/gi, '')
+    : articles.length === 0 ? html : '';
+  const times = [...scope.matchAll(/<time\b[^>]*>/gi)].map((match) => attribute(match[0], 'datetime')).filter((value): value is string => !!value);
+  if (times.length === 1) return times[0];
+
   for (const match of html.matchAll(/<meta\b[^>]*>/gi)) {
     const tag = match[0];
     const key = attribute(tag, 'property') ?? attribute(tag, 'name');
     if (key && /^(article:published_time|og:published_time|datepublished|date\.published)$/i.test(key)) {
       const value = attribute(tag, 'content');
-      if (value) candidates.push(value);
+      if (value) return value;
     }
   }
-  const time = html.match(/<time\b[^>]*\bdatetime\s*=\s*(["'])(.*?)\1[^>]*>/i);
-  if (time?.[2]) candidates.push(time[2]);
-  return candidates.find(hasTimeZone) ?? candidates[0] ?? null;
+  return null;
 }
 
 function toJstDate(value: string): string | null {

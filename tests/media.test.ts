@@ -18,8 +18,34 @@ import {
   findSeparatedKatakanaPronunciationTerms,
 } from '../scripts/media/pronunciation';
 import { getMediaUrls, isMediaPublished } from '../src/lib/media';
+import { readEdition } from '../scripts/media/edition';
+import { readVoicevoxConfig } from '../scripts/media/config';
+import { buildNarrationPlan } from '../scripts/media/narration';
 
 describe('media publishing', () => {
+  it('keeps the December 11 article readings and compounds whole', () => {
+    const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
+    const text = 'FTC、FRB、JAL、NIST、NSA、PowerShell、Gemini API、Azure Key Vault';
+    expect(applyPronunciations(text, dictionary)).toBe(
+      'エフティーシー、エフアールビー、ジャル、ニスト、エヌエスエー、パワーシェル、ジェミナイエイピーアイ、アジュールキーヴォルト',
+    );
+    expect(findUnpronouncedLatinTerms(text, dictionary)).toEqual([]);
+    expect(findUnpronouncedLatinCompoundTerms(text, dictionary)).toEqual([]);
+    assertPronunciationContinuity(dictionary);
+  });
+
+  it('audits the December 11 and December 4 synthesis plans without residual Latin fragments', async () => {
+    const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
+    const config = await readVoicevoxConfig();
+    for (const date of ['2026-12-11', '2026-12-04']) {
+      const edition = await readEdition(date);
+      const plan = buildNarrationPlan(edition, config.cast, config.credit, config.spokenCredit);
+      const texts = plan.segments.map((segment) => segment.text);
+      expect(() => assertNarrationPronunciations(texts, dictionary)).not.toThrow();
+      expect(texts.flatMap((text) => findUnpronouncedLatinTerms(text, dictionary))).toEqual([]);
+      expect(texts.map((text) => applyPronunciations(text, dictionary)).join(' ')).not.toMatch(/[A-Za-z]/);
+    }
+  });
   it('keeps audited product and company readings continuous and whole', () => {
     const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
     assertPronunciationContinuity(dictionary);

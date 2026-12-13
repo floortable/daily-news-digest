@@ -62,13 +62,31 @@ describe('checkFinalLedger', () => {
       plannedCategories: rank === 5 ? ['VCF・VMware・競合'] : ['その他'],
     }));
     const { violations } = checkFinalLedger({ candidates, selectionNotes: { top5: candidates.map((c) => c.articleId) } });
-    expect(violations).toEqual([expect.stringContaining('Top 5 に VCF・VMware・競合 カテゴリ')]);
+    expect(violations).toContainEqual(expect.stringContaining('Top 5 に VCF・VMware・競合 カテゴリ'));
+  });
+
+  it('Top 5 の採用記事のカテゴリを重複なく数え、4分野未満を拒否する', () => {
+    const candidates = [1, 2, 3, 4, 5].map((rank) => base({
+      top5Rank: rank, plannedCategories: [['政治', '経済'], ['経済'], ['科学'], ['政治'], ['科学']][rank - 1],
+    }));
+    expect(checkFinalLedger({ candidates }).violations).toContain('Top 5は4分野以上が必要です');
+    (candidates[4] as unknown as { plannedCategories: string[] }).plannedCategories.push('文化');
+    expect(checkFinalLedger({ candidates }).violations).not.toContain('Top 5は4分野以上が必要です');
   });
 
   it('Top 5 の plannedCategories 未記録を違反とする', () => {
     const candidates = [1, 2, 3, 4, 5].map((rank) => base({ articleId: `2026-12-04-top${rank}`, top5Rank: rank }));
     const { violations } = checkFinalLedger({ candidates });
     expect(violations.filter((v) => v.includes('plannedCategories が未記録'))).toHaveLength(5);
+  });
+
+  it('採用件数と工程予約の予算概算が上限に達すると警告する', () => {
+    const candidates = Array.from({ length: 33 }, (_, i) => base({ articleId: `article-${i}` }));
+    expect(checkFinalLedger({ candidates }).warnings.some((w) => w.includes('予算概算'))).toBe(false);
+    candidates.push(base({ articleId: 'article-33' }));
+    expect(checkFinalLedger({ candidates }).warnings.some((w) => w.includes('予算概算'))).toBe(true);
+    candidates.push(base({ decision: 'deferred' }));
+    expect(checkFinalLedger({ candidates: candidates.slice(0, 33).concat(candidates.at(-1)!) }).warnings.some((w) => w.includes('予算概算'))).toBe(false);
   });
 
   it('順位の重複・欠落を違反とする', () => {
