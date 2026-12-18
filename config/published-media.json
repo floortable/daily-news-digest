@@ -233,6 +233,12 @@
       "audio": "https://github.com/floortable/daily-news-digest/releases/download/media-2026-12-11/top5.m4a",
       "audioBytes": 5979571,
       "durationSeconds": 289
+    },
+    {
+      "date": "2026-12-18",
+      "audioBytes": 4922348,
+      "durationSeconds": 238,
+      "audio": "https://github.com/floortable/daily-news-digest/releases/download/media-2026-12-18/top5.m4a"
     }
   ]
 }
