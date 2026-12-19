@@ -34,10 +34,26 @@ describe('media publishing', () => {
     assertPronunciationContinuity(dictionary);
   });
 
-  it('audits the December 11 and December 4 synthesis plans without residual Latin fragments', async () => {
+  it('keeps the December 18 audited names and compounds whole', () => {
+    const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
+    const readings = {
+      TikTok: 'ティックトック', Togetter: 'トゥギャッター', 'livedoor News': 'ライブドアニュース',
+      'Mistral 5': 'ミストラルファイブ', ClinePass: 'クラインパス', 'Cline Credits': 'クラインクレジッツ',
+      'SAP NetWeaver': 'エスエイピーネットウィーバー',
+      'Fortinet FortiAnalyzer': 'フォーティネットフォーティアナライザー',
+      'Fortinet FortiWeb': 'フォーティネットフォーティウェブ', 'Barracuda ESG': 'バラクーダイーエスジー',
+      'Claude Enterprise': 'クロードエンタープライズ', Fiori: 'フィオリ',
+    };
+    for (const [surface, reading] of Object.entries(readings)) {
+      expect(applyPronunciations(surface, dictionary)).toBe(reading);
+    }
+    assertPronunciationContinuity(dictionary);
+  });
+
+  it('audits the December 18, December 11 and December 4 synthesis plans without residual Latin fragments', async () => {
     const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
     const config = await readVoicevoxConfig();
-    for (const date of ['2026-12-11', '2026-12-04']) {
+    for (const date of ['2026-12-18', '2026-12-11', '2026-12-04']) {
       const edition = await readEdition(date);
       const plan = buildNarrationPlan(edition, config.cast, config.credit, config.spokenCredit);
       const texts = plan.segments.map((segment) => segment.text);

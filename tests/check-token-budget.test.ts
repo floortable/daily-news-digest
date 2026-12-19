@@ -144,6 +144,13 @@ describe('check-token-budget computeProjection', () => {
     expect(result.projection).toBe(5_000_000 + 4_000_000 + 2_000_000 + 500_000);
   });
 
+  it('執筆前は実測に基づく既定単価で投影する', () => {
+    const stages = { selection: 1_600_000, writing: 0, narration: 0, remediation: 0, other: 0 };
+    const result = computeProjection({ total: 1_600_000, stages, remainingArticles: 37, writtenArticles: 0, reserveNarration: 2_000_000, reserveRemediation: 500_000 });
+    expect(result.perArticle).toBe(373_482);
+    expect(result.projection).toBe(17_918_834);
+  });
+
   it('台本・復旧が開始済みなら予約枠を加えない', () => {
     const stages = { selection: 0, writing: 0, narration: 100, remediation: 100, other: 0 };
     const result = computeProjection({ total: 200, stages, remainingArticles: 0, writtenArticles: 0, reserveNarration: 2_000_000, reserveRemediation: 500_000 });

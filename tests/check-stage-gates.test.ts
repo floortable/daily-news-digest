@@ -81,12 +81,12 @@ describe('checkFinalLedger', () => {
   });
 
   it('採用件数と工程予約の予算概算が上限に達すると警告する', () => {
-    const candidates = Array.from({ length: 33 }, (_, i) => base({ articleId: `article-${i}` }));
+    const candidates = Array.from({ length: 37 }, (_, i) => base({ articleId: `article-${i}` }));
     expect(checkFinalLedger({ candidates }).warnings.some((w) => w.includes('予算概算'))).toBe(false);
-    candidates.push(base({ articleId: 'article-33' }));
+    candidates.push(base({ articleId: 'article-37' }));
     expect(checkFinalLedger({ candidates }).warnings.some((w) => w.includes('予算概算'))).toBe(true);
     candidates.push(base({ decision: 'deferred' }));
-    expect(checkFinalLedger({ candidates: candidates.slice(0, 33).concat(candidates.at(-1)!) }).warnings.some((w) => w.includes('予算概算'))).toBe(false);
+    expect(checkFinalLedger({ candidates: candidates.slice(0, 37).concat(candidates.at(-1)!) }).warnings.some((w) => w.includes('予算概算'))).toBe(false);
   });
 
   it('順位の重複・欠落を違反とする', () => {

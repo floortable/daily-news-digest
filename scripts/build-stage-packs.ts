@@ -62,6 +62,7 @@ export function schemaPackMarkdown(example: { date: string; article: JsonRecord 
     '記事 JSON とアンカーのフィールド骨格である。これが正本であり、`src/lib/schema.ts` や',
     '`generated/candidates/<date>.final.json` 全体を探索・全読みする必要はない。',
     '対象記事の台帳行は同梱の `batch-<名>.candidates.json` だけを開くこと。',
+    '保存前に実例と必須・条件付きフィールドのキー構成および文字数制約を突き合わせる。',
     '',
     '## アンカー（generated/articles/<date>/anchors/<article-id>.json）',
     '',

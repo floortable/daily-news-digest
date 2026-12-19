@@ -80,7 +80,8 @@ export const STAGE_CAPS: Record<Exclude<Stage, 'other'>, number> = {
   remediation: 500_000,
 };
 
-export const DEFAULT_PER_ARTICLE_TOKENS = 420_000;
+// 2026-12-18 版の B2 実測 13,818,839 ÷ 37 件（再実行・中断分を含む）。出典: reviews/2026-12-18.md。
+export const DEFAULT_PER_ARTICLE_TOKENS = 373_482;
 export const DEFAULT_RESERVE_NARRATION = 2_000_000;
 export const DEFAULT_RESERVE_REMEDIATION = 500_000;
 
