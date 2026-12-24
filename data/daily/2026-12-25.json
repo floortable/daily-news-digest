@@ -1,0 +1,3083 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T08:22:28+09:00",
+  "selectionShortfallReason": "一般24件は通常目安25件を1件下回る。候補147件・findings68件・評価済み除外35件と前回残件を評価し、B2上限13Mを踏まえて計35件に制限。一般の技術・セキュリティ6/24（25.0%）で分野不足による偏りはない。重大だが未採用のAcronis・Mitel等、未確定の高重要度findingsは理由付きで保留し、低品質候補による補充はしない。",
+  "contentCompliance": {
+    "policyVersion": 2,
+    "summariesAreOriginal": true,
+    "copiedBody": false,
+    "copiedImages": false,
+    "quotationsReviewed": true,
+    "sourceTermsReviewed": true,
+    "explanationsReviewed": true
+  },
+  "monitoringReview": {
+    "policyVersion": 1,
+    "checkedAt": "2026-12-25T08:22:28+09:00",
+    "entries": [
+      {
+        "sourceId": "discovery-global-social",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:22.870Z",
+        "note": "HNと海外ソーシャルを確認し、Shellvetica、ヤドリギゲノム、Starship両段回収などを候補化した。Reddit・Lobsters・Bluesky・Mastodon単独では日時確定できる追加候補が得られなかった。",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/",
+          "https://www.reddit.com/",
+          "https://lobste.rs/",
+          "https://bsky.app/",
+          "https://mastodon.social/explore"
+        ]
+      },
+      {
+        "sourceId": "discovery-japan-social",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:25.480Z",
+        "note": "はてなブックマーク、Togetter、GIGAZINEを確認しM-1優勝などを候補化した。Togetter単独で日時確定できる新規まとめは追加できなかった。",
+        "evidenceUrls": [
+          "https://b.hatena.ne.jp/hotentry/all",
+          "https://togetter.com/",
+          "https://gigazine.net/"
+        ]
+      },
+      {
+        "sourceId": "discovery-video-culture",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:28.528Z",
+        "note": "YouTube、TikTok、ニコニコを確認しゼルダ映画トレーラーなどを候補化した。TikTok単独の新規は期間外で候補化しなかった。",
+        "evidenceUrls": [
+          "https://www.youtube.com/feed/trending",
+          "https://www.tiktok.com/",
+          "https://www.nicovideo.jp/ranking/genre/all"
+        ]
+      },
+      {
+        "sourceId": "discovery-general-reporting",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:31.334Z",
+        "note": "Reuters/AP/BBCと日本の主要報道・一次発表を確認し、日銀利上げ、生活扶助引き上げなど18件を候補化した。",
+        "evidenceUrls": [
+          "https://www.bbc.com/news"
+        ]
+      },
+      {
+        "sourceId": "ai-openai",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:34.442Z",
+        "note": "OpenAI公式を確認しGPT-Live-1.2、Voyager/GPT-Adaなど5件を候補化した。",
+        "evidenceUrls": [
+          "https://openai.com/news/",
+          "https://platform.openai.com/docs/changelog",
+          "https://status.openai.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-anthropic",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:36.583Z",
+        "note": "Anthropic公式を確認しClaude Opus 5.6/Sonnet 5.6などを候補化した。",
+        "evidenceUrls": [
+          "https://www.anthropic.com/news",
+          "https://status.anthropic.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-google",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:40.142Z",
+        "note": "Google公式を確認しGemini Heliumなどを候補化した。",
+        "evidenceUrls": [
+          "https://deepmind.google/discover/blog/",
+          "https://blog.google/technology/ai/",
+          "https://status.cloud.google.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-microsoft-meta-nvidia",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:44.355Z",
+        "note": "Microsoft・Meta・NVIDIA公式を確認しMuse Glimmer 1.5などを候補化した。",
+        "evidenceUrls": [
+          "https://blogs.microsoft.com/ai/",
+          "https://ai.meta.com/blog/",
+          "https://blogs.nvidia.com/blog/category/deep-learning/"
+        ]
+      },
+      {
+        "sourceId": "ai-industry-operations",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:46.610Z",
+        "note": "AI企業の買収・統合・業界枠組みを確認し3件を候補化した。",
+        "evidenceUrls": [
+          "https://about.fb.com/news/",
+          "https://techcrunch.com/category/artificial-intelligence/"
+        ]
+      },
+      {
+        "sourceId": "vuln-cisa-nvd",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:48.213Z",
+        "note": "CISA KEV公式JSON（catalog 2026.12.23）で12/18以降追加16件を確認し、ServiceNow、Movable Type、Quantum CatDV、Apple等を候補化した。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://nvd.nist.gov/vuln"
+        ]
+      },
+      {
+        "sourceId": "vuln-cert-japan",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:50.254Z",
+        "note": "JVNフィードから国内脆弱性候補8件を抽出し週次重大基準で評価した。基準未満は台帳に理由付きで落とした。",
+        "evidenceUrls": [
+          "https://www.kb.cert.org/vuls/",
+          "https://www.jpcert.or.jp/at/",
+          "https://www.ipa.go.jp/security/security-alert/"
+        ]
+      },
+      {
+        "sourceId": "vuln-oss-cloud-vendors",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:54.401Z",
+        "note": "ベンダー告知を確認しProxmox、Ivanti、Apple等の重大脆弱性・事故を候補化した。",
+        "evidenceUrls": [
+          "https://github.com/advisories",
+          "https://msrc.microsoft.com/update-guide/",
+          "https://security.googleblog.com/",
+          "https://support.apple.com/en-us/100100"
+        ]
+      },
+      {
+        "sourceId": "vuln-machine-readable-feeds",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:56.092Z",
+        "note": "KEV・JVN等の機械可読フィードを巡回した。Rails Securityは新規なしだった。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+          "https://jvn.jp/en/"
+        ]
+      },
+      {
+        "sourceId": "vuln-public-research-feeds",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:57:59.793Z",
+        "note": "Sekoia等の公開調査フィードと侵害報道を確認し、KFC Japan・シンガポール医療等の漏えい報道を評価した。",
+        "evidenceUrls": [
+          "https://blog.sekoia.io/",
+          "https://www.welivesecurity.com/en/",
+          "https://www.bleepingcomputer.com/feed/"
+        ]
+      },
+      {
+        "sourceId": "vuln-project-vendor-advisories",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:01.957Z",
+        "note": "主要ベンダーの個別告知を確認し、ServiceNow、Six Apart、Quantum等の告知を評価した。",
+        "evidenceUrls": [
+          "https://discuss.rubyonrails.org/c/security-announcements/9",
+          "https://github.com/airbytehq/airbyte/security/advisories",
+          "https://www.zyxel.com/global/en/support/security-advisories"
+        ]
+      },
+      {
+        "sourceId": "vuln-synology",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:02.858Z",
+        "note": "Synology告知を確認した。期間内に週次基準を満たす新規は確認できなかった。",
+        "evidenceUrls": [
+          "https://www.synology.com/en-global/security/advisory"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:03.633Z",
+        "note": "VMSA-2026-0013改訂（12/22、VKr修正追加）を確認し候補化した。0014以降の新規VMSAは確認できなかった。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VC"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-app-network-security",
+        "status": "failed",
+        "checkedAt": "2026-12-24T21:58:03.669Z",
+        "note": "bundle巡回は失敗した。代替確認でもAvi・NSX・vDefend単体の新規VMSAは確認できず、未確認として記録する。新着なしとは断定しない。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VA"
+        ]
+      },
+      {
+        "sourceId": "vcf-kb-release-notes",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:05.369Z",
+        "note": "Broadcom KB本文はログイン必須でrestricted。McTighe 12/24号は新規KBなし。TechDocsで確認できたvCenter 9.0.2.0400の更新ブロックを候補化した。",
+        "evidenceUrls": [
+          "https://knowledge.broadcom.com/",
+          "https://techdocs.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-product-portfolio",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:05.767Z",
+        "note": "VMware公式ブログと製品発表を確認した。12/19〜12/24の公式ブログ新規は確認できなかった。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/cloud-foundation/"
+        ]
+      },
+      {
+        "sourceId": "jp-gov-cyber-policy",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:07.848Z",
+        "note": "日本政府のサイバー政策経路を確認し、サイバー対処法改正検討等を評価した。",
+        "evidenceUrls": [
+          "https://www.cyber.go.jp/news/press/index.html",
+          "https://www.cyber.go.jp/council/cs/index.html",
+          "https://www.ipa.go.jp/pressrelease/index.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-status",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:08.550Z",
+        "note": "Broadcom Service StatusとAvi Cloud Console障害等を確認した。",
+        "evidenceUrls": [
+          "https://status.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-compatibility-lifecycle",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:11.134Z",
+        "note": "互換性・ライフサイクル経路を確認した。期間内に移行判断へ影響する重要な変更は確認できなかった。",
+        "evidenceUrls": [
+          "https://interopmatrix.vmware.com/Interoperability"
+        ]
+      },
+      {
+        "sourceId": "vcf-avi",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:13.622Z",
+        "note": "Avi経路を確認した。Avi自体の新規VMSAは確認できなかった。",
+        "evidenceUrls": [
+          "https://knowledge.broadcom.com/",
+          "https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-vdefend",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:14.500Z",
+        "note": "vDefend・NSX・SSP経路を確認した。単体の新規VMSAは確認できず未確認として記録した。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/security/"
+        ]
+      },
+      {
+        "sourceId": "vcf-engineers-william-duncan",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:17.315Z",
+        "note": "William LamのSalt UIとVIS 1.0.6を確認した。Duncan Eppingの期間内新規解説は確認できなかった。",
+        "evidenceUrls": [
+          "https://williamlam.com/",
+          "https://x.com/lamw",
+          "https://www.yellow-bricks.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-community-engineers",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:20.394Z",
+        "note": "実機検証エンジニア群とMcTighe日次ニュースを確認した。他エンジニアの期間内新規は検索範囲で確認できず網羅確認ではない。",
+        "evidenceUrls": [
+          "https://community.broadcom.com/vmware-cloud-foundation/home",
+          "https://www.reddit.com/r/vmware/",
+          "https://blogs.vmware.com/code/"
+        ]
+      },
+      {
+        "sourceId": "vcf-partners",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:28.351Z",
+        "note": "連携ベンダーを確認し、Veeam VSPCのKEV入り続報、NTT SDPF必須化等を候補化した。",
+        "evidenceUrls": [
+          "https://www.veeam.com/blog/",
+          "https://docs.nvidia.com/datacenter/tesla/drivers/",
+          "https://support.hpe.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-competitors-migration",
+        "status": "checked",
+        "checkedAt": "2026-12-24T21:58:42.336Z",
+        "note": "競合・移行先を確認し、Proxmox VEのCriticalコンソール脆弱性とVMエスケープを候補化した。Nutanix・Hyper-Vの重要変更は確認できなかった。",
+        "evidenceUrls": [
+          "https://www.nutanix.com/blog",
+          "https://azure.microsoft.com/en-us/updates/",
+          "https://www.proxmox.com/en/about/press-releases"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "area": "security",
+        "articleId": "2026-12-25-ios-mobilebackup-zero-day",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "iOS/iPadOS 27.3.1、MobileBackupの標的型攻撃に悪用疑いの問題を修正",
+        "url": "https://support.apple.com/en-asia/150281"
+      },
+      {
+        "area": "security",
+        "articleId": "2026-12-25-ivanti-itsm-incident",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Ivanti ITSM Cloud全停止、連携認証情報へのアクセスが顧客環境に波及",
+        "url": "https://status.ivanticloud.com/"
+      },
+      {
+        "area": "security",
+        "articleId": "2026-12-25-movable-type-kev",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Movable Type、Data API露出とRCEの攻撃観測を受け修正版を公開",
+        "url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-25-ntt-sdpf-license-server",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vcf-product-portfolio",
+        "title": "SDPFのvSphere利用者、2月1日までにVCF Operations・License Serverを常時稼働へ",
+        "url": "https://sdpf.ntt.com/news/2026122401/"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-25-proxmox-console-critical",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Proxmox VEのコンソール脆弱性、認証済み利用者がホストroot実行に至る5件を修正",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-157312"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-25-proxmox-vm-escape",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Proxmox VE、virtio-netのゲストからQEMUホストを越えるVMエスケープを修正",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-137688"
+      },
+      {
+        "area": "security",
+        "articleId": "2026-12-25-quantum-catdv-kev",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Quantum CatDVの実悪用2件、未認証の管理者作成を含めKEVに追加",
+        "url": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/"
+      },
+      {
+        "area": "security",
+        "articleId": "2026-12-25-servicenow-exploited-rce",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "ServiceNow AI Platformの未認証RCE、限定的悪用確認後にKEV掲載",
+        "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-25-vcenter-supervisor-upgrade-block",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vcf-product-portfolio",
+        "title": "Supervisor有効のvCenter 9.0.2.0400、9.1.xへの更新経路を一時遮断",
+        "url": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/release-notes/patch-releases-9-0-0-x/vsphere/vcenter/vcenter-9-0-2-0400-release-notes.html#upgrade-notes"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-25-veeam-vspc-kev-followup",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Veeam Service Provider ConsoleのCritical 2件、CISA KEVに12月16日追加",
+        "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2026-12-25-vmsa-2026-0013-update",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "VMSA-2026-0013、VKrの修正版を追加もSupervisor・DSMは回避策継続",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/40167"
+      },
+      {
+        "area": "vcf",
+        "articleId": null,
+        "disposition": "deferred",
+        "reason": "App Networking & Security区分のVMSA一覧を直接取得できず、Avi・NSX・vDefend単体の新規有無を断定できないため未確認として記録し、次版で再確認する。",
+        "severity": "high",
+        "sourceId": "vcf-vmsa-app-network-security",
+        "title": "VMSA App Networking & Security区分の新規有無（未確認）",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification"
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "2026-12-25-boj-rate-1-5",
+      "title": "日銀、12月21日から短期金利1.5％へ　7対2で追加利上げ",
+      "sourceUrl": "https://news.ntv.co.jp/category/economy/e2c50a82f0224678929fad1cfd228328",
+      "sourceName": "日テレNEWS NNN",
+      "publishedAt": "2026-12-18T11:56:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 1,
+      "summary": [
+        "日本銀行は12月18日の金融政策決定会合で、無担保コールレート翌日物を1.5％程度で推移させる方針を賛成7、反対2で決定した。従来の1.25％程度からの引き上げで、日テレNEWS NNNによると2026年中3回目、1.5％程度は約31年ぶりの水準となる。",
+        "決定は短期金融市場への資金供給を通じて翌日物金利を誘導するものだ。補完当座預金制度の適用利率も1.5％、補完貸付制度の基準貸付利率も1.75％へ変更し、いずれも12月21日から有効になる。日銀は、基調的な物価上昇率が2％の目標と概ね整合的になったとの認識を示した。",
+        "直ちに全ての住宅ローンや預金金利が同じ幅で動く決定ではなく、各金融機関の契約条件や商品改定により波及は異なる。今回の公表文は次回会合までの方針を示したもので、その後の利上げの時期・回数や家計・企業向け金利への転嫁幅は未確定である。"
+      ],
+      "comment": "今回の1.5％は、単なる数字の変更ではなく、日銀が無担保コール翌日物という短期の基準金利を通じて金融機関の資金調達コストに作用させる設計である。補完当座預金の1.5％、基準貸付利率の1.75％も12月21日に同時に変わるため、市場参加者は翌日物だけでなく日銀の貸借両面の条件を新水準として織り込む。日銀が挙げた背景は、基調的な物価上昇率が2％目標と概ね整合的になったことに加え、原油高、円安、AI関連需要による価格上振れリスクである。一方、報道上の約31年ぶりという比較は金利水準の歴史的位置を示すにとどまり、個々の変動金利ローンや預金の変更日は契約・各社判断で決まる。家計と企業が読むべきなのは、政策金利の見出しだけでなく、12月21日以降に自分の金融機関が適用する基準金利、既存契約の見直し条項、次回会合の見通しである。",
+      "articleDetail": {
+        "conclusion": "日銀は賛成7、反対2で翌日物金利の誘導目標を1.5％程度へ引き上げ、関連する制度金利も12月21日から変更する。",
+        "facts": [
+          "無担保コールレート翌日物を1.5％程度へ誘導する方針が賛成7、反対2で決まった。",
+          "補完当座預金制度の適用利率は1.5％、基準貸付利率は1.75％となる。"
+        ],
+        "background": [
+          "日銀は基調的な物価上昇率が2％の物価安定目標と概ね整合的な水準になったと判断した。"
+        ],
+        "explanation": [
+          "翌日物の誘導目標と日銀の預金・貸付制度の金利を同時に変え、短期金利を通じて金融緩和の度合いを調整する。"
+        ],
+        "implications": [
+          "金融機関と変動金利の商品を利用する家計・企業は、12月21日以降の資金調達や商品条件に影響を受け得る。"
+        ],
+        "caveats": [
+          "政策金利の変更が個別の貸出・預金金利に反映される時期と幅は、金融機関と契約条件ごとに異なる。"
+        ],
+        "nextChecks": [
+          "次回の金融政策決定会合での方針、物価・賃金指標、金融機関が公表する基準金利改定が次の判断材料となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Bank of Japan lifts its short-term rate target to 1.5%, effective December 21",
+        "summary": [
+          "The Bank of Japan decided 7-2 on December 18 to guide the uncollateralized overnight call rate at around 1.5%, up from around 1.25%. NTV News reported that this was the third rate increase in 2026 and the highest level in about 31 years.",
+          "The decision works through money-market operations that guide the overnight rate. The interest rate on the complementary deposit facility also becomes 1.5%, while the basic loan rate becomes 1.75%; both changes take effect on December 21. The Bank said underlying inflation was broadly consistent with its 2% price-stability target.",
+          "The decision does not automatically move every mortgage or deposit rate by the same amount, since pass-through depends on institutions and contract terms. The statement sets the policy through the next meeting; the timing and number of future increases, and the extent of pass-through to households and companies, remain undisclosed."
+        ],
+        "comment": "The 1.5% target is not merely a headline number: it changes the short-term reference rate through which the Bank affects financial institutions' funding conditions. With the complementary deposit facility at 1.5% and the basic loan rate at 1.75%, both effective December 21, market participants must price the change across the Bank's lending and deposit facilities. The Bank cited underlying inflation broadly consistent with its 2% target, alongside upside price risks from oil, a weaker yen, and AI-related demand. The roughly 31-year comparison describes the historical level, but it does not determine the date or size of changes to an individual mortgage or deposit. For households and companies, the operational questions are each institution's revised base rate, the reset terms in existing contracts, and the next policy meeting."
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-24T23:13:48Z",
+        "script": [
+          "日本銀行は、無担保コール翌日物の誘導目標を1.5％程度へ引き上げました。賛成7、反対2で決まり、補完当座預金の適用利率は1.5％、基準貸付利率は1.75％となり、12月21日から有効です。確認できた主要な反応数はありませんでした。",
+          "1.5％への変更は、日銀が短期金融市場へ資金を供給する際の目安を変え、金融機関の資金調達の基準に働きかける決定です。個々の住宅ローンや預金の金利が同じ幅、同じ時期に動くわけではなく、商品や契約によって反映は異なります。",
+          "記者会見では、1.5％への引き上げに反対した浅田委員は従来の利上げの累積的な影響を見極めるべきだとし、佐藤委員は経済・物価の不確実性を理由に据え置きを求めたと説明されました。政策金利が上がった事実に加え、二人が効果の時間差と不確実性を重視した点も、今回の判断の幅を示しています。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "変動金利の借り手と金融機関は、12月21日以降の1.5％の短期金利を基準に、契約条件と資金調達を見直します。",
+        "currentReaction": "確認できた主要な反応数はありませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "賛成7、反対2の正式決定と12月21日の制度金利変更は、家計・企業の借入と金融機関の運用に波及し得るためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "日テレNEWS NNN掲載と日本銀行の決定文を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-public-assistance-increase",
+      "title": "生活扶助見直し、2027年10月に反映へ　11.1％報道と公式説明の差",
+      "sourceUrl": "https://www.47news.jp/15417761.html",
+      "sourceName": "47NEWS",
+      "publishedAt": "2026-12-22T18:06:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 2,
+      "summary": [
+        "共同通信配信の12月22日報道は、食費などに充てる生活扶助について、夫婦と子ども1人のモデル世帯を11.1％引き上げ、2027年10月から適用する方針と伝えた。厚生労働省は翌23日、生活扶助基準の改定を令和9年10月から反映すると説明した。",
+        "ただし公式説明の計算は、基準全体に一律3.3％を反映する一方、令和9年度から2年間の飲食料品消費税率引下げを考慮して一律1.2％を反映するというものだ。生活扶助は世帯人数や年齢、地域などで基準額が異なるため、報道の11.1％を全受給世帯に共通する確定改定率として読むことはできない。",
+        "改定の対象となる生活保護利用世帯と自治体は、世帯類型別の基準額と予算措置が公表されて初めて個別の支給額を確認できる。11.1％がモデル世帯の比較値としてどう位置付くか、3.3％と1.2％の調整後に各世帯へどう適用するかは、現時点の公式発表では未公表である。"
+      ],
+      "comment": "このニュースで最も重要なのは、報道された11.1％と、翌日の公式説明にある「一律3.3％」および「一律1.2％」が同じ種類の数値ではない可能性である。生活扶助の基準は世帯構成だけで一律に決まるわけではなく、人数、年齢、居住地域などをもとに組み立てられる。そのため夫婦と子ども1人というモデル世帯の比率を、単身世帯や高齢者世帯を含む全体の給付改定率として外挿すると誤る。さらに厚労省は、令和9年度から2年間の飲食料品の消費税率引下げを織り込むと説明しており、名目の上乗せだけでは実際の購買力を判断できない。利用世帯にとっては2027年10月という実施時点が確定情報であり、自治体・支援者にとっては世帯類型別の基準表、特例加算との関係、予算の具体化が出るまで、11.1％を支給見込みとして断定しないことが判断軸になる。",
+      "articleDetail": {
+        "conclusion": "生活扶助基準は2027年10月から改定されるが、11.1％はモデル世帯の報道値であり、全世帯共通の確定改定率とは確認できない。",
+        "facts": [
+          "12月22日報道は夫婦と子ども1人のモデル世帯で11.1％引上げの方針を伝えた。",
+          "厚労省は令和9年10月から基準改定を反映すると説明した。"
+        ],
+        "background": [
+          "公式説明では、令和9年度から2年間の飲食料品消費税率引下げを基準改定で考慮する。"
+        ],
+        "explanation": [
+          "基準全体への一律3.3％と一律1.2％の調整を、世帯類型ごとの生活扶助基準に反映する仕組みである。"
+        ],
+        "implications": [
+          "受給世帯と自治体は、世帯類型別の基準額が出た時点で、個別支給額と予算を更新する必要がある。"
+        ],
+        "caveats": [
+          "11.1％が確定後の全世帯共通の改定率なのか、モデル世帯比較の数値なのかは公式説明では未公表である。"
+        ],
+        "nextChecks": [
+          "厚労省が示す世帯類型別基準額、予算案、消費税率引下げを織り込んだ最終計算が確認点となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Living-assistance revision set for October 2027, but the reported 11.1% needs context",
+        "summary": [
+          "A December 22 Kyodo report said the living-assistance component of public assistance would rise 11.1% for a model household of two parents and one child, with application from October 2027. On December 23, the Ministry of Health, Labour and Welfare said it would reflect a revision in October of fiscal 2027.",
+          "The official explanation instead describes a 3.3% adjustment across the standard and a 1.2% adjustment to account for a two-year reduction in the food consumption-tax rate from fiscal 2027. Living-assistance standards vary by household composition, age, and location, so the reported 11.1% cannot be read as a confirmed universal rate for every recipient household.",
+          "Recipient households and municipalities can determine individual payments only once household-specific standards and budget measures are published. The official material has not disclosed how the 11.1% figure will be positioned, or how the 3.3% and 1.2% adjustments will apply across household types."
+        ],
+        "comment": "The key distinction is that the reported 11.1% and the ministry's 3.3% and 1.2% figures may describe different comparisons. Living assistance is constructed for household type rather than as a single universal payment, so a ratio for a two-parent, one-child model household should not be extrapolated to single-person or older households. The ministry also says the revision accounts for a two-year food consumption-tax reduction from fiscal 2027, making nominal increases alone an incomplete measure of purchasing power. October 2027 is the confirmed implementation point; until the ministry publishes household-specific tables, the relationship to existing special additions, and the budget details, neither recipients nor local administrators should treat 11.1% as an individual payment forecast."
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-24T23:13:48Z",
+        "script": [
+          "生活扶助基準は2027年10月から改定される予定です。夫婦と子ども1人のモデル世帯で11.1％引き上げるとの報道がありますが、これは全ての受給世帯に共通する確定改定率とは確認されていません。確認できた主要な反応数はありませんでした。",
+          "11.1％の報道があっても、生活扶助は年齢、世帯人数、地域などで基準額が変わります。厚生労働省の説明では、基準全体への一律3.3％の反映と、飲食料品の消費税率引下げを考慮した一律1.2％の反映を組み合わせるとしており、実際の支給額は世帯ごとの基準表で決まります。",
+          "今回の見直しは、令和6年全国家計構造調査に基づく基準部会の定期検証を反映する方針です。厚労省は一般低所得世帯の消費動向を参照する指標を来夏までに整理するとしており、11.1％を個別の額として読むにはその結果と世帯類型別の基準額が必要です。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "生活保護利用世帯と自治体は、2027年10月に世帯類型別の基準額が確定した時点で、支給額と予算を更新します。",
+        "currentReaction": "確認できた主要な反応数はありませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "適用時期は公式に示された一方、報道のモデル世帯比率と公式の全体調整の関係が個別支給額の判断を左右するためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "47NEWS掲載と厚生労働省の12月23日会見を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-mistletoe-genome",
+      "title": "ヤドリギ940億文字のゲノム、染色体レベルで最大の解読記録に",
+      "sourceUrl": "https://phys.org/news/2026-12-festive-mistletoe-largest-genome.html",
+      "sourceName": "Phys.org",
+      "publishedAt": "2026-12-23T23:45:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "social-other"
+      ],
+      "top5Rank": 3,
+      "summary": [
+        "ヨーロッパヤドリギ（Viscum album）のゲノムが、染色体スケールで配列決定・アセンブルされた生物として最大とギネス世界記録に認定された。Royal Botanic Gardens, Kewによる発表では、配列は約940億DNA文字で、従来記録だった南米肺魚の910億文字を上回る。",
+        "このDNA量はヒトゲノムの30倍超で、ヤドリギの1細胞には約60メートルのDNAが入る。だがタンパク質をコードする遺伝子数はヒトの約1.5倍にとどまり、遺伝子は全DNAの0.03％を占めるにすぎない。巨大で反復配列の多い配列を染色体レベルまで組み立てたことにより、DNAの包装・配置と発現を具体的に調べられるようになる。",
+        "公開配列は寄生植物の進化や反復DNAを研究する基盤となる一方、なぜこの規模のDNAが蓄積したのか、その大部分がどのように働くのかは未解明である。大きなゲノムと光合成効率、必要栄養素、気候変動への脆弱性の関係も既存研究で示唆される段階であり、ヤドリギでの因果は今後の解析を要する。"
+      ],
+      "comment": "940億文字という記録の価値は、単にヒトの30倍超という容量競争ではない。ゲノムサイズが増えてもタンパク質をコードする遺伝子はヒトの約1.5倍、全DNAの0.03％という対比は、巨大化の中心が遺伝子数の単純増ではないことを示す。これまで巨大で反復的な配列は、どこまで正確に組み立てられているか自体が研究の制約になりやすかった。今回、Wellcome Sanger Institute、University of Edinburgh、Kewなどのチームが染色体スケールでアセンブルしたことで、60メートル相当のDNAを半ミリメートル未満の細胞へどう収め、必要な遺伝子をどう選んで働かせるかを比較可能にした。大型ゲノム植物では成長速度、光合成効率、窒素・リン需要、温度上昇への脆弱性との関連が報告されているが、それは直ちにヤドリギの将来を予測する結論ではない。公開データを用いて、寄生性と反復DNAの進化、環境応答を切り分けることが次の判断軸になる。",
+      "articleDetail": {
+        "conclusion": "ヨーロッパヤドリギの940億DNA文字のゲノムが染色体スケールで組み立てられ、解読済み最大の記録となった。",
+        "facts": [
+          "ゲノムは約940億DNA文字で、南米肺魚の910億文字を上回った。",
+          "1細胞には約60メートルのDNAがあり、タンパク質コード遺伝子はヒトの約1.5倍である。"
+        ],
+        "background": [
+          "タンパク質コード遺伝子は全DNAの0.03％で、巨大なDNA量は遺伝子数の単純な増加では説明できない。"
+        ],
+        "explanation": [
+          "染色体スケールのアセンブルにより、反復配列を含む巨大DNAの配置、包装、遺伝子発現を直接比較する土台ができる。"
+        ],
+        "implications": [
+          "植物ゲノム研究者は公開配列を使って、寄生性、反復DNAの進化、環境応答を検証できる。"
+        ],
+        "caveats": [
+          "巨大ゲノムの進化的理由と残るDNAの機能、環境脆弱性への因果的な寄与は未解明である。"
+        ],
+        "nextChecks": [
+          "公開ゲノムを用いた反復配列の解析、遺伝子発現、寄主植物との関係、気候応答の研究が結論を更新する。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Mistletoe's 94-billion-letter genome becomes the largest assembled at chromosome scale",
+        "summary": [
+          "The European mistletoe, Viscum album, has received a Guinness World Records title for the largest genome sequenced and assembled at chromosome scale. Royal Botanic Gardens, Kew says its sequence contains about 94 billion DNA letters, exceeding the previous 91-billion-letter South American lungfish record.",
+          "That is more than 30 times the size of the human genome, with about 60 meters of DNA in one mistletoe cell. Yet it has only about 1.5 times as many protein-coding genes as humans, and those genes account for just 0.03% of its DNA. The chromosome-scale assembly makes its packaging, organization, and gene expression investigable rather than merely measurable.",
+          "The freely available sequence can support work on parasitism, repetitive-DNA evolution, and responses to environmental change. Why this much DNA accumulated, what most of it does, and whether a giant genome causally changes climate vulnerability remain unresolved."
+        ],
+        "comment": "The significance of 94 billion letters is not a simple contest in storage size. The contrast between more than 30 times the human DNA content and only about 1.5 times the protein-coding genes shows that genome expansion is not a proportional increase in gene count. Giant, repetitive sequences have also been technically difficult to assemble, so producing a chromosome-scale reference changes what can be tested: researchers can examine how DNA equivalent to 60 meters is organized in a sub-millimeter cell and how the required genes are activated. Larger plant genomes have been associated with growth rate, photosynthetic efficiency, nutrient demand, and temperature vulnerability, but those associations do not yet predict mistletoe's outcome. The next test is to separate parasitism, repetitive-DNA evolution, and environmental response using the newly public data."
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-24T23:13:48Z",
+        "script": [
+          "ヨーロッパヤドリギの940億文字のゲノムが、染色体レベルで組み立てられた生物として最大の記録になりました。ヒトゲノムの30倍を超え、1細胞にはおよそ60メートルのDNAが入る計算です。確認できた主要な反応数はありませんでした。",
+          "ヤドリギの巨大なDNA量は、タンパク質を作る遺伝子が同じ割合で増えたことを意味しません。タンパク質をコードする遺伝子は全DNAの0.03％とされ、反復配列を含むDNAをどう配置し、必要な遺伝子だけを働かせるのかを調べる土台になります。",
+          "ヤドリギの解析では16試料から14回のDNA抽出を行い、110を超えるセルを使って配列を取得しました。この規模の実験で公開された配列は、寄生の仕組みや環境変化への応答を比較する研究資源になりますが、なぜDNAがここまで蓄積したかはまだ分かっていません。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "植物ゲノム研究者は、公開された940億文字の配列を使い、寄生性と環境応答を比較解析できる段階に入ります。",
+        "currentReaction": "確認できた主要な反応数はありませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "最大規模の染色体レベルアセンブルは、巨大ゲノムの構造と機能を検証する研究基盤を新たに提供するためです。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Phys.org掲載とRoyal Botanic Gardens, Kewの発表を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-m1-grand-prix",
+      "title": "豪快キャプテン、M-1第22代王者に　最終決戦で9票中6票",
+      "sourceUrl": "https://natalie.mu/owarai/news/703900",
+      "sourceName": "お笑いナタリー",
+      "publishedAt": "2026-12-20T22:08:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "エンタメ"
+      ],
+      "frame": "general",
+      "channels": [
+        "social-other"
+      ],
+      "top5Rank": 4,
+      "summary": [
+        "M-1グランプリ2026は12月20日、豪快キャプテンを第22代王者に選んだ。豪快キャプテンは賞金1000万円を獲得し、最終決戦で審査員9人中6票を集めた。対する真空ジェシカは3票で、決勝の最終投票で勝敗が決まった。",
+        "今大会には史上最多の1万2663組がエントリーし、決勝には敗者復活を含む10組が参加した。方式は、まずファーストラウンドで上位3組を決め、そこから豪快キャプテン、ちゃんぴおんず、真空ジェシカが最終決戦へ進む二段階制である。豪快キャプテンはファーストラウンドで858点だった。",
+        "6対3という最終票は審査員の最終選好を示すが、ファーストラウンドの順位や点数そのものと同義ではない。優勝後の出演・配信・興行への効果や、史上最多の応募数が次回以降も続くかは、この放送結果からは確定しない。"
+      ],
+      "comment": "M-1の結果を読む際には、1万2663組という入口の規模と、二段階の決勝方式を分ける必要がある。史上最多の応募から選ばれた10組がまずファーストラウンドを戦い、そこで上位3組だけが再び9人の審査員による最終投票へ進む。豪快キャプテンは858点で最終3組に残り、決戦では6票を獲得した。つまり「優勝」は単純な総得点の最大値ではなく、最後の3組に対象を絞った投票で支持を得た結果である。この構造は、同じ決勝番組でもファーストラウンドの採点と最終票で評価軸が動き得ることを意味する。賞金1000万円と第22代王者という結果は、コンビの知名度、劇場や番組での出演機会を左右し得るが、その後の継続的な人気を票数だけから予測することはできない。次に見るべきなのは、優勝ネタの配信視聴、出演発表、ライブ動員など、放送外でブランドがどう定着するかである。",
+      "articleDetail": {
+        "conclusion": "豪快キャプテンは最終決戦で審査員9人中6票を得て、M-1グランプリ2026の第22代王者となった。",
+        "facts": [
+          "豪快キャプテンは賞金1000万円を獲得した。",
+          "大会には史上最多の1万2663組がエントリーし、決勝は10組で争われた。"
+        ],
+        "background": [
+          "最終決戦には、ファーストラウンド上位の豪快キャプテン、ちゃんぴおんず、真空ジェシカが進出した。"
+        ],
+        "explanation": [
+          "ファーストラウンドで3組を選んだ後、9人の審査員が最終投票で優勝者を決める。"
+        ],
+        "implications": [
+          "王者と決勝進出者は全国放送の露出を得て、番組出演や興行の機会が変化し得る。"
+        ],
+        "caveats": [
+          "最終票は3組に絞った投票の結果であり、ファーストラウンドの得点順位と同じ評価ではない。"
+        ],
+        "nextChecks": [
+          "優勝ネタの配信視聴、豪快キャプテンの出演発表、次大会の応募数が番組後の影響を測る材料となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Gokai Captain wins M-1's 22nd title with six of nine final-round votes",
+        "summary": [
+          "Gokai Captain became the 22nd M-1 Grand Prix champion on December 20, winning ¥10 million and six of nine votes in the final round. Shinku Jessica received the remaining three votes, deciding the title in the final ballot.",
+          "A record 12,663 acts entered M-1 Grand Prix 2026, and 10 competed in the final including the revival-round winner. The format first selected three top acts from the first round, then sent Gokai Captain, Champions, and Shinku Jessica to a separate final vote. Gokai Captain scored 858 points in the first round.",
+          "The 6-3 final vote shows the judges' preference among the last three acts, not an identical measure to first-round scores. The effect on bookings, streaming, ticket sales, and future entry counts remains unknown."
+        ],
+        "comment": "The record 12,663 entries and the two-stage format describe different parts of the result. Ten finalists first competed in the opening round, but only the top three moved to a new vote by nine judges. Gokai Captain's 858 first-round points earned a place in that final three, and six votes then secured the title. The win therefore is not simply the highest cumulative score; it is a final preference judgment after the field has been narrowed. The ¥10 million prize and 22nd-title status can alter recognition and access to television or live appearances, but the vote alone cannot forecast durable popularity. Post-broadcast video views, announced appearances, and live attendance will show whether the title translates into a lasting audience."
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-24T23:13:48Z",
+        "script": [
+          "2026年のM-1グランプリでは、豪快キャプテンが第22代王者になりました。最終決戦で審査員9人中6票を得て、賞金1000万円を獲得しています。確認できた主要な反応数はありませんでした。",
+          "M-1グランプリの決勝は、まずファーストラウンドで上位3組を選び、その後に審査員の最終投票で優勝者を決める二段階の方式です。今回、豪快キャプテン、ちゃんぴおんず、真空ジェシカの3組が最終決戦に進みました。",
+          "M-1グランプリの公式結果では、豪快キャプテンはファーストラウンドで858点の3位で、1位のちゃんぴおんずは867点でした。つまり最終の6対3は、最初の得点順位をそのままなぞったものではなく、3組に絞った後の審査員の選択で決まった結果です。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "豪快キャプテンと決勝進出者は、優勝後の配信視聴と出演発表が増える条件で、放送外の支持を測られます。",
+        "currentReaction": "確認できた主要な反応数はありませんでした。",
+        "assessment": "妥当",
+        "assessmentComment": "史上最多の応募規模から9人の最終投票で王者を決める国内の大規模な漫才大会であるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "お笑いナタリー掲載とM-1公式の応募規模を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-claude-5-6",
+      "title": "Claude Opus 5.6とSonnet 5.6、同価格で提供　コード評価は57.6％と52.1％",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "sourceName": "Anthropic",
+      "publishedAt": "2026-12-21T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 5,
+      "summary": [
+        "Anthropicは12月21日、Claude Opus 5.6とClaude Sonnet 5.6を発表した。Opusは複雑なコーディング、分析、設計向け、Sonnetは大量の日常業務向けという位置付けで、いずれも前世代と同じトークン単価で提供する。Claudeアプリでは両方が有料プランの全surfaceで利用でき、Freeプランの既定はSonnet 5.6になる。",
+        "API価格は入力100万トークン当たりOpus 5.6が4ドル、Sonnet 5.6が2ドル、出力100万トークン当たり各20ドル、10ドルである。FrontierCode 2.0 Mainの最高effort設定ではOpus 5.6が57.6％、Sonnet 5.6が52.1％で、Opus 5.5の47.3％、Sonnet 5.5の42.2％、GPT-6.3 Astraの44.1％を上回った。AA Intelligence Index v5.1はOpusが65、Sonnetが59で、比較対象のOpus 5.5は55、Sonnet 5.5は52、GPT-6.3 Astraは61だった。",
+        "両モデルはClaude Platform、AWS、Google Cloud、Microsoft Foundryで提供される。常時thinkingを使う一方、生物、サイバーセキュリティ、暗号では分類器が要求を旧モデルに切り替えることがあり、OpusだけはLLM事前学習研究にも分類器を適用する。公表値はAnthropicのベンチマークであり、実運用全般の優位性や利用者ごとの実コスト、地域・契約別の提供差は未公表または個別条件に依存する。"
+      ],
+      "comment": "今回の差分は、能力だけでなく、二つの価格帯と提供面を固定したままモデル選択を変えた点にある。Opus 5.6は入力4ドル・出力20ドル、Sonnet 5.6は入力2ドル・出力10ドルという100万トークン単価を前世代から据え置き、FreeプランにはSonnetを既定で入れた。FrontierCode 2.0 Mainでは最高effort時にOpus 57.6％、Sonnet 52.1％で、各前世代の47.3％、42.2％を上回るとAnthropicは示す。ただし、これは同社が掲載したベンチマークであり、個別のリポジトリ、ツール接続、プロンプト、努力設定に同じ順位が再現される保証ではない。特にSonnetはClaude Codeのデフォルトeffortでより多くのツールを文脈に取り込み、同社によると約10％高いタスク費用になり得る。加えて高リスク領域では新モデルが旧モデルへリダイレクトされるため、モデル名だけで能力・可用性を判断できない。導入側は、FrontierCodeとAA Intelligence Indexの値、入出力トークン単価、実際に必要な安全分類と提供面を一つの選択条件として扱うべきだ。",
+      "articleDetail": {
+        "conclusion": "AnthropicはOpus 5.6とSonnet 5.6を前世代と同価格で提供し、Freeプランの既定をSonnet 5.6へ変更した。",
+        "facts": [
+          "Opus 5.6は入力100万トークン4ドル・出力20ドル、Sonnet 5.6は入力2ドル・出力10ドルである。",
+          "FrontierCode 2.0 MainではOpus 57.6％、Sonnet 52.1％、GPT-6.3 Astra 44.1％と公表された。"
+        ],
+        "background": [
+          "両モデルはOpus 5.5とSonnet 5.5の後継で、通常の用途を複雑作業向けと高頻度の日常業務向けに分けている。"
+        ],
+        "explanation": [
+          "常時thinkingを使い、APIはpreserved thinkingとsummarized thinkingをサポートするが、危険性の高い要求は分類器が旧モデルへ切り替える。"
+        ],
+        "implications": [
+          "Free利用者はSonnet 5.6を既定で使い、開発者は価格据置の二つのモデルをClaude Platformと主要クラウドで選択できる。"
+        ],
+        "caveats": [
+          "ベンチマーク値とタスク費用はAnthropicの公表値であり、全ての実運用での性能・費用優位や地域・契約別の差は未公表または個別条件に依存する。"
+        ],
+        "nextChecks": [
+          "利用者の実タスクにおけるeffort別の品質・トークン消費、高リスク分類器の誤判定率、各プラットフォームの提供条件が次の確認点となる。"
+        ]
+      },
+      "englishVersion": {
+        "title": "Claude Opus 5.6 and Sonnet 5.6 launch at unchanged prices, with 57.6% and 52.1% coding scores",
+        "summary": [
+          "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 on December 21. Opus is positioned for complex coding, analysis, and design, while Sonnet targets high-volume everyday work; both retain their predecessors' per-token prices. Both are available across paid Claude app surfaces, while Sonnet 5.6 becomes the default for Free users.",
+          "API pricing is $4 per million input tokens and $20 per million output tokens for Opus 5.6, versus $2 and $10 for Sonnet 5.6. On FrontierCode 2.0 Main at Xhigh effort, Anthropic reports 57.6% for Opus and 52.1% for Sonnet, compared with 47.3% for Opus 5.5, 42.2% for Sonnet 5.5, and 44.1% for GPT-6.3 Astra. On AA Intelligence Index v5.1, the scores are 65 and 59, versus 55, 52, and 61 respectively.",
+          "Both models are available through the Claude Platform, AWS, Google Cloud, and Microsoft Foundry. They use always-on thinking, but classifiers can route biology, cybersecurity, and cryptography requests to older models; Opus alone also applies a classifier to LLM pretraining research. The benchmarks are Anthropic-reported, while broad production superiority, user-specific costs, and regional or contract availability are undisclosed or depend on individual conditions."
+        ],
+        "comment": "The release changes model selection across two fixed price tiers rather than capability alone. Opus 5.6 retains $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 retains $2 and $10, while becoming the Free default. Anthropic reports Xhigh FrontierCode 2.0 Main scores of 57.6% and 52.1%, above 47.3% and 42.2% for their predecessors. Those are vendor-published benchmark results, however, not proof of the same ranking for a particular repository, tool stack, prompt, or effort setting. Anthropic also says Sonnet can cost around 10% more per task at Claude Code's default effort because it brings more tools into context. Finally, sensitive requests may be routed to older models, so the model name does not by itself determine capability or availability. Evaluation should combine the benchmark values, input/output-token pricing, needed safeguards, and the actual product surface."
+      },
+      "narration": {
+        "sourceCheckedAt": "2026-12-24T23:13:48Z",
+        "script": [
+          "Anthropicは、Claude Opus 5.6とClaude Sonnet 5.6を前世代と同じトークン単価で提供しました。Hacker Newsでは、確認時点で836ポイント、949コメントです。Freeプランの既定はClaude Sonnet 5.6になります。",
+          "APIでは、Opusが入力100万トークン4ドル、出力20ドル、Sonnetが入力2ドル、出力10ドルです。自社公表のFrontierCode 2.0 Mainでは、最高effort設定でOpusが57.6％、Sonnetが52.1％でしたが、この数値だけで全ての実務での優劣は決まりません。",
+          "Anthropicは、Opus 5.6の一般提供を安全対策の強化まで延期したと説明しています。生物、サイバーセキュリティ、暗号、一部のAI研究では分類器が要求を旧モデルへ振り分けることがあり、利用者が選んだ新モデルのまま処理されない場合があります。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Claude利用者とAPI開発者は、12月21日からFreeの既定Sonnet 5.6と高リスク要求の旧モデルへの切替条件を踏まえて選択します。",
+        "currentReaction": "Hacker Newsでは、確認時点で836ポイント、949コメントです。",
+        "assessment": "妥当",
+        "assessmentComment": "二つの価格帯、Free既定、主要クラウドでの提供、ベンチマークと安全分類器が同時に変わるためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Anthropicの発表ページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-shellvetica",
+      "title": "フォントの字形整形だけでUnix風コマンドを実行するShellvetica",
+      "sourceUrl": "https://www.tech-pulse.online/article/shellvetica-the-unix-like-operating-system-that-lives-inside-a-font-file",
+      "sourceName": "TechPulse",
+      "publishedAt": "2026-12-23T20:49:36.643888+00:00",
+      "collectedAt": "2026-12-24T22:18:10.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "開発者eieioが、TrueTypeの字形整形を計算に使うUnix風OS『Shellvetica』を公開した。JavaScriptや仮想マシンではなく、配布物そのものがフォントファイルであり、テキストエディタでそのフォントを選ぶとコマンド入力と結果表示が同じ描画経路で進む。",
+        "公式ページではcut、grep、edを含む基本的なデータ処理・編集機能と、Unix式のファイルおよびディレクトリ権限を掲げる。利用者は『$ 』の後にコマンドを打ち、Enterの代替として空白とバックスラッシュを入力する。これはフォントの整形処理がEnterキーを直接扱えないという実装上の制約による。",
+        "デモはAppleのPagesで示され、近年の一部ブラウザでも実行可能とされる一方、長いセッションは20行を超えるとエディタのメモリー制限に達する場合がある。SafariやWindowsを含む非Unixホストでの対応状況は一様ではなく、機能ごとの動作保証も公表されていない。"
+      ],
+      "comment": "Shellveticaは、フォントが本来持つ字形整形の規則を、入力文字列を処理結果へ置き換える計算経路として用いる実装である。通常のシェルのような外部プロセスを起動するものではなく、フォントファイルを選んだアプリケーションの描画処理の中で表示が変化する。公式ページが挙げるcut、grep、edは、この制約下で基本的なテキスト処理を試せる範囲を示す。Enterの代わりに空白とバックスラッシュを必要とすること、20行を超える長いセッションでメモリー不足になり得ることは、一般的な端末環境と同じ操作性・容量を前提にできない理由でもある。",
+      "articleDetail": {
+        "conclusion": "Shellveticaは、TrueTypeの字形整形を計算に使い、フォントファイルだけでUnix風のコマンド操作を成立させた。",
+        "facts": [
+          "Shellveticaはフォントファイルとして配布され、ページ側にJavaScriptを使わない。",
+          "cut、grep、edとUnix式のファイル・ディレクトリ権限が機能として示されている。",
+          "コマンド実行にはEnterではなく空白とバックスラッシュを用いる。"
+        ],
+        "background": [
+          "TrueType shapingは、入力文字に応じて字形を選択・配置するためのフォント側の処理である。"
+        ],
+        "explanation": [
+          "入力を字形整形の規則に通して結果を描画するため、シェル機能は通常の外部ランタイムではなくフォントの処理として動く。"
+        ],
+        "implications": [
+          "対応アプリの利用者はフォントを選択するだけで試せるが、アプリが実装する整形機能とバッファ制限が利用可能範囲を決める。"
+        ],
+        "caveats": [
+          "長いセッションは20行超でメモリー不足になる場合があり、Safariや非Unixホストでは一部機能が動かない可能性がある。"
+        ],
+        "nextChecks": [
+          "作者が対応アプリ、OS別の機能差、報告済み不具合への対応を明示した時点で、実用できる範囲を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "対応テキストエディタとブラウザの利用者は、字形整形の実装と20行超のメモリー制限によって、試せるコマンド操作の範囲が変わります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "フォントファイルだけを配布物にし、字形整形でUnix風のデータ処理を行う具体的な実装と操作上の制約が確認できるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-24T22:18:10.000Z",
+        "httpStatus": 200,
+        "note": "掲載記事と作者の公式ページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-clint-eastwood",
+      "title": "俳優・監督クリント・イーストウッドが96歳で死去",
+      "sourceUrl": "https://www.radiotimes.com/movies/clint-eastwood-death-newsupdate/",
+      "sourceName": "Radio Times",
+      "publishedAt": "2026-12-23T10:15:21+00:00",
+      "collectedAt": "2026-12-24T22:18:10.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "エンタメ"
+      ],
+      "frame": "general",
+      "channels": [
+        "social-other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "俳優・監督のクリント・イーストウッドが12月22日、カリフォルニア州カーメルの牧場で96歳で死去した。遺族代理人が発表した。主演と監督の双方で60年以上にわたる活動を続け、西部劇、刑事映画、スポーツ映画などを手がけた。",
+        "1959年にテレビ西部劇『Rawhide』のローディ・イェーツ役で217話に出演し、その後『荒野の用心棒』三部作の「名無しの男」と『ダーティハリー』で広く知られるようになった。監督としては1971年の『恐怖のメロディ』から、ジャンルをまたぐ作品を制作した。",
+        "映画以外ではカーメル・バイ・ザ・シー市長を1986年から2年間務めた。記事は死去の発表と主な経歴を伝えるが、葬儀日程や追悼行事は明らかにしていない。今後の上映企画や遺族側の発表は別途確認が必要である。"
+      ],
+      "comment": "イーストウッドの経歴は、俳優としての代表作と監督としての仕事が長期に並行した点で整理できる。『Rawhide』の217話出演を経て、イタリア西部劇の三部作と『ダーティハリー』が主演者としての像を定着させた。その後は『恐怖のメロディ』を起点に監督作を重ね、作品の対象ジャンルも西部劇に限られなかった。カーメル・バイ・ザ・シー市長を1986年から2年間務めた経歴も、映画産業だけに閉じない活動の一部である。遺族代理人による発表時点で、葬儀や公式追悼の予定は記事に含まれていない。",
+      "articleDetail": {
+        "conclusion": "クリント・イーストウッドは、俳優・監督として60年以上活動した後、96歳で死去した。",
+        "facts": [
+          "12月22日にカーメルの牧場で死去した。",
+          "『Rawhide』には217話出演した。"
+        ],
+        "background": [
+          "『荒野の用心棒』三部作と『ダーティハリー』で主演として知られた。"
+        ],
+        "explanation": [
+          "俳優として築いた活動基盤の後、1971年から監督としても複数ジャンルの作品を制作した。"
+        ],
+        "implications": [
+          "出演作・監督作の権利者と上映側は、追悼に伴う作品の扱いを個別に決めることになる。"
+        ],
+        "caveats": [
+          "記事は死去を伝えるが、葬儀と公式追悼の詳細は記載していない。"
+        ],
+        "nextChecks": [
+          "遺族または関係機関が葬儀・追悼行事、作品上映について発表するかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "映画館、配信事業者、作品の権利者は、遺族や関係機関が追悼行事と上映予定を公表する時点で対応を決めます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "主演と監督の両面で長期の映画活動を続けた人物の死去であり、死去日と経歴の素材が確認できるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-24T22:18:10.000Z",
+        "httpStatus": 200,
+        "note": "Radio Times掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-starship-double-catch",
+      "title": "Starship第16回試験で両段を発射塔アームが回収",
+      "sourceUrl": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-scores-its-first-double-catch-of-starship",
+      "sourceName": "Nikkei Asia",
+      "publishedAt": "2026-12-23T05:14:56.000+09:00",
+      "collectedAt": "2026-12-24T22:18:10.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "social-other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "SpaceXはStarship第16回試験飛行で、第1段ブースターと上段宇宙船の双方を発射塔の機械アームで回収した。宇宙船は地球を14周してStarbaseへ帰還し、軌道打上げシステムの主要部を同じ飛行で全て回収した初の事例となった。",
+        "機体を海上へ落とすのではなく、帰還時に塔の可動アームが空中の機体を保持する方式である。第15回飛行では宇宙船だけを回収でき、ブースターはメキシコ湾で破損したため、今回は両段の誘導と捕捉を同時に成立させた。両飛行では最新型Starlink衛星も軌道へ運んだ。",
+        "NASAは有人月探査の軌道上ドッキング練習にStarshipを見込んでいるが、今回の成功は再利用を実証した一回の試験である。次の飛行はフロリダ発になる可能性が報じられたものの、回収した両機をいつ再飛行させるか、整備後の性能がどうなるかはまだ示されていない。"
+      ],
+      "comment": "両段回収は、ブースターだけでなく軌道を回った上段も発射塔まで戻し、可動アームで保持する工程がそろったことを意味する。第15回では上段を回収できた一方、ブースターがメキシコ湾で破損したため、今回の第16回で初めて主要部を全て回収した。回収は即時の再使用を意味しないが、SpaceXが打上げ頻度を上げ費用を下げるために置く前提に直結する。NASAが月探査でStarshipを使う計画では、次回以降に回収機体が再飛行できるか、フロリダからの運用へ移れるかが別の確認事項となる。",
+      "articleDetail": {
+        "conclusion": "Starship第16回試験は、ブースターと上段の両方を発射塔アームで回収した初の飛行となった。",
+        "facts": [
+          "宇宙船は地球を14周後にStarbaseへ戻った。",
+          "第16回試験で、軌道打上げシステムの主要部を同じ飛行で回収した。"
+        ],
+        "background": [
+          "第15回は上段を回収したが、ブースターはメキシコ湾で破損した。"
+        ],
+        "explanation": [
+          "帰還機を発射塔へ誘導し、可動アームが空中で保持することで主要部を回収する。"
+        ],
+        "implications": [
+          "SpaceXとNASAの計画では、再飛行可能な回収機体が打上げ頻度と月探査の準備条件に関わる。"
+        ],
+        "caveats": [
+          "今回の回収成功だけでは、整備後の再使用回数や次回の性能は確認できない。"
+        ],
+        "nextChecks": [
+          "SpaceXが回収したブースターと宇宙船をいつ再飛行させるか、次回の打上げ地点をどう定めるかが確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "SpaceXとNASAの月探査計画は、回収した両段を再飛行できる時期によって、打上げ回数と準備日程の前提が変わります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "軌道打上げシステムの主要部を同一飛行で回収し、第15回の未達部分を補った具体的な進展だからです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-24T22:18:10.000Z",
+        "httpStatus": 200,
+        "note": "Nikkei Asia掲載記事とSpaceXの飛行ページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-us-christmas-storm",
+      "title": "クリスマス週の米国嵐、航空網と東海岸の洪水警戒に波及",
+      "sourceUrl": "https://www.foxweather.com/weather-news/deadly-christmas-week-storm-targets-35-states-snow-severe-storms-tornado-flooding.amp",
+      "sourceName": "FOX Weather",
+      "publishedAt": "2026-12-23T06:15:51-05:00",
+      "collectedAt": "2026-12-24T22:18:10.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "国内・国際",
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "social-other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "米国のクリスマス週の嵐が航空網と東海岸の洪水警戒に広がった。水曜日には約500便が欠航し、1万1000便超が遅延した。全米では約25万戸が停電し、記事は東海岸で1億人超が鉄砲水の脅威にさらされると伝えた。",
+        "雪、雷雨、大雨を伴う低気圧が、休暇期の移動と送電に重なった。北東部のフィラデルフィア、ニューヨーク、ボストンを含む地域では4500万人超に4段階中レベル2の鉄砲水リスクが出され、ニューハンプシャーとメインの一部では雨と融雪を理由にレベル3となった。",
+        "欠航・遅延、停電、警報の件数は記事公開時点の集計であり、同じ嵐でも地域ごとの影響は降雨、積雪、融雪で異なる。死者を含む被害の最終数、復旧の時期、警報区域の変更は、この時点では確定していない。"
+      ],
+      "comment": "今回の交通障害は、雪だけでなく雷雨と大雨を伴う低気圧が休暇期の航空網に重なったことで生じた。約500便の欠航と1万1000便超の遅延は、空港の運航可否だけでなく、前便の到着遅れが後続便へ連鎖する状況を含む集計である。東海岸では大雨に加えて融雪が河川・都市部の排水条件を悪化させ、4500万人超にレベル2、ニューハンプシャーとメインの一部にレベル3の鉄砲水リスクが示された。約25万戸の停電も含め、影響は気象の進行と復旧状況で変動する。",
+      "articleDetail": {
+        "conclusion": "クリスマス週の米国の嵐は、航空便の大量遅延・欠航と東海岸の鉄砲水警戒を同時に生んだ。",
+        "facts": [
+          "水曜日に約500便が欠航し、1万1000便超が遅延した。",
+          "全米で約25万戸が停電し、東海岸では1億人超が鉄砲水の脅威にあった。"
+        ],
+        "background": [
+          "北東部の主要都市を含む4500万人超に、4段階中レベル2の鉄砲水リスクが出された。"
+        ],
+        "explanation": [
+          "大雨と融雪が重なることで、積雪地域でも河川や都市部の排水が追いつかず、鉄砲水リスクが上がる。"
+        ],
+        "implications": [
+          "航空利用者と警報区域の住民は、便の運航状況と地域の洪水・停電情報に応じて移動を調整する。"
+        ],
+        "caveats": [
+          "欠航、遅延、停電、被害人数は公開時点の集計で、嵐の進行により更新される。"
+        ],
+        "nextChecks": [
+          "航空各社の復旧状況、警報区域の解除、州・自治体が確定する死傷者と停電戸数が次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "休暇期の航空利用者と東海岸の住民は、欠航・遅延と洪水警報が解除または更新される時点で移動と避難の判断を変えます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "航空の約500便欠航と1万1000便超の遅延、広域の洪水・停電リスクが同時に記録された災害だからです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-24T22:18:10.000Z",
+        "httpStatus": 200,
+        "note": "FOX Weather掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-zelda-film-trailer",
+      "title": "実写版『ゼルダの伝説』、初トレーラーと追加キャストを公開",
+      "sourceUrl": "https://game.watch.impress.co.jp/docs/news/2167115.html",
+      "sourceName": "GAME Watch",
+      "publishedAt": "2026-12-22T23:11:00+09:00",
+      "collectedAt": "2026-12-24T22:18:10.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "エンタメ"
+      ],
+      "frame": "general",
+      "channels": [
+        "social-other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "任天堂は12月22日、実写映画『ゼルダの伝説』の初トレーラーを公開し、追加キャスト4人を発表した。日本の劇場公開は2027年4月29日の予定で、1986年から続くアクションアドベンチャーゲームシリーズを映画化する。",
+        "新たにガノンドロフ役へウリ・ラトゥケフ、インパ役へディチェン・ラックマン、タリン役へサイモン・ヘルバーグ、ルル役へサム・ニールが決まった。ゼルダ役はボー・ブラガソン、リンク役はベンジャミン・エインズワースで、宮本茂とAvi Aradが共同プロデューサーを務める。",
+        "配給はSony Pictures Entertainment Inc.で、日本・米国を含む国と地域では2027年4月28日から30日にかけて公開開始を予定し、一部地域は5月となる。予告編と配役以外の全編の物語、上映時間、地域別の上映館は発表時点で明らかにされていない。"
+      ],
+      "comment": "今回の発表は、実写版の存在と公開予定日だけでなく、物語の主要人物に当たる追加キャストを結び付けたものだ。ガノンドロフ、インパ、タリン、ルルの配役が公表され、すでに発表済みのゼルダ役ボー・ブラガソンとリンク役ベンジャミン・エインズワースを含む出演者の輪郭が広がった。任天堂は宮本茂とAvi Aradの共同プロデュース、Sony Pictures Entertainment Inc.の配給を示す。公開開始日は地域により2027年4月28日から30日、一部は5月で、日本は4月29日である。",
+      "articleDetail": {
+        "conclusion": "実写映画『ゼルダの伝説』は初トレーラーと追加キャストを公開し、日本で2027年4月29日の劇場公開を予定する。",
+        "facts": [
+          "ガノンドロフなど4役の追加キャストが発表された。",
+          "日本の劇場公開予定日は2027年4月29日である。"
+        ],
+        "background": [
+          "原作は1986年から続くアクションアドベンチャーゲームシリーズである。"
+        ],
+        "explanation": [
+          "共同プロデューサーの任天堂とArad Productionsが作品を制作し、Sony Pictures Entertainment Inc.が地域別日程で配給する。"
+        ],
+        "implications": [
+          "映画館の観客とシリーズ利用者は、国・地域ごとに異なる公開開始日に合わせて鑑賞機会を確認する。"
+        ],
+        "caveats": [
+          "発表は予告編と配役を中心とし、全編の物語、上映時間、上映館は示していない。"
+        ],
+        "nextChecks": [
+          "配給側が地域別の上映館、チケット発売日、追加の作品情報を発表するかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "映画館の観客と『ゼルダの伝説』の利用者は、日本では2027年4月29日の公開日と、地域別の上映開始日により鑑賞計画を決めます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "予告編、4人の追加キャスト、地域別の公開開始日という作品の具体情報が同時に公表されたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-24T22:18:10.000Z",
+        "httpStatus": 200,
+        "note": "GAME Watch掲載記事と任天堂のニュースリリースを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-growth-strategy",
+      "title": "政府の成長戦略、17分野に5年で官民160兆円を見込む",
+      "sourceUrl": "https://www.sankei.com/article/20261224-K36O37X7AZJSXIVYH7WYH6ZX2E/",
+      "sourceName": "産経ニュース",
+      "publishedAt": "2026-12-24T20:38:08+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "政府は12月24日、AI、半導体、量子などを含む戦略17分野の政策・投資事業計画を盛り込んだ「日本成長戦略実行計画」を取りまとめた。2027年度からおおむね5年間を集中投資期間と位置付け、25日に閣議決定する方針を示した。",
+        "計画が見込む投資は官民合計で約160兆円で、このうち政府支出は約38兆円である。差額は民間投資を想定する規模となる。日本成長戦略会議と経済財政諮問会議の合同会議でまとめ、戦略分野ごとに政策と投資事業計画を置く構成としている。",
+        "AI、半導体、量子に関わる事業者や投資企業にとっては、計画自体の公表だけで支援内容が確定するわけではない。政府は通常国会に関連法案を提出する方針で、分野別の配分額、民間投資の実現条件、法案の成立時期はこの時点では明らかになっていない。"
+      ],
+      "comment": "今回の数字は、政府が直接支出する約38兆円と、企業などの資金を含めた官民約160兆円を分けて読む必要がある。計画は2027年度から約5年間に集中投資する枠組みで、AI、半導体、量子を含む17分野に政策と投資事業計画を置く。したがって、個々の企業や研究機関が利用できる制度、分野別の予算額、民間側に期待される投資額は、総額からは直ちに決まらない。12月24日の合同会議で取りまとめられ、政府は25日の閣議決定と通常国会への関連法案提出を予定している段階である。",
+      "articleDetail": {
+        "conclusion": "政府は戦略17分野を対象に、2027年度から約5年間で官民約160兆円の投資を見込む成長戦略実行計画をまとめた。",
+        "facts": [
+          "日本成長戦略会議と経済財政諮問会議の合同会議が12月24日に計画を取りまとめた。",
+          "計画はAI、半導体、量子などを含む戦略17分野を対象とする。",
+          "集中投資期間の官民投資額は約160兆円、政府支出は約38兆円とされる。"
+        ],
+        "background": [
+          "政府は2027年度から約5年間を集中投資期間と位置付けている。"
+        ],
+        "explanation": [
+          "分野別の政策と投資事業計画を束ね、政府支出と民間投資を合わせて実行規模を設計する。"
+        ],
+        "implications": [
+          "対象分野の事業者は、関連法案と分野別事業計画が具体化した場合に支援制度や投資環境の変更を受ける。"
+        ],
+        "caveats": [
+          "約160兆円には民間投資の見込みを含み、分野別配分や実現条件は記事時点で示されていない。"
+        ],
+        "nextChecks": [
+          "25日の閣議決定後に示される計画内容、通常国会へ提出する関連法案、分野別の配分額が確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "AI、半導体、量子の事業者と投資企業は、通常国会の関連法案と分野別事業計画が具体化する時点で、資金配分と制度の前提を確認する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "官民約160兆円と政府支出約38兆円という規模が示され、対象が戦略17分野に及ぶ一方、個別の配分は未公表であるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "産経ニュース掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-congo-floods",
+      "title": "キンシャサ洪水、死者115人と保健省報告　5,600超世帯に被害",
+      "sourceUrl": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+      "sourceName": "Reuters",
+      "publishedAt": "2026-12-24T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "コンゴ民主共和国の首都キンシャサで、豪雨による今週の洪水で115人が死亡した。保健省が作成しReutersが確認した報告書によると、死者のうち81人は水曜と木曜に発生し、月曜と火曜にも34人が死亡した。",
+        "被害は人的被害にとどまらず、5,600超の世帯が影響を受け、12人が行方不明となった。少なくとも10の保健施設が損傷し、井戸や便所などの衛生インフラも被災した。死亡は溺死、感電、建物の壁の崩壊などで起きたと、同市の行政当局者は説明している。",
+        "報告書は医療施設の緊急復旧、道路の復旧、避難した家族への緊急シェルターを含む対応を求めた。行方不明者の安否や死者数の最終値、保健・衛生インフラの復旧時期は記事時点で明らかではなく、被災地域での支援の到達状況も示されていない。"
+      ],
+      "comment": "キンシャサでは、洪水の被害を死者数だけでなく、医療と衛生の機能低下としても捉える必要がある。保健省の報告書は115人の死亡、12人の行方不明、5,600超世帯の被災に加え、少なくとも10の保健施設と井戸・便所への被害を記録した。激しい雨による浸水は、溺死だけでなく感電や建物の壁の崩壊にもつながったとされる。報告書が求める医療施設、道路、避難先の緊急復旧は、被災者への医療、水、衛生サービスを回復させるための対応として位置付けられている。",
+      "articleDetail": {
+        "conclusion": "キンシャサの豪雨による洪水で115人が死亡し、住宅、保健施設、衛生インフラに被害が出た。",
+        "facts": [
+          "保健省の報告書は今週の死者を115人とした。",
+          "水曜と木曜の死者は81人、月曜と火曜の死者は34人だった。",
+          "5,600超世帯が影響を受け、12人が行方不明とされた。"
+        ],
+        "background": [
+          "キンシャサは人口1,500万人超の大都市で、急速な都市化と排水条件が激しい雨の際の浸水リスクに関わると報じられている。"
+        ],
+        "explanation": [
+          "豪雨による浸水が、溺死、感電、建物の壁の崩壊を通じて人的被害を生み、保健・衛生設備にも損傷を与えた。"
+        ],
+        "implications": [
+          "被災世帯と保健施設の利用者は、施設、道路、水・衛生設備の復旧が遅れる場合に、避難と医療提供の制約を受ける。"
+        ],
+        "caveats": [
+          "死者数は保健省報告書に基づく時点の集計であり、行方不明者12人の安否と最終被害は確定していない。"
+        ],
+        "nextChecks": [
+          "保健省と市当局による死者・行方不明者の更新、損傷した保健施設の再開、道路と衛生設備の復旧状況が次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "キンシャサの被災世帯、保健施設の利用者、行政当局は、行方不明者の安否と医療・衛生インフラの緊急復旧が進むまで、避難とサービス提供の判断を迫られます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "115人の死亡に加え、5,600超世帯、保健施設、衛生インフラに被害が及んでいるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Reuters掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-migrant-location-data",
+      "title": "米連邦地裁、ICEの収容者所在地非表示方針を一時停止",
+      "sourceUrl": "https://www.reuters.com/legal/government/us-judge-blocks-trump-policy-that-removed-migrant-detainees-location-data-2026-12-24/",
+      "sourceName": "Reuters",
+      "publishedAt": "2026-12-25T05:24:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "米マサチューセッツ州ボストンの連邦地裁判事アリソン・バロウズは12月24日、移民収容者の所在地を公開の収容者検索データベースから削除するトランプ政権の方針を一時的に差し止めた。判事は、方針が収容者と弁護士・家族との連絡を難しくしたと判断した。",
+        "米移民・関税執行局（ICE）は9月、最終退去命令を受けた収容者をオンラインの収容者検索システムから外し始めた。非市民向けに法律サービスを提供する非営利団体が提訴し、裁判所は原告が勝訴する可能性が高いとした。検索システムは、収容者の所在を弁護士や親族が特定するために使われている。",
+        "これは方針の合法性を最終判断した判決ではなく、訴訟中の仮の措置である。差し止め後にICEが対象者の情報をいつ、どの範囲で検索システムへ戻すか、政府が方針の目的をどう説明するか、本案で裁判所がどの結論を出すかは記事時点で確定していない。"
+      ],
+      "comment": "争点は、収容の適法性そのものではなく、収容場所を公開の検索システムで追跡できる状態を維持するかにある。ICEは9月から、最終退去命令の対象となった収容者をオンライン検索から除外していた。これに対し、法律支援団体は、弁護士と家族が本人の所在地を特定しにくくなり、退去命令への異議申立てなどの手続に支障が出ると主張した。連邦地裁は原告が勝訴する可能性が高いとして方針を一時停止したため、訴訟が続く間は、対象収容者の情報を公開検索から外す運用が止まる。",
+      "articleDetail": {
+        "conclusion": "連邦地裁は、ICEが最終退去命令の対象収容者の所在地を公開検索から除外する方針を、訴訟中は停止するよう命じた。",
+        "facts": [
+          "アリソン・バロウズ判事が12月24日に方針を一時差し止めた。",
+          "ICEは9月から最終退去命令の対象収容者をオンライン検索システムから外し始めた。",
+          "法律サービスを提供する非営利団体が方針を争って提訴した。"
+        ],
+        "background": [
+          "ICEの公開収容者検索システムは、弁護士や家族が収容中の人の所在地を調べる手段として利用されている。"
+        ],
+        "explanation": [
+          "検索結果から所在地を除外すると、収容者を探す側は検索システムを通じて場所を特定できず、弁護士や家族との接続が難しくなる。"
+        ],
+        "implications": [
+          "最終退去命令を受けた収容者、家族、法律支援団体は、仮差し止めが有効な間、所在地を公開検索で確認する前提が回復する。"
+        ],
+        "caveats": [
+          "命令は仮の差し止めであり、方針の合法性やICEの最終的な情報公開範囲を確定したものではない。"
+        ],
+        "nextChecks": [
+          "ICEによる検索情報の復元範囲、政府の方針目的の説明、訴訟の本案判断が制度の扱いを更新する材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "最終退去命令を受けた収容者の家族と法律支援団体は、ICEが検索データを復元する範囲と本案判決が示されるまで、所在地確認の手段をこの仮差し止めに依存します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "公開検索での所在地情報が弁護士と家族の連絡に関わり、裁判所がその削除方針を一時停止したためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Reuters掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-high-school-ekiden",
+      "title": "高校駅伝、女子長野東が大会新の3連覇　男子埼玉栄は3秒差を制す",
+      "sourceUrl": "https://sp.m.jiji.com/article/show/3936235",
+      "sourceName": "時事通信ニュース",
+      "publishedAt": "2026-12-20T16:06:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "全国高校駅伝は12月20日、京都・たけびしスタジアム京都を発着点とするコースで行われた。女子第38回は長野東が1時間5分57秒の大会新記録で3年連続4度目の優勝を果たし、男子第77回は埼玉栄が2時間1分27秒で39年ぶり2度目の優勝となった。",
+        "女子は5区間21.0975キロ、男子は7区間42.195キロのリレーで争われる。長野東の記録は30年ぶりの大会記録更新で、3連覇は1995～97年の埼玉栄以来、女子大会で史上2校目である。男子は2位の佐久長聖が3秒差まで迫り、3位は洛南だった。",
+        "長野東は1区から首位を譲らず、2区では1年生の原が日本選手区間最高タイの走りを見せた。女子2位は大阪薫英女学院、3位は神村学園である。記事は次の競技日程や各校の次年度の選手構成を扱っておらず、今回の結果はこの大会の順位と記録を示すものである。"
+      ],
+      "comment": "全国高校駅伝は、男子がフルマラソンと同じ42.195キロを7区間、女子が21.0975キロを5区間でつなぐ団体競技である。男子の埼玉栄は2時間1分27秒で優勝し、佐久長聖との差は3秒だった。一方、女子の長野東は1時間5分57秒で、30年ぶりに大会記録を更新した。長野東は1区から首位を維持し、3連覇は女子大会で1995～97年の埼玉栄に続く2校目となった。結果は総合タイムだけでなく、区間で築いた差を後続走者が維持するリレーの展開を反映している。",
+      "articleDetail": {
+        "conclusion": "女子は長野東が大会新記録で3連覇し、男子は埼玉栄が3秒差の接戦を制して39年ぶりに優勝した。",
+        "facts": [
+          "男子は埼玉栄が2時間1分27秒で39年ぶり2度目の優勝を果たした。",
+          "男子2位の佐久長聖は3秒差で、3位は洛南だった。",
+          "女子は長野東が1時間5分57秒で3年連続4度目の優勝を果たした。"
+        ],
+        "background": [
+          "男子第77回は7区間42.195キロ、女子第38回は5区間21.0975キロで実施された。"
+        ],
+        "explanation": [
+          "駅伝は各区間の走者がたすきをつなぎ、全区間の累積タイムで順位を競う。長野東は1区から先頭を維持した。"
+        ],
+        "implications": [
+          "長野東は女子大会で史上2校目の3連覇校となり、埼玉栄は39年ぶりの男子優勝校として今回の大会記録に残る。"
+        ],
+        "caveats": [
+          "記事は今回の大会結果を報じたもので、次年度の選手構成や次大会の順位を示すものではない。"
+        ],
+        "nextChecks": [
+          "次年度の全国高校駅伝での出場校、区間配置、長野東と埼玉栄が今回の結果を維持できるかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "長野東と埼玉栄の選手・学校関係者は、次年度の全国高校駅伝で今回の大会記録、女子3連覇、男子39年ぶり優勝を更新または維持できるかという条件で注目されます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "女子の大会記録更新と史上2校目の3連覇、男子の3秒差と39年ぶりの優勝が同じ大会で記録されたためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "時事通信ニュース掲載記事を確認"
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-25T00:00:00.000Z",
+        "reason": "週次版の対象期間開始前の記事だが、同週の主要な競技結果として選定された。",
+        "currentNewsValue": "女子の大会新記録を伴う3連覇と、男子の39年ぶり優勝という大会結果を同時に確認できる。"
+      }
+    },
+    {
+      "id": "2026-12-25-asuka-tang-mirror",
+      "title": "甘樫丘の墓で唐製とみられる銅鏡　完形出土は国内初",
+      "sourceUrl": "https://www.nikkei.com/article/DGXZQOUF227AR0S6A221C2000000/",
+      "sourceName": "日本経済新聞",
+      "publishedAt": "2026-12-22T17:43:24+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "奈良県明日香村の甘樫丘遺跡群で確認された平安時代前期の墓から、唐時代の中国で作られたとみられる銅鏡「雲龍文八花鏡」が完全な形で見つかった。明日香村教育委員会が12月22日に発表し、完全形での国内出土は初めてとしている。",
+        "鏡は直径19.2センチで、中央には飛翔する竜、周囲には雲が配され、外形は8つの花弁を円状に並べた形である。8世紀ごろに唐で製作されて日本へ伝わり、身分の高い人物の墓へ副葬されたとみられる。同じ墓からは銀製かんざしと、鏡を入れた漆箱の一部とみられる遺物も出た。",
+        "文様が一致する同型鏡は中国でも約2枚しか確認されておらず、その由来ははっきりしていない。鏡と副葬品は高位者の埋葬を示す可能性があるが、被葬者の特定や伝来経路を確定するものではない。村教委は保存・活用を進める方針で、今後の調査が埋葬と地域史の解釈を更新する。"
+      ],
+      "comment": "雲龍文八花鏡は、単に珍しい銅鏡が見つかったというだけでなく、墓の年代と副葬品の組み合わせから、当時の人の移動・交流を検討する資料になる。直径19.2センチの鏡は、飛翔する竜と雲の文様、8花弁の輪郭を持ち、8世紀ごろの唐製とみられる。銀製かんざし、漆箱の一部とみられる遺物も同じ墓から出ており、高位者の埋葬であった可能性を支える材料となる。一方で、同型鏡は中国でも約2枚しか確認されず由来は不明で、被葬者の氏名や日本への伝来経路は今回の出土だけでは定まらない。",
+      "articleDetail": {
+        "conclusion": "甘樫丘遺跡群の平安時代前期の墓から、唐製とみられる雲龍文八花鏡が国内で初めて完全な形で出土した。",
+        "facts": [
+          "明日香村教育委員会は12月22日、完全形の雲龍文八花鏡の国内初出土を発表した。",
+          "鏡の直径は19.2センチで、飛翔する竜と雲、8つの花弁状の外形を持つ。",
+          "同じ墓から銀製かんざしと漆箱の一部とみられる遺物が出土した。"
+        ],
+        "background": [
+          "鏡は8世紀ごろの唐時代の中国で製作され、日本へ伝来して高位者の墓へ副葬されたとみられる。"
+        ],
+        "explanation": [
+          "鏡の文様・形状と墓の副葬品を比較することで、製作地、伝来、埋葬者の社会的地位を検討する手掛かりになる。"
+        ],
+        "implications": [
+          "明日香村教育委員会と研究者は、完全形で国内初の鏡を、平安時代前期の埋葬と飛鳥地域の歴史を考える保存・研究資料として扱う。"
+        ],
+        "caveats": [
+          "同型鏡は中国でも約2枚しか確認されず由来は不明で、今回の資料だけでは被葬者や伝来経路を特定できない。"
+        ],
+        "nextChecks": [
+          "村教委による保存・調査の進展、漆箱と副葬品の分析、同型鏡との比較が被葬者と伝来経路の理解を更新する材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "明日香村教育委員会と考古学研究者は、保存・調査で被葬者と唐からの伝来経路を裏付ける資料が得られるまで、この完形鏡と付随遺物を比較検討します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "唐製とみられる同型鏡が完全な形で国内初出土となり、平安時代前期の墓と副葬品の関係を検討できるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "日本経済新聞掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-futaba-return",
+      "title": "双葉町の三字・羽鳥、帰還困難区域内で初の避難指示解除",
+      "sourceUrl": "https://www.nikkei.com/article/DGXZQOUF2110X0R21C26A2000000/",
+      "sourceName": "日本経済新聞",
+      "publishedAt": "2026-12-21T11:25:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "国内・国際",
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "原子力災害対策本部は12月21日午前9時、福島県双葉町の三字・羽鳥行政区で避難指示を解除した。東京電力福島第一原発事故後に帰還困難区域となった場所のうち、特定帰還居住区域での解除は福島県内で初めてとなる。",
+        "対象は2行政区計113ヘクタールで、12月1日時点で51世帯146人が住民登録している。特定帰還居住区域は、帰還意向がある住民のために必要箇所を除染し、インフラなどの生活環境を整えた上で避難指示の解除を目指す区域である。政府は解除要件を満たしたとして決定した。",
+        "解除により登録住民は居住や帰還準備を選べるが、帰還世帯数そのものを示すものではない。双葉町には未解除の特定帰還居住区域もあり、その解除時期、住宅再建や生活サービスの状況は今回の決定では確定していない。"
+      ],
+      "comment": "避難指示の解除は、帰還困難区域全体を一度に開放する措置ではなく、住民の帰還を想定して除染や生活環境の整備を進めた特定帰還居住区域ごとに要件を確認する仕組みである。今回は三字・羽鳥の計113ヘクタールが対象で、住民登録は51世帯146人だった。解除は居住を可能にする行政上の条件を変えるが、実際に戻るかどうかは各世帯の住宅、仕事、医療や買い物などの生活条件による。福島県内6市町村にある同区域で初の解除となる一方、双葉町には未解除区域が残る。",
+      "articleDetail": {
+        "conclusion": "双葉町の三字・羽鳥で、特定帰還居住区域として福島県内初の避難指示解除が行われた。",
+        "facts": [
+          "解除は2026年12月21日午前9時に行われた。",
+          "対象は三字・羽鳥の計113ヘクタールで、51世帯146人が住民登録している。"
+        ],
+        "background": [
+          "両地区は東京電力福島第一原発事故後に帰還困難区域となった場所にある。"
+        ],
+        "explanation": [
+          "帰還意向のある住民に必要な除染と生活環境整備を進め、解除要件を満たした区域から避難指示を解除する。"
+        ],
+        "implications": [
+          "登録住民は解除後、居住や帰還準備を選択できるが、帰還は世帯ごとの生活条件に依存する。"
+        ],
+        "caveats": [
+          "避難指示の解除は帰還者数や住宅・生活サービスの充足を保証するものではない。"
+        ],
+        "nextChecks": [
+          "実際の帰還世帯数と、双葉町に残る特定帰還居住区域の解除時期が次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "三字・羽鳥に住民登録する51世帯146人は、避難指示解除後に居住や帰還準備を選ぶ条件が変わります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "解除区域、時刻、住民登録数が明示され、特定帰還居住区域として県内初の解除だからです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "日本経済新聞の記事と政府の解除決定を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-second-child-nursery",
+      "title": "第2子以降の2歳児保育料、年収470万円未満で2027年9月から無償化へ",
+      "sourceUrl": "https://www.yamagata-np.jp/news_core/index_pr.php?kate=Lifestyle_Human_Interest&no=2026122301001278",
+      "sourceName": "山形新聞",
+      "publishedAt": "2026-12-23T17:02:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "政府は、年収470万円未満の世帯について、第2子以降の2歳児の保育料を2027年9月から無償化する方針を示した。中司宏こども政策担当相が12月23日に明らかにしたもので、対象を第2子以降と所得要件で区切る制度変更となる。",
+        "現行では、0〜2歳児の保育料は市町村が世帯所得や年齢を考慮して定め、国の無償化は住民税非課税世帯が対象である。今回の方針はその範囲を広げる一方、保育士らの人件費を4.1%引き上げる方針も併せて示した。",
+        "適用は第2子以降の2歳児であり、年収470万円未満という所得条件が付く。対象施設の詳細、対象世帯数、自治体が独自に軽減している保育料との関係、制度実施に必要な予算はこの発表時点では明らかになっていない。"
+      ],
+      "comment": "0〜2歳児の保育料は、国が一律の額を直接徴収する仕組みではなく、市町村が世帯の所得や児童の年齢を踏まえて定める。国の現行無償化は住民税非課税世帯の0〜2歳児が対象であり、今回の方針は年収470万円未満の世帯へ第2子以降の2歳児の対象を広げるものだ。開始は2027年9月で、保育士らの人件費を4.1%引き上げる方針も示された。ただし、施設類型や自治体独自の減免との調整、対象規模は未公表であり、各世帯の負担額は居住する市町村の保育料設定にも依存する。",
+      "articleDetail": {
+        "conclusion": "年収470万円未満の世帯は、2027年9月から第2子以降の2歳児保育料の無償化対象となる方針である。",
+        "facts": [
+          "対象は年収470万円未満の世帯の第2子以降の2歳児である。",
+          "開始時期は2027年9月で、保育士らの人件費は4.1%引き上げる方針である。"
+        ],
+        "background": [
+          "現行の国の無償化は、住民税非課税世帯の0〜2歳児を対象としている。"
+        ],
+        "explanation": [
+          "市町村が定める0〜2歳児の利用者負担について、所得と子の順位を条件に国の負担軽減対象を拡大する。"
+        ],
+        "implications": [
+          "所得要件を満たし第2子以降の2歳児を保育所等に預ける世帯は、開始後に利用者負担が軽減される。"
+        ],
+        "caveats": [
+          "対象施設、対象世帯数、自治体独自の軽減策との関係は発表時点で示されていない。"
+        ],
+        "nextChecks": [
+          "制度の予算措置、対象施設の範囲、市町村の保育料への反映内容が2027年9月前の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "年収470万円未満で第2子以降の2歳児を保育所等に預ける世帯は、2027年9月の無償化開始時に負担条件が変わります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "所得、子の順位、年齢、開始時期と人件費4.1%引き上げ方針が具体的に示されたためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "山形新聞掲載記事を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-hokkaido-earthquake",
+      "title": "北海道東方沖M7.4で後発地震注意情報、7道県182市町村が対象",
+      "sourceUrl": "https://www.nikkei.com/article/DGXZQOUD190A20Z11C26A2000000/",
+      "sourceName": "日本経済新聞",
+      "publishedAt": "2026-12-19T11:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "国内・国際",
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "12月18日21時54分に北海道東方沖でM7.4の地震が発生し、別海町で最大震度5強を観測した。気象庁は精査後の19日0時15分、北海道・三陸沖後発地震注意情報を発表した。",
+        "対象は北海道から千葉県までの7道県182市町村で、12月25日22時まで防災対応を取る期間とされた。この情報は、日本海溝・千島海溝沿いの想定震源域で一定規模以上の地震が起き、続く大規模地震の可能性が平常時より相対的に高まった場合に発表される。",
+        "注意情報は地震の発生を予知するものでも、一律の事前避難を求めるものでもない。対象地域の住民・自治体には、避難経路、備蓄、家具固定など日頃の備えを再確認することが求められた。後発地震の発生、規模、場所はこの情報からは確定しない。"
+      ],
+      "comment": "後発地震注意情報は、今回の地震と同じ場所・同じ規模の地震が必ず続くという予報ではない。日本海溝・千島海溝沿いの想定震源域で基準規模の地震が起きたことを受け、平常時と比べて大規模地震の可能性が相対的に高まったとして、対象地域に追加の防災対応を促す仕組みである。今回は7道県182市町村が対象となり、12月25日22時までが対応期間だった。直ちに避難する指示ではなく、避難経路、備蓄、家具固定などを確認した上で日常生活を続けることが求められた。",
+      "articleDetail": {
+        "conclusion": "北海道東方沖M7.4の地震を受け、7道県182市町村に後発地震注意情報が発表された。",
+        "facts": [
+          "地震は12月18日21時54分に発生し、別海町で最大震度5強を観測した。",
+          "気象庁は19日0時15分に注意情報を発表し、対象を7道県182市町村とした。"
+        ],
+        "background": [
+          "情報は日本海溝・千島海溝沿いの想定震源域を対象とする防災情報である。"
+        ],
+        "explanation": [
+          "一定規模以上の地震の後に大規模地震の可能性が相対的に高まった場合、対象地域に1週間程度の備えの再確認を促す。"
+        ],
+        "implications": [
+          "対象地域の住民と自治体は、12月25日22時まで避難準備や家庭・施設の防災対策を確認する対象となった。"
+        ],
+        "caveats": [
+          "注意情報は後発地震の発生、規模、場所を予測せず、一律の事前避難を求めるものではない。"
+        ],
+        "nextChecks": [
+          "期間終了時の情報更新と、気象庁が公表する地震活動・津波情報が次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "対象182市町村の住民と自治体は、12月25日22時までの防災対応期間に避難経路と備蓄を確認する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "地震の規模、注意情報の対象地域、対応期限が明示され、日常の防災行動に直接関わるためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "日本経済新聞の記事と気象庁の発表を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-gpt-live-1-2",
+      "title": "GPT-Live-1.2、音声・ライブ映像を同時処理する既定モデルに",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "sourceName": "OpenAI",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "OpenAIは12月18日、聞く・話す・見るを同時に行う音声モデルGPT-Live-1.2を発表した。ChatGPTとCodexのPlus、Pro、Business、Enterpriseでは既定の音声モデルとなり、iOSとAndroidのアプリでライブ映像と画面共有を利用できる。",
+        "GPT-Live-1.2は発話中も音声と映像の入力を処理し、場面の変化に応じて応答する全二重の構成を採る。APIでも映像対応を利用でき、料金は音声のみが毎分0.05ドル、音声と映像が毎分0.07ドル、待機が毎分0.02ドルである。FreeとGoには音声専用のGPT-Live-1.2 Quipを提供する。",
+        "発表ページの表示は日付のみで、対象期間の開始時刻である12月18日7時より前後を判定できる時刻は示されていないため、日付精度で記録した。各プランの利用上限、Quipの具体的な制限、地域別提供や映像入力の上限は公表されていない。"
+      ],
+      "comment": "今回の差分は、従来の音声会話に映像を後から付け足すのではなく、モデルが話している間も音声とライブ映像を処理し続ける点にある。利用者がカメラを向けた対象や共有した画面が変化した場合、その入力を会話中に反映できる。提供面は有料のChatGPT・Codex利用者向けの既定モデルと、iOS・Androidでのライブ映像・画面共有に分かれる。開発者向けにはAPIで音声のみ毎分0.05ドル、映像併用毎分0.07ドル、待機毎分0.02ドルが示された。FreeとGoは音声専用Quipで、利用上限は未公表である。",
+      "articleDetail": {
+        "conclusion": "OpenAIはGPT-Live-1.2を有料プランの既定音声モデルとし、全二重のライブ映像対応をAPIにも提供した。",
+        "facts": [
+          "GPT-Live-1.2はChatGPTとCodexのPlus、Pro、Business、Enterpriseで既定モデルとなる。",
+          "API料金は音声のみ毎分0.05ドル、音声と映像で毎分0.07ドル、待機で毎分0.02ドルである。"
+        ],
+        "background": [
+          "従来のGPT-Liveモデルも同時に聞き話す音声会話を提供していた。"
+        ],
+        "explanation": [
+          "GPT-Live-1.2は発話中も音声と映像を継続処理し、カメラ映像や共有画面の変化に応じて応答を調整する。"
+        ],
+        "implications": [
+          "有料利用者はモバイルで映像と画面共有を使え、API利用者は入力形態と待機時間に応じた分単価で利用量を計算できる。"
+        ],
+        "caveats": [
+          "Free・Go向けは音声専用Quipであり、プラン別の利用上限と映像入力の上限は公表されていない。"
+        ],
+        "nextChecks": [
+          "OpenAIが公表するプラン別上限、地域別提供範囲、APIの映像入力制約が導入条件を更新する材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ChatGPT・Codexの有料利用者とAPI開発者は、映像併用時の毎分0.07ドルという料金条件で利用設計を変えます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "既定プラン、モバイルの提供面、APIの三つの分単価が同時に示されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-25T00:00:00.000Z",
+        "reason": "発表ページは12月18日の日付表示だけで、週次対象期間開始の7時との前後を表示時刻から確定できない。",
+        "currentNewsValue": "有料プランの既定モデル化と、映像併用を含むAPIの分単価が具体的に公表されている。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "OpenAIの発表ページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-voyager-gpt-ada",
+      "title": "OpenAIのVoyager、GPT-Adaを選定企業・研究機関へ限定提供",
+      "sourceUrl": "https://openai.com/index/voyager/",
+      "sourceName": "OpenAI",
+      "publishedAt": "2026-12-21T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "OpenAIは、企業と研究機関を対象に次世代AI機能へ近いアクセスを提供するVoyagerを開始し、初弾としてGPT-Adaを提供する。顧客はCodex、OpenAI API、パートナープラットフォームで利用できるが、開始時点の対象は少数の選定企業・研究機関に限られる。",
+        "OpenAI公表の評価では、GPT-Adaは64bit RISC-Vコア設計で合格設計の平均推定スループットが参照コアの5.0倍となり、GPT-6.3 Astraの2.1倍を上回った。チップ設計ベンチマークGDPxでは37.1を記録し、Claude Fable 5.2の15.6を上回った。いずれもベンダーが示す評価結果である。",
+        "Voyagerはパートナーの課題と必要な能力ごとに、モデルを直接使う方式とOpenAI研究者が実験を代行する方式を使い分ける。価格、参加条件、参加企業数、一般提供時期、利用上限は未公表であり、今回の発表は一般提供の開始を意味しない。"
+      ],
+      "comment": "Voyagerはモデル名ではなく、OpenAIが選定した企業・研究機関と個別の課題を扱う提供プログラムである。パートナーは場合によりモデルを直接使い、別の場合にはOpenAIの研究者が開発中のモデルで実験を行う。GPT-Adaはその最初の提供モデルで、Codex、API、パートナープラットフォームでの利用を予定する。性能値はOpenAIの公表値であり、64bit RISC-Vコア設計で参照コア比5.0倍、GDPxで37.1という結果が示された。料金、参加条件、一般提供時期は未公表のため、これらの数値は選定パートナー向けの評価結果として読む必要がある。",
+      "articleDetail": {
+        "conclusion": "OpenAIはVoyagerを通じ、GPT-Adaを少数の選定企業・研究機関に特定用途ごとに提供する。",
+        "facts": [
+          "GPT-AdaはVoyagerで最初に提供されるモデルで、Codex、OpenAI API、パートナープラットフォームで利用できる。",
+          "公表値では64bit RISC-Vコア設計の平均推定スループットは参照コアの5.0倍、GDPxのスコアは37.1である。"
+        ],
+        "background": [
+          "GPT-AdaはOpenAIが安全性・セキュリティ・アラインメント評価を行ったモデルとして紹介されている。"
+        ],
+        "explanation": [
+          "Voyagerはパートナーの問題に応じて直接アクセスまたは研究者による実験を提供し、用途ごとの性能とリスクを評価しながら提供を調整する。"
+        ],
+        "implications": [
+          "選定パートナーは特定用途でGPT-Adaを使える一方、一般の開発者・個人に対する自由な利用開始ではない。"
+        ],
+        "caveats": [
+          "5.0倍、37.1などはOpenAIの公表評価で、料金、参加基準、一般提供時期、利用上限は未公表である。"
+        ],
+        "nextChecks": [
+          "OpenAIが示す参加条件、価格、対象拡大、一般提供の時期と、独立した性能評価が今後の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "企業・研究機関のAI導入担当者は、Voyagerの参加条件と価格が公表されるまでGPT-Adaを一般利用できません。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "提供対象が選定パートナーに限られ、性能値と利用経路は示された一方で料金と一般提供時期が未公表だからです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "OpenAIのVoyager発表ページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-gemini-helium",
+      "title": "Google、Gemini Heliumを低遅延・100万トークン文脈の料金で投入",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceName": "Google Blog",
+      "publishedAt": "2026-12-19T01:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00+09:00",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Googleは、高頻度のワークロードや並列サブエージェントを対象にGemini Heliumを発表した。Gemini Hydrogenと比べ、既定の思考設定で同じ最高知能スコアを保ちながら出力トークンを40％超減らすとしており、12月23日には承認済みFairwind Programアカウント向けに防御用途のGemini Helium for cyberも追加した。",
+        "料金は入力100万トークン当たり1.50ドル、出力100万トークン当たり7.50ドルで、コンテキスト長は100万トークンである。Google公表のArtificial Analysis Intelligence Index v5.1では、xhigh設定で55点となりHydrogenの50点を上回った。内部のライブコーディング試験では中程度の思考設定で推定コストを20〜30％下げ、xhighではコーディングターンを最大2倍高速化したとしている。",
+        "提供先はGemini API、Google AI Studio、Google Antigravity、Gemini for business、Geminiアプリ、Google SearchのAI Modeで、後者はGoogle AI ProまたはUltraの条件がある。性能・コスト値はGoogleの評価であり、顧客環境での遅延や総課金は未公表である。cyber版はFairwindの審査済みアカウントに限られ、CodeMenderとWiz Red Agentの利用開始時期は「coming soon」とされた。"
+      ],
+      "comment": "今回の位置づけは、より大きなモデルの代替を一律に掲げるものではなく、ツール呼び出しを繰り返す高頻度処理で速度と出力量を抑えるモデルの追加である。Googleは100万トークンの文脈、入力1.50ドル・出力7.50ドルという単価を示し、既定設定でHydrogenと同じ最高スコアに達しつつ出力トークンを40％超削減すると説明した。xhighの55点やライブコーディングでの20〜30％の推定コスト低下はいずれもGoogle公表値であり、他社や顧客による独立測定ではない。利用可能な面も同一ではなく、AI ModeはPro/Ultra契約、cyber版はFairwind Programで承認された防御目的の組織に限られる。",
+      "articleDetail": {
+        "conclusion": "Googleは、高頻度のエージェント処理向けにGemini Heliumを料金・長文脈とともに提供し、承認組織向けcyber版も追加した。",
+        "facts": [
+          "Heliumの料金は入力100万トークン当たり1.50ドル、出力100万トークン当たり7.50ドルで、コンテキスト長は100万トークンである。",
+          "Artificial Analysis Intelligence Index v5.1のGoogle公表値は、xhighのHeliumが55点、Hydrogenが50点である。",
+          "12月23日から承認済みFairwind ProgramアカウントにHelium for cyberを提供した。"
+        ],
+        "background": [
+          "GoogleはHeliumを、より大きなモデルでは遅延やコストが重くなる高頻度ワークロードと並列サブエージェント用としている。"
+        ],
+        "explanation": [
+          "思考レベルを選べる設計により、遅延重視のルーティングと複雑な推論を同じモデル系列で使い分ける構成である。"
+        ],
+        "implications": [
+          "API利用者は処理量と文脈長を基に料金を見積もれる一方、AI Modeとcyber版は契約または承認条件を満たす利用者だけが対象となる。"
+        ],
+        "caveats": [
+          "性能、トークン削減、ライブコーディングの費用比較はGoogleの内部評価または公表ベンチマークで、顧客環境の結果を保証しない。"
+        ],
+        "nextChecks": [
+          "GoogleがCodeMenderとWiz Red Agentのcyber版アクセス開始時期、顧客利用時の料金・性能データを公表するかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Gemini APIを使う開発組織は、高頻度処理の料金と遅延を見直せますが、cyber版を使えるのはFairwind Programの承認条件を満たす場合です。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "入力・出力単価、100万トークン文脈、提供面、Fairwind限定のcyber版という利用条件が一次資料に明示されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-25T00:00:00+09:00",
+        "reason": "対象期間開始前の公表である。前回12月18日公開版37記事を照合し、この話題と後続更新は未掲載だったため、21日以内の拾い漏れとして収録した。",
+        "currentNewsValue": "12月23日に承認済みFairwind Programアカウント向けのGemini Helium for cyberが追加され、初回発表時から利用対象と提供面が更新された。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00+09:00",
+        "httpStatus": 200,
+        "note": "Google Blogの本文と構造化データを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-muse-glimmer-1-5",
+      "title": "Meta、Muse Glimmer 1.5をApache 2.0で公開し32GB級の長文脈実行を提示",
+      "sourceUrl": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "sourceName": "Meta AI Research",
+      "publishedAt": "2026-12-18T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00+09:00",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Metaは、30Bパラメータの密なマルチモーダル言語モデルMuse Glimmer 1.5をApache 2.0で公開した。単一のコンシューマーGPUを備えたMacまたはPCでのローカル実行を対象とし、全精度版に加えINT4、NVFP4量子化版とDFlash-2ドラフターをdev.meta.ai、Hugging Faceで提供する。",
+        "4ビットKVキャッシュと組み合わせると、32GBのRAMで100万トークンの文脈を扱えるとしている。重みと100万トークンのKVキャッシュはINT4で約22.1GiB、NVFP4で約21.8GiBだが、計算・活性化バッファとしてさらに約2.5〜3.5GiBを除外した値である。Metaはmuse-inferenceも公開し、ローカルHTTPサーバーとして既存アプリから接続できるようにした。",
+        "INT4はApple Silicon、Blackwell以前のNVIDIA、AMD・Intel GPUやCPU、NVFP4はBlackwell以降のNVIDIA GPUを対象とする。重みは無料で入手でき、Metaは公式ホストAPIやトークン単価を示していない。性能値はMetaの評価であり、長文脈時の実効速度や必要メモリはハードウェアとランタイム設定で変わる。"
+      ],
+      "comment": "この公開は、クラウドAPIの価格表を出す製品ではなく、重みとローカル推論パッケージを配るオープンウェイト型の提供である。Apache 2.0の下で全精度、INT4、NVFP4の重み、DFlash-2ドラフター、muse-inferenceが配布されるため、利用者は対応するランタイムに組み込んで実行する。32GBで100万トークンという説明は4ビットKVキャッシュを前提とし、INT4の22.1GiB、NVFP4の21.8GiBにも実行用バッファ約2.5〜3.5GiBは含まれない。Metaは公式ホストAPIの料金を発表しておらず、利用コストは重みの取得費ではなく、手元または自前運用する計算資源に依存する。",
+      "articleDetail": {
+        "conclusion": "MetaはMuse Glimmer 1.5をApache 2.0で公開し、量子化とローカル推論パッケージで長文脈の手元実行を狙う。",
+        "facts": [
+          "Muse Glimmer 1.5は30Bパラメータの密なマルチモーダルモデルである。",
+          "全精度、INT4、NVFP4、DFlash-2ドラフターをdev.meta.aiとHugging Faceで配布する。",
+          "4ビットKVキャッシュでは32GB RAMで100万トークン文脈を扱えるとMetaは示した。"
+        ],
+        "background": [
+          "ローカル実行向けに、Apple Silicon、NVIDIA、AMDなど複数のハードウェアとランタイムを対象にしている。"
+        ],
+        "explanation": [
+          "量子化が重みとKVキャッシュの容量を抑え、DFlash-2とmuse-inferenceが推論処理とアプリ接続を補う。"
+        ],
+        "implications": [
+          "対応ハードウェアを持つ開発者は重みを無償取得できるが、長文脈を使う際は重み以外の実行用メモリも必要になる。"
+        ],
+        "caveats": [
+          "INT4とNVFP4の容量は実行用バッファを除く値で、性能比較はMetaによる評価である。"
+        ],
+        "nextChecks": [
+          "Metaがホスト型APIと料金を提供するか、利用者の環境別に実効速度と総メモリの再現値が出るかが次の確認点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ローカルAIを運用する開発者は、100万トークン文脈を使う際に量子化方式と実行用バッファを含むメモリ条件で構成を決めます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "30B、Apache 2.0、量子化別の容量、無償の重み配布という実装条件が一次資料に示されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-25T00:00:00+09:00",
+        "reason": "対象期間開始前の公表である。前回12月18日公開版37記事を照合し、この話題は未掲載だったため、21日以内の拾い漏れとして収録した。",
+        "currentNewsValue": "ローカル実行のための全精度・INT4・NVFP4重み、DFlash-2ドラフター、muse-inferenceの入手方法とメモリ条件が具体的に示されている。"
+      },
+      "urlCheck": {
+        "status": "restricted",
+        "checkedAt": "2026-12-25T00:00:00+09:00",
+        "httpStatus": 403,
+        "note": "Metaの一次資料はVMから403。公式検索結果で本文、日付、配布条件を照合"
+      }
+    },
+    {
+      "id": "2026-12-25-vmsa-2026-0013-update",
+      "title": "VMSA-2026-0013、VKrの修正版を追加もSupervisor・DSMは回避策継続",
+      "sourceUrl": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/40167",
+      "sourceName": "Broadcom Support",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00+09:00",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "VCF・VMware・競合",
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Broadcomは12月22日、既報のKubernetes SSRF、CVE-2026-126533に関するVMSA-2026-0013を0013.1へ改訂した。今回の差分はvSphere Kubernetes release（VKr）向けに1.33.15、1.34.14、1.35.11、1.36.7、1.37.3の修正版を応答マトリクスへ加えたことである。",
+        "脆弱性はkube-controller-managerとk8s.io/client-goでガベージコレクターの特権サービスアカウントを露出させるSSRFである。影響クラスタ上でオブジェクトを作成・変更できる攻撃者は、管理先を含む全名前空間へのアクセスを得られる。Broadcomの最大CVSS v3はSupervisorとDSMが9.9、VKrが8.8である。",
+        "VKr利用者は該当系列の固定版へ更新できるが、Supervisor、DSM、Telcoの修正版は依然として示されず、製品別の回避策を続ける。Supervisor Kubernetes 1.32と1.33は少なくとも1.34への更新またはKB467719の回避策が必要で、VCF Automationで暗黙にSupervisorを有効化している環境も確認対象となる。"
+      ],
+      "comment": "この改訂は初報の影響範囲を広げたものではなく、VKrだけに実際に適用できる固定版を加えた続報である。CVE-2026-126533では、オブジェクト作成・変更権限を持つ攻撃者がガベージコレクターの特権アカウントを足掛かりにクラスタ全体へ到達し得る。VKrは1.33.15から1.37.3まで系列別の修正版が示された一方、Supervisor、DSM、Telcoは修正版の時期が未提示で、応答マトリクスの回避策が継続する。Supervisorを明示的に運用していなくても、VCF Automation組織の設定で有効化されている場合があるという注意も、対象確認の前提になる。",
+      "articleDetail": {
+        "conclusion": "VMSA-2026-0013.1はVKrの固定版を追加したが、Supervisor、DSM、Telcoは修正待ちである。",
+        "facts": [
+          "VKrの固定版は1.33.15、1.34.14、1.35.11、1.36.7、1.37.3である。",
+          "SupervisorとDSMの最大CVSS v3は9.9、VKrは8.8である。"
+        ],
+        "background": [
+          "初回アドバイザリは12月17日、0013.1への改訂は12月22日である。"
+        ],
+        "explanation": [
+          "SSRFにより特権サービスアカウントが露出し、必要なクラスタ権限を持つ攻撃者の到達範囲が全名前空間へ広がる。"
+        ],
+        "implications": [
+          "VKrは固定版を選べるが、Supervisor、DSM、Telcoの管理者は回避策を維持する必要がある。"
+        ],
+        "caveats": [
+          "改訂内容はVKrの固定版追加であり、他製品の固定版日程は発表されていない。"
+        ],
+        "nextChecks": [
+          "BroadcomがSupervisor、DSM、Telcoの固定版とリリース日を応答マトリクスへ加えるかを確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "VKrを運用するVCF管理者は固定版へ更新できる一方、Supervisor・DSMの管理者は修正版が出るまで回避策を継続します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "12月22日の変更点、製品別CVSS、VKrの固定版と未修正製品が公式アドバイザリに明記されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "vcfReview": {
+        "products": [
+          "VMware vSphere Supervisor",
+          "VMware Data Services Manager",
+          "vSphere Kubernetes release",
+          "VMware Telco Cloud Platform"
+        ],
+        "versions": [
+          "VKr 1.33.15",
+          "VKr 1.34.14",
+          "VKr 1.35.11",
+          "VKr 1.36.7",
+          "VKr 1.37.3"
+        ],
+        "affectedUsers": "影響を受けるBroadcom製品上のKubernetesクラスタで、オブジェクトを作成または変更できる利用者がいる環境。",
+        "operationalImpact": "VKrは固定版へ更新するが、Supervisor、DSM、Telcoは回避策を維持し、VCF Automation環境ではSupervisor有効化の有無も確認する。",
+        "knownConstraints": [
+          "Supervisor、DSM、Telcoの固定版と提供時期は未公表。",
+          "Supervisor Kubernetes 1.32と1.33は少なくとも1.34へ上げるかKB467719の回避策が必要。"
+        ],
+        "officialSources": [
+          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/40167"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "Broadcomは12月22日にVKrの5系列の固定版を応答マトリクスへ追加した。",
+            "公式アドバイザリはSupervisorとDSMのCVSSを9.9、VKrを8.8としている。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "Supervisor、DSM、Telcoの固定版が応答マトリクスに追加されるか確認する。"
+        ]
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00+09:00",
+        "httpStatus": 200,
+        "note": "公式アドバイザリ本文と変更履歴を確認"
+      },
+      "relatedArticleIds": [
+        "2026-12-18-vmsa-2026-0013"
+      ],
+      "followUp": {
+        "type": "substantive-update",
+        "previousArticleId": "2026-12-18-vmsa-2026-0013",
+        "originalEditionDate": "2026-12-18",
+        "checkedAt": "2026-12-25T07:00:00+09:00",
+        "developments": [
+          "VMSA-2026-0013が12月22日に改訂され、VKrの修正版が追加された。",
+          "SupervisorとDSMは修正待ちが継続している。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-servicenow-exploited-rce",
+      "title": "ServiceNow AI Platformの未認証RCE、限定的悪用確認後にKEV掲載",
+      "sourceUrl": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+      "sourceName": "ServiceNow Support",
+      "publishedAt": "2026-12-17T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00+09:00",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "ServiceNowはAI PlatformのCVE-2026-138442を修正し、修正前に限定的な悪用を検出したと公表した。未認証者がスクリプトのサンドボックス制限を回避して、影響するインスタンスで任意コードを実行できる脆弱性で、CISAは12月22日にKEVへ掲載した。",
+        "脆弱性は外部制御の入力でコードまたはクラスを選ばせるunsafe reflectionに関係し、CISAは未認証のリモート攻撃者がサンドボックスを回避できると説明する。ServiceNowはCVSS v4でCriticalと評価し、台帳上のCVSS v4値は9.3である。影響顧客には直接通知済みとする一方、攻撃者や件数は明らかにしていない。",
+        "自己ホスト版は修正済みリリースへ更新する必要があり、ZurichはPatch 12 W46以降、AustraliaはPatch 5a W46以降など、系列ごとの条件を確認する。ホスティング版は修正を展開済みとされる。KEVの連邦機関向け期限は12月25日であり、他組織に同期限が法的に適用されるものではない。"
+      ],
+      "comment": "この案件は、未認証の攻撃者がAI Platformのスクリプト・サンドボックスを越えて任意コード実行に至り得る点と、ServiceNow自身が修正前の限定的悪用を検出した点で扱われる。CISA KEVは12月22日に掲載し、連邦行政機関には12月25日までの対処期限を設定した。ServiceNowは影響顧客へ直接通知したが、悪用の件数や攻撃者は公開していない。対応の境界は提供形態で異なり、ホスティング版は展開済み、自己ホスト版はZurich Patch 12 W46以降など自らの系列に合う修正版への更新が必要である。",
+      "articleDetail": {
+        "conclusion": "ServiceNow AI Platformの未認証RCEは限定的悪用が確認され、自己ホスト版は系列別の修正版へ更新が必要である。",
+        "facts": [
+          "CVE-2026-138442は未認証者によるサンドボックス回避と任意コード実行につながる。",
+          "ServiceNowは修正前の限定的悪用を検出した。",
+          "CISAは12月22日にKEVへ掲載した。"
+        ],
+        "background": [
+          "ServiceNowは同じ12月のCVEバッチで別のAI Platform脆弱性も修正した。"
+        ],
+        "explanation": [
+          "外部入力によるコードまたはクラス選択がサンドボックス制限の回避を可能にし、任意コード実行へつながる。"
+        ],
+        "implications": [
+          "自己ホスト顧客はリリース系列と修正版を照合して更新し、ホスティング顧客は展開状況を確認する。"
+        ],
+        "caveats": [
+          "限定的悪用の攻撃者、件数、詳細な侵入経路は公表されていない。"
+        ],
+        "nextChecks": [
+          "ServiceNowまたはCISAが悪用範囲、追加の影響顧客、修正展開の詳細を更新するか確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ServiceNow AI Platformを自己ホストする組織は、KEVの連邦期限が12月25日に到来する前に自らのリリース系列を修正版と照合します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "未認証RCE、限定的悪用の検出、KEV掲載、自己ホスト版の系列別修正版が一次資料と台帳に示されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-25T00:00:00+09:00",
+        "reason": "対象期間開始前に公開された案件である。前回12月18日公開版37記事を照合し、この脆弱性と悪用確認は未掲載だったため、21日以内の拾い漏れとして収録した。",
+        "currentNewsValue": "12月22日のCISA KEV掲載で連邦機関向け対処期限が12月25日となり、限定的悪用が確認された未認証RCEの修正判断に具体的な期限が加わった。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00+09:00",
+        "httpStatus": 200,
+        "note": "ServiceNowの公式アドバイザリ本文を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-movable-type-kev",
+      "title": "Movable Type、Data API露出とRCEの攻撃観測を受け修正版を公開",
+      "sourceUrl": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+      "sourceName": "シックス・アパート",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00+09:00",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "シックス・アパートはMovable Type 9.3.3、9.0.13、8.8.9を公開し、Data APIの非表示情報取得CVE-2026-144980で攻撃を観測したと明らかにした。12月24日には、リスティングフレームワークでRCEを起こすCVE-2026-139968についても攻撃観測を追記した。CISAはData API情報露出と別件のOSコマンドインジェクションを12月23日にKEVへ掲載した。",
+        "更新版はCVE-2026-139968のRCE、CVE-2026-154040の不正SQL実行、CVE-2026-144980のData API露出、CVE-2026-150519のパスワード再設定メールへの任意文字列挿入を共通修正に含む。CVE-2026-139968は未認証RCEとしてCVSS 9.8と評価されている。Movable Type Premiumにも9.3.3、9.0.13、2.21が提供された。",
+        "クラウド、ソフトウェア、AMIの提供形態ごとに更新対象が異なり、EOLとなったMovable Type 5.1以降の旧版も影響を受ける。直ちに更新できない場合の一次資料上の緩和策はData APIの無効化とmt.cgi、mt-data-api.cgiのアクセス制限である。ソフトウェア版・AMI版はアクセスログでmt-data-api.cgiへの不審なリクエストを確認し、クラウド版は攻撃疑いの顧客へ個別連絡済みとされた。"
+      ],
+      "comment": "Data APIの一覧系エンドポイントで非表示情報を得られるCVE-2026-144980と、リスティングフレームワークのRCEであるCVE-2026-139968は、同じ更新で修正される別の問題である。ベンダーは前者を12月22日に、後者も12月24日に攻撃観測済みとした。CISA KEVにはData API情報露出とOSコマンドインジェクションが12月23日に掲載されている。対象は現行版だけでなくEOL版にも及び、更新できない場合はData API停止と対象CGIのアクセス制限が案内された。確認方法も一般的な点検ではなく、ソフトウェア版・AMI版のmt-data-api.cgiアクセスログを対象としている。",
+      "articleDetail": {
+        "conclusion": "Movable TypeはData API露出とRCEの攻撃観測を公表し、9.3.3、9.0.13、8.8.9などで複数の脆弱性を修正した。",
+        "facts": [
+          "CVE-2026-144980とCVE-2026-139968で攻撃観測が公表された。",
+          "修正版はMovable Type 9.3.3、9.0.13、8.8.9である。",
+          "KEVにはData API情報露出とOSコマンドインジェクションが掲載された。"
+        ],
+        "background": [
+          "更新はMovable Type Premium 9.3.3、9.0.13、2.21にも提供された。"
+        ],
+        "explanation": [
+          "Data APIの露出問題とリスティングフレームワークのRCEは異なる機構で、同じセキュリティ更新で修正される。"
+        ],
+        "implications": [
+          "クラウド、ソフトウェア、AMIの利用者と旧版利用者は提供形態に合う修正版または緩和策を選ぶ必要がある。"
+        ],
+        "caveats": [
+          "攻撃件数、侵入元、影響したデータの範囲は公表されていない。"
+        ],
+        "nextChecks": [
+          "シックス・アパートとCISAが攻撃範囲、PowerCMS向け修正版、KEV掲載案件の追加情報を更新するか確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Movable Typeのソフトウェア版・AMI版を運用する組織は、mt-data-api.cgiの不審なアクセスを確認し、修正版へ更新できない間はData APIを停止またはアクセス制限します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "複数の攻撃観測、修正版、具体的な緩和策とログ確認先がベンダーの一次資料に明記されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00+09:00",
+        "httpStatus": 200,
+        "note": "シックス・アパートの更新告知と12月24日追記を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-quantum-catdv-kev",
+      "title": "Quantum CatDVの実悪用2件、未認証の管理者作成を含めKEVに追加",
+      "sourceUrl": "https://www.quantum.com/en/service-support/downloads-and-firmware/catdv/",
+      "sourceName": "Quantum",
+      "publishedAt": "2026-12-21T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Quantum CatDV Serverの2件の脆弱性が実際に悪用されたものとしてCISAのKnown Exploited Vulnerabilities Catalog（KEV）へ追加された。対象には、未認証の遠隔攻撃者が管理者を含むアカウントを作成できるCVE-2026-156441が含まれ、QuantumはCatDV Server 10.8.1未満を影響範囲として10.8.1を提供している。",
+        "もう一方のCVE-2026-156442はSQLインジェクションであり、高権限の認証済み利用者がネットワーク越しにアプリケーションの機密性と完全性へ影響を及ぼし得る。前者で認証済みの入口を作れるため、単に更新版を入れるだけでなく、既存の利用者と管理権限を確認する必要がある。KEVへの追加日は12月23日で、連邦機関向けの対処期限は12月26日とされる。",
+        "影響を受けるのは10.8.1未満のCatDV Serverであり、到達可能な配置かどうかと、脆弱な版を使っていた期間が確認範囲を左右する。公表資料には侵害件数、攻撃者、個別環境での侵入経路は示されておらず、実悪用の詳細は未公表である。"
+      ],
+      "comment": "この追加は、脆弱性の深刻度だけでなく実悪用が確認された案件を集めるKEVに、CatDV Serverの2件が載ったことを示す。CVE-2026-156441は未認証で管理者アカウントまで作成でき、CVE-2026-156442は認証後の高権限利用者によるSQLインジェクションである。二つは侵入条件が異なるが、前者が認証済みアクセスを作れるため、更新前に不正な利用者・管理権限が作られていないかという確認と結び付く。対象バージョンは10.8.1未満で、KEVの連邦機関向け期限は12月26日である。",
+      "articleDetail": {
+        "conclusion": "Quantum CatDV Serverの実悪用2件は、未認証での管理者作成を含み、10.8.1未満からの更新と既存アカウント確認が論点となる。",
+        "facts": [
+          "CVE-2026-156441とCVE-2026-156442は2026年12月23日にKEVへ追加された。",
+          "CVE-2026-156441は遠隔の未認証攻撃者による利用者・管理者アカウント作成を可能にする。"
+        ],
+        "background": [
+          "CVE-2026-156442は高権限の認証済み利用者に影響するSQLインジェクションである。"
+        ],
+        "explanation": [
+          "認証を欠く機能が管理者アカウント作成を許すと、その後の操作は正規の認証済みアクセスとして扱われ得る。"
+        ],
+        "implications": [
+          "10.8.1未満を使うCatDV管理者は、更新とともに不正な利用者、管理権限、連携用秘密情報の有無を調べる対象となる。"
+        ],
+        "caveats": [
+          "公表資料は実悪用を示すが、侵害件数や攻撃者、初期侵入経路を明らかにしていない。"
+        ],
+        "nextChecks": [
+          "QuantumまたはCISAが悪用の範囲や侵害指標を公表した場合、対象環境と確認項目を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "CatDV Serverを運用する組織は、10.8.1未満の環境で不正管理者の有無を確認し、KEVの12月26日対処期限を判断条件にします。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "未認証で管理者作成が可能な問題と、実悪用を理由とするKEV追加が同時に示されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "QuantumのCatDVダウンロードページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-ios-mobilebackup-zero-day",
+      "title": "iOS/iPadOS 27.3.1、MobileBackupの標的型攻撃に悪用疑いの問題を修正",
+      "sourceUrl": "https://support.apple.com/en-asia/150281",
+      "sourceName": "Apple",
+      "publishedAt": "2026-12-21T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "AppleはiOS 27.3.1およびiPadOS 27.3.1で、MobileBackupにあるCVE-2026-145459を修正した。細工されたSQLiteデータベースをバックアップ中に処理すると任意コード実行へ至り得る問題で、AppleはiOS 27.3未満に対する極めて高度な標的型攻撃で悪用された可能性を認識している。",
+        "脆弱性はSQLインジェクションとして分類され、バックアップ処理が扱うSQLiteデータの内容が実行経路になる。修正は27.3.1に含まれ、CISAは12月22日にKEVへ追加した。KEVでは連邦機関向けに12月25日までの対処期限が示されており、問題を修正するOS版と未修正の27.3未満を区別する必要がある。",
+        "対象はiOS/iPadOS 27.3未満の端末であり、Appleが述べる悪用は標的型攻撃に限られた説明である。被害端末数、標的、攻撃者、悪意あるデータベースがどのように端末へ届いたかは公表されていない。"
+      ],
+      "comment": "MobileBackupは端末のバックアップ処理を担う機能であり、この問題では処理対象のSQLiteデータベースが任意コード実行へつながり得る。Appleの説明は、iOS 27.3未満で極めて高度な標的型攻撃に使われた可能性を認識している、という限定付きのものだ。修正はiOS/iPadOS 27.3.1に含まれ、CISAは12月22日にKEVへ追加している。標的や被害規模、データベースの到達経路は未公表であるため、公開情報から全端末に同一の侵入経路があったとは読めない。",
+      "articleDetail": {
+        "conclusion": "iOS/iPadOS 27.3.1は、MobileBackupで細工されたSQLiteデータを処理した際に任意コード実行へ至り得る問題を修正した。",
+        "facts": [
+          "CVE-2026-145459はiOS 27.3.1とiPadOS 27.3.1で修正された。",
+          "AppleはiOS 27.3未満への高度な標的型攻撃での悪用可能性を認識している。"
+        ],
+        "background": [
+          "CISAはこのCVEを12月22日にKEVへ追加し、連邦機関向けの対処期限を12月25日とした。"
+        ],
+        "explanation": [
+          "MobileBackupが細工されたSQLiteデータベースを処理することが、SQLインジェクションを通じたコード実行の条件になる。"
+        ],
+        "implications": [
+          "27.3未満を使うiPhoneとiPadでは、対象端末が標的型攻撃の条件に当てはまる場合に修正版との差が生じる。"
+        ],
+        "caveats": [
+          "Appleは悪用可能性を認識しているが、被害件数、標的、攻撃者、配布経路を公開していない。"
+        ],
+        "nextChecks": [
+          "AppleまたはCISAが攻撃の配布経路や侵害指標を追加公表すれば、影響確認の対象を具体化できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "iOS/iPadOS端末を管理する組織は、27.3未満の端末が残る条件で、12月25日のKEV対処期限を適用判断に使います。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "Appleが高度な標的型攻撃での悪用可能性を認識し、CISAもKEVに追加した修正であるためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Appleのセキュリティ更新ページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-proxmox-console-critical",
+      "title": "Proxmox VEのコンソール脆弱性、認証済み利用者がホストroot実行に至る5件を修正",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-157312",
+      "sourceName": "CVE Program",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "VCF・VMware・競合",
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "ProxmoxはPSA-2026-00144-1で、spicetermとvnctermにある5件の脆弱性を修正した。コンソール権限を持つ認証済み利用者が、Proxmox VEホストでrootコード実行に至り得る内容で、CVE-2026-157312はCVSS 9.9、CVE-2026-157866は9.8とされる。対象はProxmox VE 9.3以下である。",
+        "問題はゲストのコンソールを表示・操作する端末エミュレータの経路にあり、仮想マシンの利用者に与えたコンソール権限とホストのroot権限の間に境界突破が生じる。修正版はspiceterm 3.4.3とvncterm 1.9.3で、xterm.jsコンソールは対象外とされる。侵入の前提がコンソールへの認証済みアクセスである点は、外部からの未認証侵入とは異なる。",
+        "Proxmox VEを競合製品として参照するVCF運用でも、テナントまたは運用者にコンソールを渡す設計では、コンソール操作がハイパーバイザホスト権限へ波及し得るという境界を検討対象にする。8.x向け修正パッケージは12月23日時点で未提供と報告され、利用中の版での提供時期は未確定である。"
+      ],
+      "comment": "この5件は、管理画面へのログイン可否ではなく、仮想マシンのコンソールを使える認証済み利用者がホストroot実行に到達し得る問題として整理される。PSA-2026-00144-1ではCVE-2026-157312がCVSS 9.9、CVE-2026-157866が9.8で、spiceterm 3.4.3とvncterm 1.9.3が修正版である。xterm.jsコンソールは対象外とされる。VCFの運用でも、コンソール権限をテナントや運用担当へどの粒度で付与しているかは、ホスト境界を保つ前提に関わる。8.x向けの修正版は12月23日時点で未提供とされ、9.3以下と8.xを同じ更新状況として扱えない。",
+      "articleDetail": {
+        "conclusion": "Proxmox VE 9.3以下のspicetermとvnctermでは、認証済みコンソール利用者がホストroot実行に至り得る5件が修正された。",
+        "facts": [
+          "CVE-2026-157312はCVSS 9.9、CVE-2026-157866はCVSS 9.8である。",
+          "修正版はspiceterm 3.4.3とvncterm 1.9.3で、xterm.jsコンソールは対象外である。"
+        ],
+        "background": [
+          "PSA-2026-00144-1はspicetermとvnctermに関する5件をまとめて修正した。"
+        ],
+        "explanation": [
+          "コンソール出力を扱う端末エミュレータの脆弱性により、認証済みのコンソール操作がホスト側のrootコード実行へつながり得る。"
+        ],
+        "implications": [
+          "コンソールをテナントや運用者へ提供するProxmox環境では、仮想マシン利用権限がホスト境界へ及ぼす影響を確認する必要がある。"
+        ],
+        "caveats": [
+          "8.x向けの修正パッケージは12月23日時点で未提供と報告され、提供時期は確定していない。"
+        ],
+        "nextChecks": [
+          "Proxmoxが8.x向け修正パッケージと影響範囲の追加情報を公表した時点で、対象クラスタの更新可否を再確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Proxmox VEのコンソールを利用者へ提供する運用主体は、9.3以下でspiceterm 3.4.3またはvncterm 1.9.3へ更新できるかでホスト境界の扱いを変えます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "CVSS 9.9を含み、認証済みのコンソール権限からホストroot実行へ到達し得るためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "CVE ProgramのCVE-2026-157312レコードを確認"
+      },
+      "vcfReview": {
+        "products": [
+          "Proxmox VE",
+          "VMware Cloud Foundation"
+        ],
+        "versions": [
+          "Proxmox VE 9.3以下",
+          "spiceterm 3.4.3",
+          "vncterm 1.9.3"
+        ],
+        "affectedUsers": "Proxmox VEでspicetermまたはvnctermのコンソールを利用できる認証済み利用者。VCF運用では比較対象の設計として、テナントへ与えるコンソール権限の範囲を確認する主体。",
+        "operationalImpact": "対象のProxmox環境では、仮想マシンのコンソール権限がホストroot実行へつながり得るため、修正版への更新可否とコンソール付与範囲を切り分ける必要がある。",
+        "knownConstraints": [
+          "xterm.jsコンソールは本アドバイザリで修正対象外とされ、spicetermとvnctermとは影響範囲が異なる。",
+          "Proxmox VE 8.x向け修正パッケージは12月23日時点で未提供と報告され、利用版での提供時期は確定していない。"
+        ],
+        "officialSources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-157312"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "PSA-2026-00144-1はspicetermとvnctermに関する5件の脆弱性を修正した。",
+            "CVE-2026-157312はCVSS 9.9とされ、認証済みコンソール利用者がホストroot実行に至り得る。"
+          ],
+          "fieldReports": [
+            "8.x向け修正パッケージは12月23日時点で未提供と報告されている。"
+          ],
+          "inference": [
+            "VCF運用でもコンソール権限をどの主体に付与するかは、ホスト境界の確認対象になる。"
+          ]
+        },
+        "nextChecks": [
+          "ProxmoxがProxmox VE 8.x向け修正パッケージと適用手順をいつ公開するかを確認する。",
+          "対象クラスタでspiceterm・vnctermが使われ、誰へコンソール権限を付与しているかを確認する。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-proxmox-vm-escape",
+      "title": "Proxmox VE、virtio-netのゲストからQEMUホストを越えるVMエスケープを修正",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-137688",
+      "sourceName": "CVE Program",
+      "publishedAt": "2026-12-23T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "VCF・VMware・競合",
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "ProxmoxはPSA-2026-00148-1で、virtio-netを使うゲストVMからホストへ至り得るCVE-2026-137688を修正した。ゲストがvhost-net経由でホスト上のQEMUプロセスのメモリを破壊し、rootコード実行に至り得るVMエスケープである。コンソールやWeb UIへアクセスできることは攻撃の前提ではない。",
+        "修正はpve-qemu-kvm 11.1.3-5に含まれる。ただしパッケージ更新だけでは、すでに動いているVMのQEMUプロセスは置き換わらず、再起動まで旧バイナリのままとなる。前者のコンソール脆弱性が認証済みコンソール利用者を起点にするのに対し、こちらはvirtio-netを使うゲスト内から仮想化境界を越える経路であり、侵入条件が異なる。",
+        "VCF運用との比較では、ゲストのネットワークI/Oがハイパーバイザ側プロセスへ及ぼす影響と、ホスト更新後に各VMの再起動をどう完了させるかが具体的な確認点となる。OVMFとvirtiofsの組合せでは起動ハングの回帰が報告され、pve-test向け11.1.3-7も示されているため、再起動計画の可否は個別構成に依存する。"
+      ],
+      "comment": "CVE-2026-137688は、ゲストの管理画面操作ではなく、virtio-netを使うゲスト内からvhost-net経由でQEMUプロセスのメモリを破壊し得るVMエスケープである。修正版はpve-qemu-kvm 11.1.3-5だが、パッケージを更新しても稼働中VMのQEMUプロセスは再起動まで旧バイナリを保持する。したがって更新状態と再起動完了は別の事実になる。OVMFとvirtiofsを併用する構成では起動ハングの回帰も報告されており、影響範囲はvirtio-netの有無だけでなく、再起動時のVM構成にも左右される。",
+      "articleDetail": {
+        "conclusion": "Proxmox VEは、virtio-netゲストからvhost-net経由でQEMUホストのroot実行に至り得るVMエスケープをpve-qemu-kvm 11.1.3-5で修正した。",
+        "facts": [
+          "CVE-2026-137688はゲストからホストQEMUプロセスのメモリを破壊し得る。",
+          "対象パッケージはpve-qemu-kvmで、修正版は11.1.3-5である。"
+        ],
+        "background": [
+          "攻撃はコンソールまたはWeb UIへのアクセスを前提にしない。"
+        ],
+        "explanation": [
+          "virtio-netとvhost-netの処理経路で起きるメモリ破壊が、ゲストとホストの仮想化境界を越える条件になる。"
+        ],
+        "implications": [
+          "virtio-netを使うゲストを運用するホストでは、ゲスト内の攻撃者がホストroot実行へ至る条件を持ち得る。"
+        ],
+        "caveats": [
+          "OVMFとvirtiofsを併用すると起動ハングの回帰が報告され、再起動は構成に依存する。"
+        ],
+        "nextChecks": [
+          "pve-qemu-kvm更新後に各稼働VMのQEMUプロセス再起動が完了したか、OVMFとvirtiofsの回帰がどの版で解消するかを確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "virtio-netゲストを運用するProxmox VE管理者は、pve-qemu-kvm 11.1.3-5の適用後に各VMのQEMU再起動を完了できるかで隔離境界の状態を変えます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "ゲスト内からコンソールやWeb UIの権限なしにホストroot実行へ至り得るためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "CVE ProgramのCVE-2026-137688レコードを確認"
+      },
+      "vcfReview": {
+        "products": [
+          "Proxmox VE",
+          "VMware Cloud Foundation"
+        ],
+        "versions": [
+          "pve-qemu-kvm 11.1.3-5",
+          "pve-test 11.1.3-7"
+        ],
+        "affectedUsers": "virtio-netを使うゲストVMをProxmox VEホストで運用する組織。VCF運用では比較対象として、ゲストのネットワークI/Oとハイパーバイザ境界を管理する主体。",
+        "operationalImpact": "pve-qemu-kvmの更新後も稼働中VMのQEMUプロセスは再起動まで旧バイナリのままであり、パッチ適用とVM再起動完了を分けて管理する必要がある。",
+        "knownConstraints": [
+          "OVMFとvirtiofsを併用する構成では起動ハングの回帰が報告され、VM再起動の可否は個別構成に依存する。",
+          "pve-test向け11.1.3-7が報告されているが、通常版で回帰をどの版までに解消するかは確定していない。"
+        ],
+        "officialSources": [
+          "https://www.cve.org/CVERecord?id=CVE-2026-137688"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "CVE-2026-137688はvirtio-netを使うゲストからvhost-net経由でQEMUプロセスへ影響するVMエスケープである。",
+            "修正はpve-qemu-kvm 11.1.3-5に含まれ、コンソールまたはWeb UIへのアクセスを前提としない。"
+          ],
+          "fieldReports": [
+            "OVMFとvirtiofsを併用する構成で起動ハングの回帰とpve-test向け11.1.3-7が報告されている。"
+          ],
+          "inference": [
+            "VCF運用で比較する際も、更新済みパッケージと各VMの再起動完了を別の隔離状態として確認する必要がある。"
+          ]
+        },
+        "nextChecks": [
+          "pve-qemu-kvm 11.1.3-5を適用した各ホストで、稼働中VMのQEMU再起動が完了したかを確認する。",
+          "ProxmoxがOVMFとvirtiofsの起動ハング回帰を通常版で解消したかを確認する。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-ivanti-itsm-incident",
+      "title": "Ivanti ITSM Cloud全停止、連携認証情報へのアクセスが顧客環境に波及",
+      "sourceUrl": "https://status.ivanticloud.com/",
+      "sourceName": "Ivanti",
+      "publishedAt": "2026-12-21T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Ivantiは不審活動を封じ込めるため、12月17日からITSM Cloudの全環境を停止した。同社は、顧客が外部連携のため提供した認証情報を保管するデータベースにアクセスがあったこと、およびその認証情報が顧客環境で不正使用されたことを報告している。停止の影響はITSM Cloudの可用性だけにとどまらない。",
+        "連携認証情報は、SaaSと顧客テナントの間でアプリケーションが認証するために置かれる。MicrosoftはEntra IDアプリの認証情報侵害から、メール取得、別アプリへの資格情報追加、AzureやAKSの認証情報取得に至った例を観測した。これは、外部サービスで保管された認証情報へのアクセスが、顧客側の権限連鎖へ接続し得ることを示す事実である。",
+        "影響対象は、Ivanti ITSM Cloudに連携用認証情報を登録していた顧客であり、顧客ごとの連携設定と不正使用の有無で確認範囲が変わる。Ivantiは影響顧客数、流出した認証情報の種類・件数、個別顧客環境での侵入範囲を公表しておらず、全顧客に同じ侵害があったかは未確定である。"
+      ],
+      "comment": "この事案は、ITSM Cloudの停止という可用性障害と、顧客が連携用に預けた認証情報が顧客環境で不正使用されたという認証境界の問題を併せ持つ。Ivantiは12月17日から全環境を停止し、認証情報を保管するデータベースへのアクセスを報告した。Microsoftが観測した事例では、Entra IDアプリの認証情報侵害後にメール取得、別アプリへの資格情報追加、AzureやAKSの認証情報取得まで進んだ。公表情報には影響顧客数や流出件数がなく、確認範囲は各顧客が登録した連携設定と不正使用の痕跡に依存する。",
+      "articleDetail": {
+        "conclusion": "Ivanti ITSM Cloudの全環境停止では、連携用に保管された認証情報へのアクセスと顧客環境での不正使用が報告された。",
+        "facts": [
+          "Ivantiは12月17日から不審活動の封じ込めのためITSM Cloud全環境を停止した。",
+          "顧客が連携用に提供した認証情報を保管するデータベースへのアクセスと、顧客環境での不正使用が報告された。"
+        ],
+        "background": [
+          "連携認証情報はSaaSと顧客テナントの間でアプリケーションが認証するために保管される。"
+        ],
+        "explanation": [
+          "保管済み認証情報へのアクセスは、停止したサービス本体とは別に、顧客側のアプリケーション認証や権限連鎖で利用され得る。"
+        ],
+        "implications": [
+          "連携認証情報を登録した顧客は、サービス停止の影響に加え、顧客テナント内でその認証情報が不正使用された条件を確認する対象となる。"
+        ],
+        "caveats": [
+          "影響顧客数、流出した認証情報の種類と件数、個別環境での侵入範囲は公表されていない。"
+        ],
+        "nextChecks": [
+          "Ivantiが影響対象、流出した認証情報の種類、サービス復旧状況を公表した時点で、各顧客の確認範囲を更新できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Ivanti ITSM Cloudへ連携認証情報を登録した顧客は、全環境停止中に自社テナントで不正使用があったかを確認する条件が生じます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "全環境停止に加え、保管された連携認証情報が顧客環境で不正使用されたと報告されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Ivanti ITSM Cloudのステータスページを確認"
+      }
+    },
+    {
+      "id": "2026-12-25-vcenter-supervisor-upgrade-block",
+      "title": "Supervisor有効のvCenter 9.0.2.0400、9.1.xへの更新経路を一時遮断",
+      "sourceUrl": "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/release-notes/patch-releases-9-0-0-x/vsphere/vcenter/vcenter-9-0-2-0400-release-notes.html#upgrade-notes",
+      "sourceName": "Broadcom TechDocs",
+      "publishedAt": "2026-12-18T09:40:28.920Z",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "BroadcomはvCenter 9.0.2.0400（ISO build 26013648）を12月18日に公開した。この版をSupervisor有効環境へ適用すると、後続のvCenter 9.1.xへのアップグレードが一時的にできなくなる。脆弱性修正を含むパッチであっても、Supervisorを使う環境では次の更新計画に制約が生じる。",
+        "制約の直接の理由は、9.0.2.0400と9.1.2の間で共通するSupervisor Kubernetesバージョンがないことだ。Broadcomは今後の9.1.1 Express Patchで9.1.x系への経路を解除すると説明している。VCF環境ではこのパッチをVCF Operationsで適用する案内も掲載された。",
+        "対象はSupervisorを有効にしたvCenterであり、利用していない環境にこの経路制約は記されていない。さらにSMBバックアップ先のフォルダパスにセミコロンがあれば、手動・定期バックアップが失敗する既知問題がある。9.1.1 Express Patchの提供日と解除後の詳細な経路は未公表である。"
+      ],
+      "comment": "今回の制約は、vCenter本体の版番号だけで更新可否が決まるのではなく、Supervisorが利用するKubernetesバージョンの重なりにも依存することを示している。9.0.2.0400と9.1.2の間に共通版がないため、Supervisor有効環境では前者を入れた後に9.1.xへ進めない。Broadcomは9.1.1 Express Patchで解除予定とするが、公開日は示していない。加えて、同版ではSMBのバックアップ先パスにセミコロンを含めると、定期ジョブを含むバックアップが失敗する。更新の可否とバックアップ設定は、同じリリースノート内で別の運用条件として確認する必要がある。",
+      "articleDetail": {
+        "conclusion": "Supervisor有効のvCenter 9.0.2.0400は、共通Kubernetes版がないため9.1.xへの後続更新を一時的に止める。",
+        "facts": [
+          "vCenter 9.0.2.0400はISO build 26013648として12月18日に公開された。",
+          "Supervisor有効システムでは、適用後にvCenter 9.1.xへの後続更新が一時的にできなくなる。"
+        ],
+        "background": [
+          "このリリースはCVE-2026-149565、CVE-2026-149566、CVE-2026-149567の修正を含む。"
+        ],
+        "explanation": [
+          "9.0.2.0400と9.1.2に共通するSupervisor Kubernetesバージョンがないことが、更新経路を遮断する理由である。"
+        ],
+        "implications": [
+          "Supervisorを利用する環境では、9.0.2.0400の適用後、9.1.1 Express Patchが出るまで9.1.xへの移行日程を実行できない。",
+          "SMBバックアップ先のフォルダパスにセミコロンがある場合は、手動・定期バックアップが失敗する。"
+        ],
+        "caveats": [
+          "この制約はSupervisor有効環境についての記載であり、Supervisorを使わないvCenterに同じ制約が及ぶとは記されていない。"
+        ],
+        "nextChecks": [
+          "Broadcomによる9.1.1 Express Patchの公開と、Upgrade Path Matrixで示される解除後の経路を確認する必要がある。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Supervisorを有効にしたvCenter運用者は、9.1.1 Express Patchが出るまで9.1.xへの更新計画を変更します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "Supervisorの有無で後続更新の可否が変わり、公式資料が解除予定版まで明示しているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "Broadcomのリリースノートを確認"
+      },
+      "vcfReview": {
+        "products": [
+          "VMware vCenter",
+          "vSphere Supervisor",
+          "VMware Cloud Foundation"
+        ],
+        "versions": [
+          "vCenter 9.0.2.0400",
+          "vCenter 9.1.2",
+          "9.1.1 Express Patch"
+        ],
+        "affectedUsers": "vSphere Supervisorを有効にしてvCenter 9.0.2.0400を適用するVMware Cloud FoundationおよびvSphere環境の運用者。",
+        "operationalImpact": "vCenter 9.0.2.0400を適用した後、9.1.1 Express Patchが提供されるまで、9.1.x系への後続アップグレードを計画どおり実行できない。",
+        "knownConstraints": [
+          "9.0.2.0400と9.1.2で共通のSupervisor Kubernetesバージョンがない。",
+          "SMBバックアップ先フォルダのパスにセミコロンがあるとバックアップが失敗する。"
+        ],
+        "officialSources": [
+          "https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/release-notes/patch-releases-9-0-0-x/vsphere/vcenter/vcenter-9-0-2-0400-release-notes.html#upgrade-notes"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "BroadcomはSupervisor有効環境の9.1.x更新を一時的に防ぐと記載した。",
+            "9.1.1 Express Patchで解除予定と記載した。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "9.1.1 Express Patchの公開日と、更新経路の解除を確認する。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-ntt-sdpf-license-server",
+      "title": "SDPFのvSphere利用者、2月1日までにVCF Operations・License Serverを常時稼働へ",
+      "sourceUrl": "https://sdpf.ntt.com/news/2026122401/",
+      "sourceName": "NTTコミュニケーションズ Smart Data Platform",
+      "publishedAt": "2026-12-24T15:23:28+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "NTTコミュニケーションズのSmart Data Platform（SDPF）は、Broadcomのプログラム変更を受け、vSphere 8またはVCF 9を使う全利用者にVCF OperationsとLicense Serverの導入、VCF Operationsの登録を求めた。期限は2027年2月1日で、導入後は両製品を常時稼働させる必要がある。",
+        "利用状況をBroadcomの管理システムへ報告できる状態にするため、VCF Operationsを登録する。SDPFが示した目安は、VCF Operationsのデプロイが3時間、License Serverが1時間、登録が30分に加えて平日日勤帯のチケット対応である。vSphere 8からVCF 9へアップグレードしたかどうかは対象判定に影響しない。",
+        "vSphere 8.0の連携用アカウントと権限設定は、追加作業として2027年1月ごろ詳細公開予定だが、期限は同じ2月1日とされる。期限までに対応しない場合はvSphereメニューの提供停止の可能性がある。一方、vSphere 8.0自体のサポート終了日は2027年10月11日で、VCF 9への更新はこの導入作業とは別に必要である。"
+      ],
+      "comment": "これはSDPF上のvSphere利用を、利用状況報告が可能なVCF OperationsとLicense Serverの常時稼働へ結び付ける作業依頼である。対象はvSphere 8とVCF 9の全利用者であり、vSphere 8からVCF 9へのアップグレード有無では除外されない。デプロイと登録には計4時間30分の目安に加え、平日10時から17時のチケット対応が入る。さらにvSphere 8.0の連携アカウント・権限設定は2027年1月に詳細が出る予定で、同じ2月1日までに実施が必要とされる。期限を過ぎた場合はサービスメニュー停止の可能性が示されている。",
+      "articleDetail": {
+        "conclusion": "SDPFのvSphere 8・VCF 9利用者は、2027年2月1日までにVCF OperationsとLicense Serverを導入・登録し、常時稼働させる必要がある。",
+        "facts": [
+          "対象はvSphere 8またはVCF 9を利用する全顧客である。",
+          "VCF Operationsのデプロイは3時間、License Serverは1時間、登録は30分が目安とされた。"
+        ],
+        "background": [
+          "Broadcomのプログラム変更で、利用状況の収集にVCF OperationsとLicense Serverの利用が必須になる。"
+        ],
+        "explanation": [
+          "VCF OperationsをBroadcomの管理システムに登録し、利用状況を報告できる状態にする作業である。"
+        ],
+        "implications": [
+          "期限までに対応しない場合、vSphereメニューの提供が停止される可能性がある。"
+        ],
+        "caveats": [
+          "vSphere 8.0連携用のアカウント・権限設定の詳細は2027年1月ごろ公開予定である。"
+        ],
+        "nextChecks": [
+          "SDPFが2027年1月に公表するvSphere 8.0連携作業の詳細と、2月1日の期限までに必要な手順を確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "SDPFのvSphere 8・VCF 9利用者は、2027年2月1日までに導入、登録、常時稼働を完了しなければサービス提供停止の可能性に直面します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "対象と期限、未対応時のサービス提供停止可能性が公式に具体化されているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "SDPFの作業依頼を確認"
+      },
+      "vcfReview": {
+        "products": [
+          "vSphere",
+          "VMware Cloud Foundation",
+          "VCF Operations",
+          "License Server"
+        ],
+        "versions": [
+          "vSphere 8",
+          "VCF 9"
+        ],
+        "affectedUsers": "SDPFのクラウド／サーバーでvSphere 8またはVMware Cloud Foundation 9を利用する全顧客。",
+        "operationalImpact": "2027年2月1日までにVCF OperationsとLicense Serverを導入し、Broadcom管理システムへの登録後も両製品を常時稼働させる必要がある。",
+        "knownConstraints": [
+          "VCF Operations登録には平日日勤帯のチケット対応が必要。",
+          "vSphere 8.0連携のアカウント・権限設定は2027年1月ごろ詳細公開予定。"
+        ],
+        "officialSources": [
+          "https://sdpf.ntt.com/news/2026122401/"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "SDPFはvSphere 8またはVCF 9の全利用者に製品導入と登録を求めた。",
+            "期限までに対応しない場合、vSphereメニュー提供を停止する可能性がある。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "2027年1月予定の追加作業詳細と、期限までの登録完了状況を確認する。"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-25-snow-crystal-structure",
+      "title": "雪結晶の模様、表面ではなく内部と裏面を含む三次元構造の写し絵",
+      "sourceUrl": "https://www.hokudai.ac.jp/news/2026/12/post-2543.html",
+      "sourceName": "北海道大学",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "北海道大学などの研究グループは、天然雪結晶の形を保ったまま光学顕微鏡と走査電子顕微鏡で観察できる小型クライオ顕微鏡を開発した。観察の結果、数百年にわたり知られてきた雪結晶の微細な模様は、見えている表面だけでなく三次元構造を反映していることが分かった。",
+        "研究チームは同じ結晶を光と電子で観察し、さらに昇華していく過程を追跡した。走査電子顕微鏡で見える表面は平滑で、光学像に見える模様の多くは確認できない一方、模様は反対側の面や内部を含む構造と対応した。成果は12月21日にCommunications Engineering誌へ掲載された。",
+        "対象は天然雪結晶であり、発表は雲の中での成長や模様形成の理解に使えるとする。粒子の自己組織化による微細構造一般への応用は期待として示されたもので、他の粒子系での実証はこの発表には含まれていない。"
+      ],
+      "comment": "雪結晶の模様を単なる表面の凹凸として解釈できないことを、同一試料の二種類の顕微鏡観察と昇華追跡で示した研究である。走査電子顕微鏡は表面を見ても、光学顕微鏡像の模様の多くを再現しない。そこで、反対側や内部を含む三次元構造との関係を調べた。天然雪の形を崩さないクライオ顕微鏡が、この比較を可能にした。論文はCommunications Engineering誌にオンライン掲載されており、発表が示す直接の結論は雪結晶の模様と三次元構造の対応である。",
+      "articleDetail": {
+        "conclusion": "雪結晶の微細模様は、表面だけでなく内部と裏面を含む三次元構造を反映している。",
+        "facts": [
+          "小型クライオ顕微鏡で天然雪を形を保ったまま観察した。",
+          "成果は2026年12月21日にCommunications Engineering誌へ掲載された。"
+        ],
+        "background": [
+          "雪結晶の模様を作る構造は、数百年の観察にもかかわらず分かっていなかった。"
+        ],
+        "explanation": [
+          "同じ結晶を光と電子で観察し、昇華過程を追うことで模様と内部構造を対応付けた。"
+        ],
+        "implications": [
+          "雪結晶の成長過程を扱う研究では、光学像の模様を三次元構造の情報として解析できる。"
+        ],
+        "caveats": [
+          "自己組織化粒子一般への応用は期待であり、他の粒子での実証は示されていない。"
+        ],
+        "nextChecks": [
+          "他の自己組織化粒子で同じ相関顕微鏡法が三次元構造の解明に使えるかが次の検証となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "雪結晶の成長を研究する観測者は、模様を表面形状だけで読まず三次元構造として扱う条件を得ます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "同一の天然雪結晶を二種類の顕微鏡で比較し、模様の由来を具体的に示したためです。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "北海道大学の研究発表を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-early-universe-radio-agn",
+      "title": "初期宇宙の電波活動銀河核、可視光と電波の照合で352候補を抽出",
+      "sourceUrl": "https://www.tohoku.ac.jp/japanese/2026/12/press20261223-01-quasar.html",
+      "sourceName": "東北大学",
+      "publishedAt": "2026-12-23T10:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "東京大学と東北大学の研究チームは、宇宙誕生後およそ8億〜16億年に相当する初期宇宙で、強い電波を放つ活動的巨大ブラックホール、すなわち電波活動銀河核の候補352天体を選び出した。対象範囲は約1,200平方度で、赤方偏移はおよそ4以上である。",
+        "すばる望遠鏡の広く深い可視光観測に、米国VLAとオランダLOFARの電波観測を組み合わせた。遠方の電波源は可視光で暗く、電波を放つ天体を画像で特定しにくいため、この照合で従来法が見落とした候補を多数含むと研究チームは説明する。",
+        "候補標本から、宇宙誕生約16億年後の明るい電波クエーサーの数密度を従来研究と独立に推定し、より若い宇宙ほど候補数密度が急速に低下する傾向を得た。候補の距離と性質は確定しておらず、今後の分光観測で調べる予定である。"
+      ],
+      "comment": "この研究が扱うのは確定済みの352天体ではなく、可視光と電波の位置照合で得た電波活動銀河核の候補標本である。可視光で暗い遠方天体は、電波が検出されても対応する画像を見つけにくい。そこで、すばる、VLA、LOFARの観測を約1,200平方度で重ね、赤方偏移4以上の候補を抽出した。候補を宇宙時代ごとに比較すると、より遠方、すなわち若い時代で数密度が急速に下がる傾向が得られた。距離と物理的性質は分光観測で確かめる段階にある。",
+      "articleDetail": {
+        "conclusion": "可視光と電波観測の照合により、初期宇宙の電波活動銀河核候補352天体を抽出した。",
+        "facts": [
+          "約1,200平方度で赤方偏移4以上の候補352天体を選んだ。",
+          "候補は宇宙誕生後約8億〜16億年の時代に対応する。"
+        ],
+        "background": [
+          "遠方の電波源は可視光で暗く、電波源に対応する可視光天体を見つけにくい。"
+        ],
+        "explanation": [
+          "すばるの可視光データとVLA、LOFARの電波データを照合して遠方候補を抽出し、宇宙時代別の数密度を比較した。"
+        ],
+        "implications": [
+          "巨大ブラックホール活動の時間変化を調べる研究で、従来の手法では見落とされた候補を追観測できる。"
+        ],
+        "caveats": [
+          "352天体は候補であり、個々の距離や性質は分光観測で確認する必要がある。"
+        ],
+        "nextChecks": [
+          "分光観測による候補天体の距離・性質の確定と、数密度低下傾向の検証が次の判断材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "初期宇宙の巨大ブラックホールを研究する観測者は、分光観測で352候補の距離と性質が確定するかを検証します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "観測範囲、候補数、抽出に使った可視光・電波データと未確定事項が明示されているためです。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "東北大学の研究発表を確認"
+      }
+    },
+    {
+      "id": "2026-12-25-veeam-vspc-kev-followup",
+      "title": "Veeam Service Provider ConsoleのCritical 2件、CISA KEVに12月16日追加",
+      "sourceUrl": "https://www.veeam.com/kb4893",
+      "sourceName": "Veeam KB4893",
+      "publishedAt": "2026-12-16T00:00:00+09:00",
+      "collectedAt": "2026-12-25T00:00:00.000Z",
+      "editionDate": "2026-12-25",
+      "categories": [
+        "VCF・VMware・競合",
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "CISAは12月16日、Veeam Service Provider ConsoleのCVE-2026-58072とCVE-2026-58073をKnown Exploited Vulnerabilities Catalog（KEV）へ追加した。いずれもVeeamがCriticalとした脆弱性で、前者は管理サーバーへの任意ファイル書き込みからリモートコード実行につながり得る。後者は未認証者が管理対象エージェントを偽装し、その資格情報を取得できる。",
+        "CISAの台帳では、58072はパストラバーサル、58073は別経路・チャネルを使う認証バイパスに分類され、連邦機関向けの是正期限を12月19日とした。Veeamは影響範囲をService Provider Console 9.2以前と説明し、4件の脆弱性を9.3.0.35057で修正済みとしている。これはVeeam Backup & Replication単体ではなく、Service Provider Consoleが対象である。",
+        "KEVは悪用を確認した脆弱性の台帳であるが、CISAは既知ランサムウェアキャンペーンでの利用を両件ともUnknownとしている。個別環境の侵害有無も台帳にはない。対象のサービスプロバイダーは、修正版の適用状況と、管理サーバー・管理対象エージェントに関わる事象を別途確認する必要がある。"
+      ],
+      "comment": "今回の新情報は、Veeamの修正済み脆弱性がCISAのKEVへ12月16日に追加された点である。58072は管理サーバーへの任意ファイル書き込みがリモートコード実行へ至り得る経路、58073は未認証者が管理対象エージェントを偽装して資格情報を取得できる経路で、どちらもService Provider Consoleの管理・エージェント間の信頼関係に関わる。Veeamは影響を9.2以前とし、9.3.0.35057で修正済みとする。CISAの台帳は既知ランサムウェア利用をUnknownとしており、個別の被害や特定の攻撃キャンペーンを示す資料ではない。",
+      "articleDetail": {
+        "conclusion": "Veeam Service Provider ConsoleのCritical脆弱性2件が12月16日にCISA KEVへ追加され、9.3.0.35057で修正済みとされる。",
+        "facts": [
+          "CVE-2026-58072とCVE-2026-58073は2026年12月16日にKEVへ追加された。",
+          "Veeamは影響範囲をService Provider Console 9.2以前、修正版を9.3.0.35057とした。"
+        ],
+        "background": [
+          "KEVはCISAが悪用を確認した脆弱性を収録する台帳である。"
+        ],
+        "explanation": [
+          "58072では任意ファイル書き込みが管理サーバー上のコード実行につながり得て、58073では未認証者が管理対象エージェントを偽装して資格情報を取得できる。"
+        ],
+        "implications": [
+          "Service Provider Consoleを使うサービスプロバイダーは、9.2以前の管理サーバーと管理対象エージェントを伴う環境で修正版・緩和策の適用状況を確認する。"
+        ],
+        "caveats": [
+          "CISAは既知ランサムウェアキャンペーンでの利用をUnknownとし、個別環境の侵害有無も示していない。"
+        ],
+        "nextChecks": [
+          "対象環境の版が9.3.0.35057へ更新済みか、CISA台帳の追加情報やVeeamの追補が出るかを確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Veeam Service Provider Console 9.2以前を運用するサービスプロバイダーは、CISAの12月19日期限に対する修正版・緩和策の適用状況を確認します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "CISAが実悪用確認済みの台帳へ2件を追加し、Veeamが影響版と修正版を示しているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-25T00:00:00.000Z",
+        "reason": "対象期間開始前の12月16日にCISA KEVへ追加された。前回12月18日版には、このKEV追加の続報が掲載されていなかったため回収する。",
+        "currentNewsValue": "CISAが12月16日にKEVへ追加した事実は、既掲載の修正版案内に対する実質的な運用上の更新である。"
+      },
+      "followUp": {
+        "type": "substantive-update",
+        "previousArticleId": "2026-12-11-veeam-service-provider-console-critical-2",
+        "originalEditionDate": "2026-12-11",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "developments": [
+          "CISAがCVE-2026-58072とCVE-2026-58073を12月16日にKEVへ追加した。"
+        ]
+      },
+      "relatedArticleIds": [
+        "2026-12-11-veeam-service-provider-console-critical-2"
+      ],
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-25T00:00:00.000Z",
+        "httpStatus": 200,
+        "note": "CISA KEV台帳とVeeam KB4893を確認"
+      },
+      "vcfReview": {
+        "products": [
+          "Veeam Service Provider Console"
+        ],
+        "versions": [
+          "9.2以前",
+          "9.3.0.35057"
+        ],
+        "affectedUsers": "Veeam Service Provider Console 9.2以前を使い、管理サーバーと管理対象エージェントを運用するサービスプロバイダー。",
+        "operationalImpact": "CISA KEV追加を受け、管理サーバーのコード実行と管理対象エージェントの資格情報取得につながる2件について、修正版または緩和策の適用状況を確認する必要がある。",
+        "knownConstraints": [
+          "CISAは既知ランサムウェアキャンペーンでの利用をUnknownとしている。",
+          "個別環境の侵害有無はCISA KEV台帳には記録されず、環境ごとの確認が必要になる。"
+        ],
+        "officialSources": [
+          "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+          "https://www.veeam.com/kb4893"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "CISAはCVE-2026-58072とCVE-2026-58073を2026年12月16日にKEVへ追加した。",
+            "Veeamは両件を含む脆弱性を9.3.0.35057で修正済みとした。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "Veeamの追補とCISA KEV台帳の追加情報、対象環境の更新状況を確認する。"
+        ]
+      }
+    }
+  ]
+}
