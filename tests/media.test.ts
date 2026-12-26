@@ -34,6 +34,24 @@ describe('media publishing', () => {
     assertPronunciationContinuity(dictionary);
   });
 
+  it('keeps the December 25 audited names and compounds whole', () => {
+    const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
+    const readings = {
+      'NEWS NNN': 'ニュースエヌエヌエヌ', NEWS: 'ニュース', NNN: 'エヌエヌエヌ',
+      FrontierCode: 'フロンティアコード', Rawhide: 'ローハイド', Starlink: 'スターリンク', NASA: 'ナサ',
+      'Sony Pictures Entertainment Inc': 'ソニーピクチャーズエンタテインメントインク',
+      'Arad Productions': 'アラドプロダクションズ', 'Apple Silicon': 'アップルシリコン',
+      Blackwell: 'ブラックウェル', PowerCMS: 'パワーシーエムエス', SQLite: 'エスキューライト',
+      iPhone: 'アイフォーン', iPad: 'アイパッド', iPadOS: 'アイパッドオーエス',
+      'Entra ID': 'エントラアイディー', 'Smart Data Platform': 'スマートデータプラットフォーム',
+      SDPF: 'エスディーピーエフ', VLA: 'ブイエルエー', LOFAR: 'ローファー',
+    };
+    for (const [surface, reading] of Object.entries(readings)) {
+      expect(applyPronunciations(surface, dictionary)).toBe(reading);
+    }
+    assertPronunciationContinuity(dictionary);
+  });
+
   it('keeps the December 18 audited names and compounds whole', () => {
     const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
     const readings = {
@@ -50,10 +68,10 @@ describe('media publishing', () => {
     assertPronunciationContinuity(dictionary);
   });
 
-  it('audits the December 18, December 11 and December 4 synthesis plans without residual Latin fragments', async () => {
+  it('audits the December 25, December 18, December 11 and December 4 synthesis plans without residual Latin fragments', async () => {
     const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
     const config = await readVoicevoxConfig();
-    for (const date of ['2026-12-18', '2026-12-11', '2026-12-04']) {
+    for (const date of ['2026-12-25', '2026-12-18', '2026-12-11', '2026-12-04']) {
       const edition = await readEdition(date);
       const plan = buildNarrationPlan(edition, config.cast, config.credit, config.spokenCredit);
       const texts = plan.segments.map((segment) => segment.text);

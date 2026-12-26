@@ -198,7 +198,7 @@ export function checkArticle(article: ArticleLike): { violations: string[]; warn
   }
   const status = classifyPublishedAt(article.publishedAt, article.publishedAtPrecision);
   let placeholderSuspect = false;
-  if (status === 'placeholder-suspect') placeholderSuspect = true;
+  if (status === 'placeholder-suspect' || status === 'date-only') placeholderSuspect = true;
   else if (status === 'missing' || status === 'invalid') violations.push(`publishedAt が未確定です（${status}）: ${label}`);
   return { violations, warnings, placeholderSuspect };
 }
@@ -258,6 +258,7 @@ async function main(): Promise<void> {
     const violations: string[] = [];
     const warnings: string[] = [];
     const suspects: ArticleLike[] = [];
+    const publishedAtResults: Array<{ id: string; publishedAt: string; extractedAt: string | null; verdict: string; note?: string }> = [];
     let checked = 0;
     for (const file of files) {
       const article = JSON.parse(readFileSync(join(dir, file), 'utf8')) as ArticleLike;
@@ -278,14 +279,16 @@ async function main(): Promise<void> {
         [{ id: article.id ?? label, sourceUrl: article.sourceUrl ?? '', publishedAt: article.publishedAt ?? '' }],
         fetchText,
       );
+      publishedAtResults.push(result);
       if (result.verdict === 'mismatch') violations.push(`publishedAt が一次資料の表示時刻と一致しません（記事: ${article.publishedAt} / 抽出: ${result.extractedAt}）: ${label}`);
       else if (result.verdict === 'unverifiable') warnings.push(`publishedAt が 00:00:00 の仮置きの疑いで、一次資料から照合できませんでした: ${label}`);
     }
-    if (options.json) console.log(JSON.stringify({ mode: 'post-batch', date: options.date, checked, violations, warnings }, null, 2));
+    if (options.json) console.log(JSON.stringify({ mode: 'post-batch', date: options.date, checked, violations, warnings, publishedAtResults }, null, 2));
     else {
       console.log(`post-batch ゲート（${options.date}、${checked} 件）: 違反 ${violations.length} 件 / 警告 ${warnings.length} 件`);
       for (const v of violations) console.log(`  違反: ${v}`);
       for (const w of warnings) console.log(`  警告: ${w}`);
+      for (const result of publishedAtResults) console.log(`  日時照合: ${result.id} ${result.verdict}（抽出: ${result.extractedAt ?? "なし"}）`);
     }
     process.exit(violations.length > 0 ? 2 : 0);
   }

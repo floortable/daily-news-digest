@@ -138,4 +138,9 @@ describe('checkArticle', () => {
     expect(result.placeholderSuspect).toBe(true);
     expect(result.violations).toEqual([]);
   });
+  it('日付精度の明示があっても一次資料との照合対象とする', () => {
+    const result = checkArticle({ id: 'date-only', publishedAt: '2026-12-03T00:00:00+09:00', publishedAtPrecision: 'date' });
+    expect(result.placeholderSuspect).toBe(true);
+  });
+
 });
