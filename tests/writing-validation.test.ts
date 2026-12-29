@@ -109,3 +109,32 @@ it('他記事のアンカー文の混入のみを検出する', () => {
   items[1].article.comment = `説明です。${sentence}`;
   expect(collectCrossArticleAnchorErrors(items).join('\n')).toContain('記事 b の comment に他記事 a');
 });
+
+describe('留保だけの文の検出（2026-12-29 本人指摘の回帰）', () => {
+  const boj = () => JSON.parse(readFileSync('data/daily/2026-12-25.json', 'utf8')).articles
+    .find((article: { id: string }) => article.id === '2026-12-25-boj-rate-1-5');
+
+  it('日銀記事の留保列挙を2027-01-01版以降で止める', () => {
+    const errors = collectSingleArticleGateErrors(boj(), '2027-01-01').join('\n');
+    expect(errors).toContain('概要第3段落が「分からないこと」の列挙だけ');
+    expect(errors).toContain('解説を留保や「読むべき」列挙で閉じられません');
+    expect(errors).toContain('具体情報を増やさない留保文が記事内に');
+    expect(errors).toContain('字数下限300字を留保文で満たせません');
+    expect(errors).toContain('caveat-only filler');
+    // 公開済みの2026-12-25版には遡及しない
+    expect(collectSingleArticleGateErrors(boj(), '2026-12-25').join('\n')).not.toContain('留保');
+  });
+
+  it('発表済みの波及を具体値で書けば通る', () => {
+    const article = boj();
+    article.summary[2] = '三菱UFJ銀行とみずほ銀行は12月18日に短期プライムレートを2.625％から2.875％へ、円普通預金金利を0.50％から0.60％へ引き上げると発表し、いずれも2027年2月1日に改定する。三井住友銀行も12月24日に短期プライムレートの2.875％への引き上げを発表し、実施は2027年2月8日である。';
+    article.comment = article.comment.replace(/一方、報道上の約31年ぶり[\s\S]*$/u,
+      '反対した浅田委員はこれまでの利上げの累積的な影響の見極めを、佐藤委員は経済・物価の上下双方向の不確実性を理由に据え置きを求めた。植田総裁は引き続き利上げを続ける方向を示しつつ、タイミングとペースに予断はないとした。次回会合は2027年1月21日から22日で、展望レポートも公表される。変動金利の基準は短期プライムレートに連動するため、2月改定の0.25ポイント上昇が住宅ローン基準金利へ届く経路が今回の家計への波及の本体である。');
+    article.articleDetail.caveats = ['2027年1月21日から22日の次回会合で追加利上げが決まるかは、展望レポートの物価見通し次第である。'];
+    article.narration.script[1] = '三菱UFJ銀行とみずほ銀行は、短期プライムレートを2.875％へ、円普通預金金利を0.60％へ、2027年2月1日に引き上げると発表しました。三井住友銀行の短期プライムレート改定は2月8日です。';
+    article.englishVersion.summary[2] = 'MUFG Bank and Mizuho Bank announced on December 18 that they will raise their short-term prime rate from 2.625% to 2.875% and their ordinary yen deposit rate from 0.50% to 0.60% on February 1, 2027. Sumitomo Mitsui Banking Corporation announced a prime-rate rise to 2.875% effective February 8.';
+    const errors = collectSingleArticleGateErrors(article, '2027-01-01').join('\n');
+    expect(errors).not.toContain('留保');
+    expect(errors).not.toContain('caveat-only');
+  });
+});

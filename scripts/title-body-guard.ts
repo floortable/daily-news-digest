@@ -18,8 +18,10 @@ export interface GuardArticle {
     facts: string[];
     explanation: string[];
     implications: string[];
+    caveats?: string[];
     nextChecks: string[];
   };
+  englishVersion?: { summary: string[]; comment: string };
   narration?: {
     script?: string[];
     result?: string;
