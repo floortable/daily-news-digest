@@ -1879,5 +1879,11 @@
   "virtio-net": "バーティオネット",
   "virtiofs": "バーティオエフエス",
   "vhost-net": "ブイホストネット",
-  "vncterm": "ブイエヌシーターム"
+  "vncterm": "ブイエヌシーターム",
+  "Fairwind": "フェアウィンド",
+  "CodeMender": "コードメンダー",
+  "Wiz Red Agent": "ウィズレッドエージェント",
+  "Quantum CatDV": "クオンタムキャットディーブイ",
+  "Quantum CatDV Server": "クオンタムキャットディーブイサーバー",
+  "xterm.js": "エックスタームジェイエス"
 }

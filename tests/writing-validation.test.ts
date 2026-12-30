@@ -138,3 +138,59 @@ describe('留保だけの文の検出（2026-12-29 本人指摘の回帰）', ()
     expect(errors).not.toContain('caveat-only');
   });
 });
+
+describe('留保ゲートの迂回対策', () => {
+  it('言い換えと無関係な数字を検出し、具体的な事実と条件付き結論を通す', async () => {
+    const { isGenericCaveatSentence } = await import('../src/lib/writing-validation');
+    for (const sentence of [
+      '今後の動向を注視する必要がある。', '現時点では明らかになっていない。',
+      '詳細は今後明らかになる見通し。', '各社の対応が焦点となる。',
+      '先行きは不透明だ。', '影響の範囲は見通せない。',
+      '2027年の先行きは不透明だ。', '対象は3社で、影響の範囲は見通せない。',
+      'The outlook remains uncertain.', 'It is not yet clear.', 'Details have not yet been announced.',
+    ]) expect(isGenericCaveatSentence(sentence), sentence).toBe(true);
+    for (const sentence of [
+      '日銀は金利を0.25ポイント引き上げたが、先行きは不透明だ。',
+      '金利が上がる場合は住宅ローンの返済額が増えるため、影響の範囲は見通せない。',
+      'The bank announced a 0.25% increase, although the outlook remains uncertain.',
+    ]) expect(isGenericCaveatSentence(sentence), sentence).toBe(false);
+  });
+
+  it('詳細欄と台本の別欄に分けた留保を数え、1回の留保は許容する', async () => {
+    const { collectArticleQualityErrors } = await import('../src/lib/writing-validation');
+    const article = healthyArticle();
+    article.articleDetail.nextChecks = ['今後の動向を注視する必要がある。'];
+    article.articleDetail.implications = ['影響の範囲は見通せない。'];
+    expect(collectArticleQualityErrors(article, '2027-01-01').some(e => e.message.includes('留保文が記事内に'))).toBe(true);
+    article.articleDetail.implications = ['影響を受ける利用者は契約を変更できる。'];
+    article.narration = { analysis: ['先行きは不透明だ。'] };
+    expect(collectArticleQualityErrors(article, '2027-01-01').some(e => e.message.includes('留保文が記事内に'))).toBe(true);
+    article.narration = undefined;
+    expect(collectArticleQualityErrors(article, '2027-01-01').some(e => e.message.includes('留保文が記事内に'))).toBe(false);
+  });
+
+  it('概要の任意段落と英語の複数文、解説末尾を検査する', async () => {
+    const { collectArticleQualityErrors } = await import('../src/lib/writing-validation');
+    const article = healthyArticle();
+    article.summary[0] = '先行きは不透明だ。';
+    article.englishVersion = { summary: ['It is not yet clear. The outlook remains uncertain.', 'A concrete fact.', 'A further fact.'], comment: 'The bank announced the decision. Details have not yet been announced.' };
+    const errors = collectArticleQualityErrors(article, '2027-01-01');
+    expect(errors.some(e => e.field === 'summary.0' && e.message.includes('留保だけ'))).toBe(true);
+    expect(errors.some(e => e.field === 'englishVersion.summary.0' && e.message.includes('caveat-only'))).toBe(true);
+    expect(errors.some(e => e.field === 'englishVersion.comment' && e.message.includes('cannot end'))).toBe(true);
+    expect(errors.some(e => e.message.includes('3文あります'))).toBe(true);
+  });
+
+  it('版ガードと版スキーマにも版日付に応じて伝播する', async () => {
+    const { collectEditionGateErrors } = await import('../scripts/title-body-guard');
+    const { editionSchema } = await import('../src/lib/schema');
+    const edition = JSON.parse(readFileSync('data/daily/2026-12-25.json', 'utf8'));
+    const article = edition.articles.find((item: { id: string }) => item.id === '2026-12-25-boj-rate-1-5');
+    expect(collectEditionGateErrors({ date: '2027-01-01', articles: [article] }).join('\n')).toContain('留保文が記事内に');
+    expect(collectEditionGateErrors({ date: '2026-12-31', articles: [article] }).join('\n')).not.toContain('留保文が記事内に');
+    edition.date = '2027-01-01';
+    const result = editionSchema.safeParse(edition);
+    expect(result.success).toBe(false);
+    if (!result.success) expect(result.error.issues.some(issue => issue.message.includes('留保文が記事内に'))).toBe(true);
+  });
+});

@@ -26,13 +26,17 @@ export interface ArticleQualityArticle extends WritingLengthArticle {
   attentionAnalysis?: { whyNotable: string };
   articleDetail?: {
     facts: string[];
+    background?: string[];
+    conclusion?: string;
     explanation: string[];
     implications: string[];
     caveats?: string[];
     nextChecks: string[];
   };
   englishVersion?: { summary: string[]; comment: string };
-  narration?: { script?: string[] } | null;
+  narration?: { script?: string[]; result?: string; detail?: string[]; learning?: string[]; analysis?: string[];
+    anticipatedQuestions?: Array<{ question: string; answer: string }>;
+    questionResearch?: Array<{ question: string; findings: string[] }> } | null;
 }
 
 export interface ArticleQualityError {
@@ -67,21 +71,27 @@ const genericCaveatPatterns = [
   /(?:時期|回数|幅|時期・回数)[^。]{0,24}(?:未確定|確定していない)/u,
   /(?:同じ幅|一律|直ちに)[^。]{0,32}(?:わけではない|決定ではない|動くものではない)/u,
   /(?:波及|影響)(?:し得る|を受け得る|する可能性がある)/u,
-  /remains? (?:undisclosed|undetermined|unclear)/iu,
+  /(?:今後の動向を注視|現時点では明らかになっていない|詳細は今後明らかになる|各社の対応が焦点|先行きは不透明|影響の範囲は見通せない)/u,
+  /(?:動向|推移|対応)を(?:注視|見守る)(?:する)?必要/u,
+  /(?:詳細|影響|先行き|見通し|対応|範囲)[^。]{0,20}(?:不透明|見通せない|明らかになっていない|未公表)/u,
+  /remains? (?:undisclosed|undetermined|unclear|uncertain|unknown|to be seen)/iu,
+  /(?:it is (?:not yet clear|unclear|unknown)|details? (?:have|has) not (?:yet )?been (?:announced|disclosed)|the (?:outlook|impact|extent) is uncertain|(?:future|further) developments? (?:will|must|need to) be (?:watched|monitored)|companies' responses? (?:will|may) be (?:the )?focus)/iu,
   /does not automatically/iu,
   /(?:pass-through|timing|extent) depends on/iu,
 ];
-const concreteAnchorPattern = /\d[^。]{0,12}(?:％|%|円|ドル|日|月|年|倍|件|人|ポイント)/u;
+// 数字を添えるだけでは免除しない。確定した変化や、条件と帰結を持つ文を残す。
+const concreteFactPattern = /(?:\d+(?:[.,]\d+)?\s*(?:％|%|円|ドル|日|月|年|倍|件|人|ポイント)[^。]{0,45}(?:引き上げ|引き下げ|改定|発表|実施|増加|減少|成立|適用|公表)|(?:announced|raised|lowered|increased|reduced|effective)\b[^.!?]{0,80}\d|\d[^.!?]{0,60}(?:%|percent)[^.!?]{0,50}\b(?:increased|decreased|rose|fell))/iu;
+const conditionalConclusionPattern = /(?:なら|場合は|場合には|ときは)[^。]{1,35}(?:増える|減る|上がる|下がる|適用される|必要になる|となる|できる|変わる)|\bif\b[^.!?]{1,80}\b(?:will|would|can)\b/iu;
 
 export function isGenericCaveatSentence(sentence: string): boolean {
   const text = sentence.trim();
   if (!text) return false;
   if (readerInstructionPattern.test(text)) return true;
   if (!genericCaveatPatterns.some((pattern) => pattern.test(text))) return false;
-  return !concreteAnchorPattern.test(text);
+  return !concreteFactPattern.test(text) && !conditionalConclusionPattern.test(text);
 }
 
-const splitSentences = (text: string) => (text.match(/[^。！？!?]+[。！？!?]?/gu) ?? []).map((item) => item.trim()).filter(Boolean);
+const splitSentences = (text: string) => (text.match(/(?:\d+\.\d+|[^。！？!?.]|\.(?=\d))+[。！？!?.]?/gu) ?? []).map((item) => item.trim()).filter(Boolean);
 
 /** 2027-01-01版以降、留保文の重ね置きと留保による字数充足を止める。公開済み版には遡及しない。 */
 export const GENERIC_CAVEAT_ENFORCEMENT_DATE = '2027-01-01';
@@ -89,38 +99,63 @@ export const GENERIC_CAVEAT_ENFORCEMENT_DATE = '2027-01-01';
 function collectGenericCaveatErrors(article: ArticleQualityArticle, editionDate: string): ArticleQualityError[] {
   if (editionDate < GENERIC_CAVEAT_ENFORCEMENT_DATE) return [];
   const errors: ArticleQualityError[] = [];
+  const detail = article.articleDetail;
+  const narration = article.narration;
   const fields: Array<[string, string]> = [
     ...article.summary.map((text, index) => [`summary.${index}`, text] as [string, string]),
     ['comment', article.comment],
-    ...(article.articleDetail?.caveats ?? []).map((text, index) => [`articleDetail.caveats.${index}`, text] as [string, string]),
-    ...(article.narration?.script ?? []).map((text, index) => [`narration.script.${index}`, text] as [string, string]),
+    ...(['facts', 'background', 'explanation', 'implications', 'caveats', 'nextChecks'] as const).flatMap((key) =>
+      (detail?.[key] ?? []).map((text, index) => [`articleDetail.${key}.${index}`, text] as [string, string])),
+    ['articleDetail.conclusion', detail?.conclusion ?? ''],
+    ...(['script', 'detail', 'learning', 'analysis'] as const).flatMap((key) =>
+      (narration?.[key] ?? []).map((text, index) => [`narration.${key}.${index}`, text] as [string, string])),
+    ['narration.result', narration?.result ?? ''],
+    ...(narration?.anticipatedQuestions ?? []).flatMap((item, index) => [
+      [`narration.anticipatedQuestions.${index}.question`, item.question] as [string, string],
+      [`narration.anticipatedQuestions.${index}.answer`, item.answer] as [string, string],
+    ]),
+    ...(narration?.questionResearch ?? []).flatMap((item, index) => [
+      [`narration.questionResearch.${index}.question`, item.question] as [string, string],
+      ...item.findings.map((text, i) => [`narration.questionResearch.${index}.findings.${i}`, text] as [string, string]),
+    ]),
   ];
-  const flagged: Array<{ field: string; sentence: string }> = [];
-  for (const [field, text] of fields) {
-    for (const sentence of splitSentences(text)) {
-      if (isGenericCaveatSentence(sentence)) flagged.push({ field, sentence });
+  const englishFields: Array<[string, string]> = [
+    ...(article.englishVersion?.summary ?? []).map((text, index) => [`englishVersion.summary.${index}`, text] as [string, string]),
+    ['englishVersion.comment', article.englishVersion?.comment ?? ''],
+  ];
+  // 翻訳を日本語本文と合算せず、各言語で一回までを許容する。
+  for (const group of [fields, englishFields]) {
+    const flagged = group.flatMap(([field, text]) => splitSentences(text)
+      .filter(isGenericCaveatSentence).map((sentence) => ({ field, sentence })));
+    if (flagged.length >= 2) {
+      errors.push({ field: flagged[0].field, message: `具体情報を増やさない留保文が記事内に${flagged.length}文あります（${flagged.map((item) => item.field).join('、')}）。未確定事項は原則1回にまとめ、残りは具体事実か条件付き結論に置き換えるか削除してください` });
     }
   }
-  const thirdParagraph = article.summary[2] ? splitSentences(article.summary[2]) : [];
-  if (thirdParagraph.length && thirdParagraph.every(isGenericCaveatSentence)) {
-    errors.push({ field: 'summary.2', message: '概要第3段落が「分からないこと」の列挙だけです。適用範囲の具体事実（誰に・いつから・いくら）か、発表済みの波及・次の具体日程に置き換えてください' });
-  }
+  article.summary.forEach((paragraph, index) => {
+    const sentences = splitSentences(paragraph);
+    if (sentences.length && sentences.every(isGenericCaveatSentence)) {
+      errors.push({ field: `summary.${index}`, message: index === 2 ? '概要第3段落が「分からないこと」の列挙だけです。適用範囲の具体事実に置き換えてください' : '概要段落が留保だけです。具体事実に置き換えてください' });
+    }
+  });
   const commentSentences = splitSentences(article.comment);
   const lastComment = commentSentences.at(-1);
   if (lastComment && isGenericCaveatSentence(lastComment)) {
     errors.push({ field: 'comment', message: `解説を留保や「読むべき」列挙で閉じられません: ${lastComment}` });
-  }
-  if (flagged.length >= 3) {
-    errors.push({ field: 'comment', message: `具体情報を増やさない留保文が記事内に${flagged.length}文あります（${flagged.map((item) => item.field).join('、')}）。未確定事項は原則1回にまとめ、残りは具体事実か条件付き結論に置き換えるか削除してください` });
   }
   const effectiveCommentLength = commentSentences.filter((sentence) => !isGenericCaveatSentence(sentence)).join('').length;
   const minimumCommentLength = article.top5Rank !== null ? 300 : 150;
   if (effectiveCommentLength < minimumCommentLength) {
     errors.push({ field: 'comment', message: `解説の字数下限${minimumCommentLength}字を留保文で満たせません（留保を除くと${effectiveCommentLength}字）。固有素材を増やしてください` });
   }
-  const englishThird = article.englishVersion?.summary[2] ? splitSentences(article.englishVersion.summary[2]) : [];
-  if (englishThird.length && englishThird.every(isGenericCaveatSentence)) {
-    errors.push({ field: 'englishVersion.summary.2', message: 'English summary paragraph 3 is caveat-only filler; replace it with concrete scope facts or announced follow-through' });
+  article.englishVersion?.summary.forEach((paragraph, index) => {
+    const sentences = splitSentences(paragraph);
+    if (sentences.length && sentences.every(isGenericCaveatSentence)) {
+      errors.push({ field: `englishVersion.summary.${index}`, message: 'English summary paragraph is caveat-only filler; replace it with concrete facts' });
+    }
+  });
+  const englishComment = splitSentences(article.englishVersion?.comment ?? '');
+  if (englishComment.length && isGenericCaveatSentence(englishComment[englishComment.length - 1])) {
+    errors.push({ field: 'englishVersion.comment', message: 'English comment cannot end with a generic caveat' });
   }
   return errors;
 }

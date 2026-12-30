@@ -52,6 +52,23 @@ describe('media publishing', () => {
     assertPronunciationContinuity(dictionary);
   });
 
+  it('keeps the remaining December 25 audited names whole', () => {
+    const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
+    const readings = {
+      Fairwind: 'フェアウィンド', CodeMender: 'コードメンダー',
+      'Wiz Red Agent': 'ウィズレッドエージェント',
+      'Quantum CatDV': 'クオンタムキャットディーブイ',
+      'Quantum CatDV Server': 'クオンタムキャットディーブイサーバー',
+      'xterm.js': 'エックスタームジェイエス',
+    };
+    for (const [surface, reading] of Object.entries(readings)) {
+      expect(applyPronunciations(surface, dictionary)).toBe(reading);
+      expect(findUnpronouncedLatinTerms(surface, dictionary)).toEqual([]);
+      expect(findUnpronouncedLatinCompoundTerms(surface, dictionary)).toEqual([]);
+    }
+    assertPronunciationContinuity(dictionary);
+  });
+
   it('keeps the December 18 audited names and compounds whole', () => {
     const dictionary = JSON.parse(readFileSync('config/pronunciations.json', 'utf8'));
     const readings = {

@@ -32,6 +32,14 @@ export interface GuardArticle {
 }
 
 export interface GuardEdition { date: string; articles: GuardArticle[]; strictNarration?: boolean; }
+
+export function collectEditionGateErrors(edition: GuardEdition): string[] {
+  return [
+    ...collectTitleBodyErrors(edition),
+    ...edition.articles.flatMap((article) => collectArticleQualityErrors(article, edition.date)
+      .map((error) => `${edition.date}: 記事 ${article.id} の ${error.field}: ${error.message}`)),
+  ];
+}
 export interface AlignmentResult {
   articleId: string;
   tokens: string[];
@@ -180,7 +188,7 @@ async function main(): Promise<void> {
   }
   const errors = single
     ? collectSingleArticleGateErrors(parsed, edition.date, anchor)
-    : collectTitleBodyErrors(edition);
+    : collectEditionGateErrors(edition);
   if (errors.length) throw new Error(errors.join('\n'));
   console.log(`${edition.date}: 全${edition.articles.length}記事の見出しと本文の題材一致を確認しました。`);
 }
