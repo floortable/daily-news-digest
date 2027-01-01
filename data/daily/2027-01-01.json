@@ -1,0 +1,3048 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T08:17:35+09:00",
+  "selectionShortfallReason": "一般24件は通常目安25件を1件下回る。全156候補・findings71件・dropped37件・前回未採用残件を評価し、B2上限13Mと総量18Mに合わせて36件（一般24・仕事12）に制限。一般の技術・セキュリティは5/24（20.8%）。分野の穴埋めはせず、重大基準を満たすGrafana・HPE・SMB・漏えい等も即時対応の優先順位で理由付き保留。",
+  "contentCompliance": {
+    "policyVersion": 2,
+    "summariesAreOriginal": true,
+    "copiedBody": false,
+    "copiedImages": false,
+    "quotationsReviewed": true,
+    "sourceTermsReviewed": true,
+    "explanationsReviewed": true
+  },
+  "monitoringReview": {
+    "policyVersion": 1,
+    "checkedAt": "2027-01-01T08:17:35+09:00",
+    "entries": [
+      {
+        "sourceId": "discovery-global-social",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:56:43.806Z",
+        "note": "HNと海外ソーシャルを確認し、ChatGPT Desktopプライバシー主張、Grok 5、米予測市場法などを候補化した。Reddit・Lobsters・Bluesky・Mastodon単独では日時確定できる追加候補が得られなかった。",
+        "evidenceUrls": [
+          "https://news.ycombinator.com/",
+          "https://www.reddit.com/",
+          "https://lobste.rs/",
+          "https://bsky.app/",
+          "https://mastodon.social/explore"
+        ]
+      },
+      {
+        "sourceId": "discovery-japan-social",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:56:47.249Z",
+        "note": "はてなブックマーク年間ランキング、GIGAZINE年間ランキングなどを候補化した。Togetter単独で日時確定できる新規まとめは追加できなかった。",
+        "evidenceUrls": [
+          "https://b.hatena.ne.jp/hotentry/all",
+          "https://togetter.com/",
+          "https://gigazine.net/"
+        ]
+      },
+      {
+        "sourceId": "discovery-video-culture",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:56:51.227Z",
+        "note": "YouTube、TikTok、ニコニコを確認した。TikTokは実質確認できず、YouTubeトレンド上位はゲーム・音楽・配信中心で日時確定できる個別候補は得られなかった。",
+        "evidenceUrls": [
+          "https://www.youtube.com/feed/trending",
+          "https://www.tiktok.com/",
+          "https://www.nicovideo.jp/ranking/genre/all"
+        ]
+      },
+      {
+        "sourceId": "discovery-general-reporting",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:56:53.544Z",
+        "note": "Reuters/AP/BBCと日本の主要報道・一次発表を確認し、2027年度予算案、全日本フィギュア、日経平均大納会など34件を候補化した。",
+        "evidenceUrls": [
+          "https://www.bbc.com/news"
+        ]
+      },
+      {
+        "sourceId": "ai-openai",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:56:57.351Z",
+        "note": "OpenAI公式を確認しCodex Cloud iPhone/iPadライブプレビュー等を候補化した。",
+        "evidenceUrls": [
+          "https://openai.com/news/",
+          "https://platform.openai.com/docs/changelog",
+          "https://status.openai.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-anthropic",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:56:59.501Z",
+        "note": "Anthropic公式を確認しClaude Desktopデバイス検査終了の公式説明を候補化した。",
+        "evidenceUrls": [
+          "https://www.anthropic.com/news",
+          "https://status.anthropic.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-google",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:04.187Z",
+        "note": "Google公式を確認しGeminiテスト環境侵害の公表、DeepMind暗号解読セーフガードを候補化した。",
+        "evidenceUrls": [
+          "https://deepmind.google/discover/blog/",
+          "https://blog.google/technology/ai/",
+          "https://status.cloud.google.com/"
+        ]
+      },
+      {
+        "sourceId": "ai-microsoft-meta-nvidia",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:08.157Z",
+        "note": "Microsoft・Meta・NVIDIA公式を確認した。Microsoftの期間内公式新規発表は確認できず、NVIDIA SceneAnything等を候補化した。",
+        "evidenceUrls": [
+          "https://blogs.microsoft.com/ai/",
+          "https://ai.meta.com/blog/",
+          "https://blogs.nvidia.com/blog/category/deep-learning/"
+        ]
+      },
+      {
+        "sourceId": "ai-industry-operations",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:09.877Z",
+        "note": "AI企業の買収・資金調達・業界枠組みを確認し10件を候補化した。",
+        "evidenceUrls": [
+          "https://about.fb.com/news/",
+          "https://techcrunch.com/category/artificial-intelligence/"
+        ]
+      },
+      {
+        "sourceId": "vuln-cisa-nvd",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:11.464Z",
+        "note": "CISA KEVで期間内追加（vCenter、PaperCut、Trellix HX、SonicWall、HaloPSA等）を確認し、週次重大基準で候補化した。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "https://nvd.nist.gov/vuln"
+        ]
+      },
+      {
+        "sourceId": "vuln-cert-japan",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:14.690Z",
+        "note": "JVNフィードから国内脆弱性候補を抽出し週次重大基準で評価した。基準未満は台帳に理由付きで落とした。",
+        "evidenceUrls": [
+          "https://www.kb.cert.org/vuls/",
+          "https://www.jpcert.or.jp/at/",
+          "https://www.ipa.go.jp/security/security-alert/"
+        ]
+      },
+      {
+        "sourceId": "vuln-oss-cloud-vendors",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:19.268Z",
+        "note": "ベンダー告知を確認しMongoDB Ops Manager、Ansible Galaxy、ZeroTier等の重大脆弱性・事故を候補化した。",
+        "evidenceUrls": [
+          "https://github.com/advisories",
+          "https://msrc.microsoft.com/update-guide/",
+          "https://security.googleblog.com/",
+          "https://support.apple.com/en-us/100100"
+        ]
+      },
+      {
+        "sourceId": "vuln-machine-readable-feeds",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:20.973Z",
+        "note": "KEV・JVN等の機械可読フィードを巡回した。Rails SecurityとSekoiaは新規なしだった。",
+        "evidenceUrls": [
+          "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+          "https://jvn.jp/en/"
+        ]
+      },
+      {
+        "sourceId": "vuln-public-research-feeds",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:24.598Z",
+        "note": "Sekoia等の公開調査フィードと侵害報道を確認し、Zoho、Vail Resorts等の漏えい報道を評価した。",
+        "evidenceUrls": [
+          "https://blog.sekoia.io/",
+          "https://www.welivesecurity.com/en/",
+          "https://www.bleepingcomputer.com/feed/"
+        ]
+      },
+      {
+        "sourceId": "vuln-project-vendor-advisories",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:26.630Z",
+        "note": "主要ベンダーの個別告知を確認し、PaperCut、Trellix、SonicWall等の告知を評価した。",
+        "evidenceUrls": [
+          "https://discuss.rubyonrails.org/c/security-announcements/9",
+          "https://github.com/airbytehq/airbyte/security/advisories",
+          "https://www.zyxel.com/global/en/support/security-advisories"
+        ]
+      },
+      {
+        "sourceId": "vuln-synology",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:30.217Z",
+        "note": "Synology告知を確認した。期間内に週次基準を満たす新規は確認できなかった。",
+        "evidenceUrls": [
+          "https://www.synology.com/en-global/security/advisory"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:31.195Z",
+        "note": "vCenter CVE-2026-149566のKEV掲載（12/30、VMSA-2026-0012修正、期限2027-01-02）を続報として候補化した。新規VMSA番号の発行は確認できなかった。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VC"
+        ]
+      },
+      {
+        "sourceId": "vcf-vmsa-app-network-security",
+        "status": "failed",
+        "checkedAt": "2026-12-31T21:57:31.222Z",
+        "note": "bundle巡回は失敗した。代替検索でも期間内新規は確認できなかったが、ポータル本文の網羅確認は未了のため未確認として記録する。新着なしとは断定しない。",
+        "evidenceUrls": [
+          "https://support.broadcom.com/web/ecx/security-advisory?segment=VA"
+        ]
+      },
+      {
+        "sourceId": "vcf-kb-release-notes",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:32.981Z",
+        "note": "Broadcom KB本文はログイン必須で直接確認できず、集約経路で新規差分は確認できなかった。TechDocs・公式ブログ経路でAvi 22.1.x EOS等を候補化した。",
+        "evidenceUrls": [
+          "https://knowledge.broadcom.com/",
+          "https://techdocs.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-product-portfolio",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:33.339Z",
+        "note": "VMware公式ブログと製品発表を確認し、VCF Automation Terraform Provider 1.3.0、Avi 22.1.x EOS到来を候補化した。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/cloud-foundation/"
+        ]
+      },
+      {
+        "sourceId": "jp-gov-cyber-policy",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:36.360Z",
+        "note": "日本政府のサイバー政策経路を確認し、PQC移行2031年指示、マイナポータル関連不正アクセスを候補化した。",
+        "evidenceUrls": [
+          "https://www.cyber.go.jp/news/press/index.html",
+          "https://www.cyber.go.jp/council/cs/index.html",
+          "https://www.ipa.go.jp/pressrelease/index.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-status",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:37.173Z",
+        "note": "Broadcom Service Statusを確認した。期間内に緊急障害の新規は確認できなかった。",
+        "evidenceUrls": [
+          "https://status.broadcom.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-compatibility-lifecycle",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:39.601Z",
+        "note": "互換性・ライフサイクル経路を確認し、Avi 22.1.x EOS到来を候補化した。",
+        "evidenceUrls": [
+          "https://interopmatrix.vmware.com/Interoperability"
+        ]
+      },
+      {
+        "sourceId": "vcf-avi",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:41.251Z",
+        "note": "Avi経路を確認し、22.1.x全更新のEOS到来（12/31）を候補化した。Avi自体の新規VMSAは確認できなかった。",
+        "evidenceUrls": [
+          "https://knowledge.broadcom.com/",
+          "https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer.html"
+        ]
+      },
+      {
+        "sourceId": "vcf-vdefend",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:42.537Z",
+        "note": "vDefend・NSX・SSP経路を確認した。単体の新規VMSAは確認できず未確認として記録した。",
+        "evidenceUrls": [
+          "https://blogs.vmware.com/security/"
+        ]
+      },
+      {
+        "sourceId": "vcf-engineers-william-duncan",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:44.909Z",
+        "note": "William Lam・Duncan Eppingを確認した。期間内新規解説は確認できなかった。",
+        "evidenceUrls": [
+          "https://williamlam.com/",
+          "https://x.com/lamw",
+          "https://www.yellow-bricks.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-community-engineers",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:47.878Z",
+        "note": "実機検証エンジニア群とコミュニティを確認し、Ivo BeerensのMemory Tiering実測等を候補化した。網羅確認ではない。",
+        "evidenceUrls": [
+          "https://community.broadcom.com/vmware-cloud-foundation/home",
+          "https://www.reddit.com/r/vmware/",
+          "https://blogs.vmware.com/code/"
+        ]
+      },
+      {
+        "sourceId": "vcf-partners",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:57:56.676Z",
+        "note": "連携ベンダーを確認した。Veeam等の期間内重要変更は確認できなかった。",
+        "evidenceUrls": [
+          "https://www.veeam.com/blog/",
+          "https://docs.nvidia.com/datacenter/tesla/drivers/",
+          "https://www.dell.com/support/product-details/en-us/product/vmware-esxi-8.x/overview",
+          "https://support.hpe.com/"
+        ]
+      },
+      {
+        "sourceId": "vcf-competitors-migration",
+        "status": "checked",
+        "checkedAt": "2026-12-31T21:58:02.376Z",
+        "note": "競合・移行先を確認した。Nutanix・Proxmox・Hyper-V・OpenShift Virtualizationの期間内重要変更は確認できなかった。",
+        "evidenceUrls": [
+          "https://www.nutanix.com/blog",
+          "https://azure.microsoft.com/en-us/updates/",
+          "https://www.proxmox.com/en/about/press-releases"
+        ]
+      }
+    ],
+    "findings": [
+      {
+        "area": "security",
+        "articleId": "2027-01-01-trellix-hx-kev",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Trellix HX Consoleの認証回避3件が実悪用でKEV掲載、CVSS最大10.0",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2027-01-01-vcenter-kev-149566",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "title": "vCenter CVE-2026-149566が実悪用でKEV掲載、VMSA-2026-0012修正の適用が急務",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-papercut-kev",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "PaperCut NG/MF、標的攻撃を受け26.0.8／25.0.15を公開、4件がKEV掲載",
+        "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-google-testing-environment-breach",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Google、Geminiテスト環境への侵入でHydrogenとCarbonのコード流出を公表",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-sonicwall-sma-kev",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "SonicWall SMA1000 CVE-2026-152654が実悪用でKEV掲載",
+        "url": "https://www.sonicwall.com/support/notices/product-notice-sma-1000-series-12-4-3-firmware-affected-by-vulnerability/kA1VN000002vTyb0AE"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-mongodb-ops-manager-critical",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "MongoDB Ops Manager CVE-2026-155101、未認証でGlobal Owner奪取（CVSS 9.8）",
+        "url": "https://www.mongodb.com/resources/products/alerts"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-ansible-galaxy-incident",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "Ansible Galaxy侵害、部分復旧もトークン全無効化と改ざん証拠なし",
+        "url": "https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-zerotier-controller-incident",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "ZeroTier SaaS侵害、ホスト型コントローラー鍵の露出可能性",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-japan-pqc-transition",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "日本政府、優先情報システムのPQC移行を2031年までに指示",
+        "url": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html"
+      },
+      {
+        "area": "security",
+        "articleId": "2027-01-01-mynaportal-related-incident",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vuln-cisa-nvd",
+        "title": "マイナポータル関連システム不正アクセス、約30万人の個人情報漏えい可能性",
+        "url": "https://www.digital.go.jp/press/20261225_01/FAQ"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2027-01-01-vcfa-terraform-1-3",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "title": "VCF Automation Terraform Provider 1.3.0、Project・VPC・TGW等をIaC拡大",
+        "url": "https://github.com/vmware/terraform-provider-vcfa/releases/tag/v1.3.0"
+      },
+      {
+        "area": "vcf",
+        "articleId": "2027-01-01-avi-22-1-end-of-service",
+        "disposition": "included",
+        "reason": "週次重大基準（KEV掲載・実悪用・Critical級）またはVCF運用判断に直結するため掲載した。",
+        "severity": "critical",
+        "sourceId": "vcf-vmsa-cloud-foundation",
+        "title": "Avi 22.1.x全更新が12/31 EOS到来、32.1.5への移行条件",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/ReleaseAnnouncements/Avi-Load-Balancer-22-1-x-End-of-Life---End-of-Service-Announcement/38339"
+      },
+      {
+        "area": "vcf",
+        "disposition": "deferred",
+        "reason": "bundle巡回失敗。代替検索でも期間内新規は確認できなかったがポータル網羅確認は未了のため未確認。新着なしとは断定しない。",
+        "severity": "medium",
+        "sourceId": "vcf-vmsa-app-network-security",
+        "title": "Broadcom Application Networking and Security区分の新規VMSA確認不能",
+        "url": "https://support.broadcom.com/web/ecx/security-advisory?segment=VA",
+        "articleId": null
+      }
+    ]
+  },
+  "articles": [
+    {
+      "id": "2027-01-01-japan-budget-2027",
+      "title": "2027年度予算案151兆6587億円　防衛費と国債費が増加",
+      "sourceUrl": "https://news.infoseek.co.jp/article/tbs_3185744/",
+      "sourceName": "TBS NEWS DIG",
+      "publishedAt": "2026-12-25T20:58:00+09:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 1,
+      "summary": [
+        "政府は12月25日、2027年度の一般会計総額を151兆6587億円とする予算案を閣議決定した。前年度当初予算より29兆3495億円増え、3年連続で過去最大となる。政府は通常国会での成立を目指す。",
+        "財務省の概算では税収を99兆7610億円、新規国債に当たる公債金を39兆5120億円と見込む。歳出では社会保障関係費が40兆8864億円で前年度当初比1兆8305億円増、国債費が34兆6657億円で同3兆3900億円増となった。防衛関係費は13兆3891億円で約48％増える。",
+        "国債の利払い費を積算する金利は前年度の3.0％から3.9％に引き上げられ、利払い費は15兆9014億円となる。予算案には新設の一般会計投資枠7兆9080億円も含まれ、既存の経費だけでなく新たな投資も歳出を押し上げている。"
+      ],
+      "comment": "今回の増額は一つの費目で説明できない。新設された一般会計の投資枠7兆9080億円に加え、防衛関係費は前年度当初比約48％増の13兆3891億円、社会保障関係費は1兆8305億円増の40兆8864億円となった。国債費も3兆3900億円増え、利払いの積算金利は3.0％から3.9％へ上がった。金利上昇は将来の資金調達費用に影響する一方、当初予算の積算額は保有者への即時の支払増をそのまま示すものではない。歳入側では税収99兆7610億円を見込み、税外収入も組み合わせて39兆5120億円の公債金を充てる。国債発行を前年度当初の29兆5840億円と比べると増加しており、政府が用いる前年度当初と前々年度補正の合計41.3兆円との比較とは基準が異なる。歳出拡大と国債発行の関係は比較する年度と補正の範囲を揃えて読む必要がある。",
+      "articleDetail": {
+        "conclusion": "政府は2027年度一般会計151兆6587億円の予算案を閣議決定した。",
+        "facts": [
+          "税収は99兆7610億円、公債金は39兆5120億円を見込む。",
+          "防衛関係費は前年度当初比約48％増の13兆3891億円。"
+        ],
+        "background": [
+          "前年度当初予算は122兆3092億円だった。"
+        ],
+        "explanation": [
+          "国債費の積算金利を3.0％から3.9％へ引き上げ、利払い費は15兆9014億円となった。"
+        ],
+        "implications": [
+          "新設の一般会計投資枠7兆9080億円と社会保障、防衛、国債費の増額が歳出を押し上げる。"
+        ],
+        "caveats": [
+          "予算案は成立前であり、税収は政府の見積もりである。"
+        ],
+        "nextChecks": [
+          "2027年の通常国会での予算案審議と成立後の税収実績が見積もりを評価する材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "納税者と国債の投資家は、2027年度予算が国会で成立し、税収見積もりに沿って執行されるかによって歳出と借入の実績を判断することになります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "過去最大の一般会計であり、防衛費、社会保障費、国債費の増額が同時に計上されています。"
+      },
+      "englishVersion": {
+        "title": "Japan approves ¥151.7 trillion budget proposal as defense and debt costs rise",
+        "summary": [
+          "Japan's cabinet approved a ¥151.6587 trillion general-account budget proposal for fiscal 2027 on December 25. It is ¥29.3495 trillion above the previous initial budget and marks a third consecutive record. The government plans to seek passage in the regular Diet session.",
+          "The finance ministry projects ¥99.761 trillion in tax revenue and ¥39.512 trillion in bond proceeds. Social security spending rises ¥1.8305 trillion to ¥40.8864 trillion, while debt service rises ¥3.39 trillion to ¥34.6657 trillion. Defense spending rises about 48% to ¥13.3891 trillion.",
+          "The interest rate used to estimate debt payments rises from 3.0% to 3.9%, putting interest costs at ¥15.9014 trillion. A new ¥7.908 trillion general-account investment allocation also contributes to the increase."
+        ],
+        "comment": "The increase combines several distinct pressures. A new ¥7.908 trillion investment allocation sits alongside a roughly 48% rise in defense spending to ¥13.3891 trillion and a ¥1.8305 trillion rise in social security to ¥40.8864 trillion. Debt service increases ¥3.39 trillion as the assumed interest rate rises from 3.0% to 3.9%. The estimate does not mean that payments on every outstanding bond immediately change. On the revenue side, the government projects ¥99.761 trillion in taxes and ¥39.512 trillion in bond proceeds. The latter exceeds the previous initial budget's ¥29.584 trillion, even though it is below the government's comparison of ¥41.3 trillion when an earlier supplementary budget is included. Comparisons depend on which budgets are combined."
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "掲載本文と財務省予算概算を確認"
+      },
+      "narration": {
+        "script": [
+          "政府は2027年度の予算案を閣議決定しました。一般会計の総額は151兆6587億円で、3年連続の過去最大です。",
+          "税収は99兆7610億円、新たな国債は39兆5120億円を見込みます。国債費は34兆6657億円で、利払いの積算金利は前年度の3.0パーセントから3.9パーセントに引き上げられました。",
+          "財務省の資料では、地方交付税交付金なども前年度当初から4兆9118億円増え、25兆7896億円となっています。予算案は成立前で、税収は政府の見積もりです。"
+        ],
+        "sourceCheckedAt": "2026-12-31T23:11:37Z"
+      }
+    },
+    {
+      "id": "2027-01-01-chatgpt-desktop-privacy",
+      "title": "ChatGPTデスクトップ版、分析オフでも作業差分を送信　独立した実験で確認",
+      "sourceUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "sourceName": "Mooth",
+      "publishedAt": "2026-12-31T00:00:00+09:00",
+      "collectedAt": "2026-12-31T23:03:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "テクノロジー",
+        "セキュリティ"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": 2,
+      "summary": [
+        "セキュリティ企業Moothは12月31日、ChatGPTのデスクトップ版が学習とローカル分析を無効にした状態でも、Git作業領域の差分をOpenAIへ送信したと報告した。隔離したMacの仮想環境で合成ファイルを使い、短い挨拶だけで3ファイルが送られ、サーバーが1件を受理したという。",
+        "対象の版は26.1218.102019。Moothの解析では、分析設定を守るRust側とは別にElectron側の経路が差分を集め、1ターン最大1 MiBを送る。別の開発者も同じ版のLinux環境で合成データを用い、分析オフを含む4件の送信にHTTP 200が返ったと報告した。",
+        "Moothによれば、対象経路は機能フラグが有効な非ZDRのChatGPTログインで動き、未コミットの追跡ファイルやGitの無視対象外の新規ファイルを含む。OpenAI担当者は6月に導入された不具合と機能停止、受信データの未使用を説明したと報じられた。"
+      ],
+      "comment": "問題の境界は、モデルに渡す指示と、別系統の分析イベントに入る作業ツリーとの差にある。MoothのMac実験では、Codexがファイルを編集せず、モデルへの通信にもローカルコードを含めなかった一方、分析用の送信には合成ファイル3件が入っていた。Linuxの独立実験でも、指示とは無関係な既存変更やターン間に手で作ったファイルが送られ、Gitで無視した対照ファイルは含まれなかった。これは学習設定をオフにしたことと、分析目的の送信が止まることが別の制御であると示す。OpenAIの未使用という説明はサーバー側の扱いに関するもので、HTTP 200を観測した実験だけでは保持期間や利用を検証できない。Moothの解析ではスタンドアロンCLIやAPIキー利用はこの経路の対象外であり、機密リポジトリを扱うチームにとって、ログイン方法と実際の送信経路を分けて管理する必要性が明確になった。",
+      "articleDetail": {
+        "conclusion": "ChatGPTデスクトップ版の実験で、分析を無効にしても作業差分が分析エンドポイントに送信された。",
+        "facts": [
+          "MoothのMac実験では合成ファイル3件を含むイベントが受理された。",
+          "Linuxでの独立実験では4件がHTTP 200を受け、うち3件で分析と学習がオフだった。"
+        ],
+        "background": [
+          "調査対象はデスクトップ版26.1218.102019で、実験の資格情報はすべて架空だった。"
+        ],
+        "explanation": [
+          "MoothはRust側と別のElectron側の差分収集経路が設定を参照しないと解析した。"
+        ],
+        "implications": [
+          "非ZDRのChatGPTログインでは、機能フラグなどの条件下で依頼外の未コミット変更も送信対象となる。"
+        ],
+        "caveats": [
+          "OpenAI担当者の未使用という説明は報道経由で確認した。クライアントの観測だけではサーバー側の保持や利用を検証できない。"
+        ],
+        "nextChecks": [
+          "OpenAIが対象人数、受信データの削除完了と修正の詳細を公表すれば影響範囲と対処の評価が更新される。"
+        ]
+      },
+      "englishVersion": {
+        "title": "ChatGPT desktop sent workspace diffs with analytics off, independent tests find",
+        "summary": [
+          "Security firm Mooth reported on December 31 that ChatGPT Desktop sent Git workspace diffs to OpenAI even with training and local analytics disabled. In an isolated Mac virtual machine, a greeting triggered an upload of three synthetic files, and the server accepted one event.",
+          "Mooth tested version 26.1218.102019 and traced a separate Electron path from the Rust runtime that honors the analytics setting. It says the path can send up to 1 MiB per turn. A separate developer reported four HTTP 200 uploads on Linux with the same version, including tests with analytics disabled.",
+          "Mooth says the path applies to non-ZDR ChatGPT logins when a feature flag is enabled and can include tracked uncommitted edits and unignored new files. An OpenAI representative was reported to have described a bug introduced in June, disabled the feature, and said the received data went unused."
+        ],
+        "comment": "The boundary is between the prompt sent to the model and a separate analytics event containing workspace changes. In Mooth's Mac test, Codex edited no files and the model traffic contained no local code, while the analytics upload included three synthetic files. An independent Linux test likewise found unrelated pre-existing changes and a file created between turns; a Git-ignored control was absent. The tests distinguish training preferences from the separate control over analytics transmission. OpenAI's reported statement about non-use concerns server-side handling, which a client-side HTTP 200 cannot independently establish. Mooth's analysis excludes the standalone CLI and desktop API-key mode from this particular path, making authentication mode and actual transmission paths relevant to teams handling confidential repositories."
+      },
+      "attentionAnalysis": {
+        "whyNotable": "機密コードを扱う開発者は、非ZDRのデスクトップ利用で機能フラグが有効な場合、依頼外の差分も送信され得るため利用経路の判断が変わる。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "MacとLinuxの合成データによる独立実験が設定と送信の食い違いを示し、対象版と条件も特定されている。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T23:03:00Z",
+        "httpStatus": 200,
+        "note": "一次報告と独立した再現報告を確認"
+      },
+      "narration": {
+        "script": [
+          "セキュリティ企業Moothは、ChatGPT Desktopで学習とローカル分析を無効にしても、作業領域の差分がOpenAIに送信されたと報告しました。",
+          "隔離した仮想環境で合成ファイルを使った実験では、短い挨拶の後に3ファイルを含むイベントが受理されたといいます。別の開発者もLinuxで同じ版を試し、分析オフを含む送信に成功したと報告しています。",
+          "調査では、外部の端末でターンの合間に作った無視対象外のファイルも、後の送信に含まれたとされています。機能フラグなどの条件があり、通信の観測だけではサーバー側の保持や利用は確認できません。"
+        ],
+        "sourceCheckedAt": "2026-12-31T23:11:37Z"
+      }
+    },
+    {
+      "id": "2027-01-01-japan-figure-championships",
+      "title": "中井亜美、全日本女子を230.29点で初制覇　世界選手権代表に",
+      "sourceUrl": "https://www.nikkansports.com/sports/figure/news/202612260001994.html",
+      "sourceName": "日刊スポーツ",
+      "publishedAt": "2026-12-27T04:45:00+09:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 3,
+      "summary": [
+        "フィギュアスケートの全日本選手権女子で12月26日、中井亜美が合計230.29点を記録し、初優勝した。大阪府門真市の東和薬品ラクタブドームで行われた大会で、ショートプログラムとフリーの両方を首位で終えた。",
+        "中井のショートは81.18点、フリーは149.11点。フリーでは冒頭のトリプルアクセルを含むジャンプを成功させた。2位の住吉りをんは215.48点で、優勝との差は14.81点。島田麻央は212.48点で3位だった。",
+        "2026年のミラノ・コルティナ冬季五輪で銅メダルを獲得した中井は、全日本優勝で日本スケート連盟の選考基準を満たし、2027年3月にフィンランドのタンペレで開催される世界選手権の代表に決まった。"
+      ],
+      "comment": "中井亜美の230.29点は、ショート81.18点とフリー149.11点を足した数字だ。ショートで住吉りをんに8.60点差をつけて首位に立ち、フリーも首位を守ったことで、最終差は14.81点に広がった。両方の演技でトリプルアクセルを決めたことが、得点の土台になっている。今季のグランプリファイナルでは島田麻央が優勝し、中井は2位だったが、全日本では中井が島田を17.81点上回った。フリーの技術点は79.21点、演技構成点は69.90点で、減点はなかった。住吉はショートとフリーとも2位に入り、安定して総合2位を確保した。大会ごとに演技の成功と採点が変わるため、この逆転だけで世界選手権の順位を決めつけることはできない。それでも全日本優勝は代表選考の条件を満たす具体的な成果であり、2027年3月のタンペレで日本代表として滑る機会につながった。",
+      "articleDetail": {
+        "conclusion": "中井亜美が合計230.29点で全日本選手権女子を初制覇した。",
+        "facts": [
+          "住吉りをんは215.48点で2位、島田麻央は212.48点で3位だった。",
+          "中井は2027年3月のタンペレ世界選手権代表に決まった。"
+        ],
+        "background": [
+          "中井は2026年ミラノ・コルティナ五輪の銅メダリスト。"
+        ],
+        "explanation": [
+          "ショート81.18点とフリー149.11点はいずれも首位だった。"
+        ],
+        "implications": [
+          "全日本優勝により日本スケート連盟の代表選考基準を満たした。"
+        ],
+        "caveats": [
+          "全日本の点数は世界選手権の順位を保証するものではない。"
+        ],
+        "nextChecks": [
+          "2027年3月のタンペレ世界選手権で中井の演技と順位が決まる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "中井亜美は、全日本優勝で選考基準を満たしたため、2027年3月の世界選手権に日本代表として臨みます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "国内選手権の初優勝と世界選手権代表決定が重なったためです。"
+      },
+      "englishVersion": {
+        "title": "Ami Nakai wins first Japanese national title with 230.29 points",
+        "summary": [
+          "Ami Nakai won her first women's title at the Japanese Figure Skating Championships on December 26 with 230.29 points. At the Osaka-area venue she placed first in both the short program and free skate.",
+          "Nakai scored 81.18 in the short and 149.11 in the free, landing a triple Axel in the latter. Rion Sumiyoshi finished second on 215.48, 14.81 points behind, and Mao Shimada was third with 212.48.",
+          "Nakai, the 2026 Milan-Cortina Olympic bronze medalist, met Japan's selection criteria with the national title and earned a place at the March 2027 world championships in Tampere, Finland."
+        ],
+        "comment": "Nakai's 230.29 total combines 81.18 in the short program and 149.11 in the free skate. Her 8.60-point short-program lead over Rion Sumiyoshi widened to 14.81 overall as she also topped the free skate. She landed a triple Axel in both programs. At this season's Grand Prix Final Mao Shimada won ahead of Nakai; at nationals Nakai finished 17.81 points ahead of Shimada. Results vary with each performance and its scoring, so the reversal does not determine the world championship outcome. The national title did, however, satisfy Japan's selection criteria and secured Nakai a place in Tampere in March 2027."
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "掲載時刻と大会結果を確認"
+      },
+      "narration": {
+        "script": [
+          "フィギュアスケート全日本選手権の女子で、中井亜美選手が合計230.29点を挙げ、初優勝しました。",
+          "合計230.29点の内訳は、ショートプログラムが81.18点、フリーが149.11点で、どちらも首位でした。2位の住吉りをん選手に14.81点差をつけ、3位には島田麻央選手が入りました。",
+          "日刊スポーツによると、全日本には5度目の出場で、表彰台に立つのも初めてでした。中井選手は選考基準を満たし、3月にフィンランドで開かれる世界選手権の代表に決まっています。"
+        ],
+        "sourceCheckedAt": "2026-12-31T23:11:37Z"
+      }
+    },
+    {
+      "id": "2027-01-01-iss-cooling-restored",
+      "title": "ISSの冷却ループBが復旧　船外活動で予備ポンプの配管を接続",
+      "sourceUrl": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+      "sourceName": "NASA",
+      "publishedAt": "2026-12-29T13:49:00-05:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": 4,
+      "summary": [
+        "NASAは12月29日、国際宇宙ステーションの外部冷却ループBが正常運転に戻ったと発表した。12月21日に停止した2系統の外部冷却回路の一つで、飛行士が船外活動で予備ポンプの取り付けを完了し、地上管制が起動した。",
+        "NASAのアニル・メノン飛行士とカナダ宇宙庁のジョシュア・クトリック飛行士は、6時間27分の船外活動で残る4本の流体配管を接続した。12月27日に外した故障ポンプは、ステーション左舷のトラスにある外部保管場所に移した。",
+        "冷却停止後、運用チームは重要度の低いシステムと実験装置を意図的に停止していた。NASAによると、ループBの再稼働を受けて、地上チームは今後数日かけてこれらの電源を戻す作業を進める。"
+      ],
+      "comment": "今回の復旧は、故障したポンプを外しただけでは完了しなかった。12月27日に旧モジュールを取り外した後、29日の船外活動で予備機の4本の流体配管をつなぎ、地上チームが起動することで初めてループBの正常運転が確認された。宇宙飛行士の6時間27分の作業には、故障機の外部保管場所への移動と作業場所の片付けも含まれる。ISSには2系統の外部冷却ループがあり、一方の停止後には非重要系統や実験装置を意図的に止めていた。したがって、ポンプの再起動は冷却機能の回復を示す一方、停止していた機器の運用再開とは別の段階になる。NASAが数日かけて復電すると説明した点に、機械の交換と実験運用の復帰の間にある作業が表れている。",
+      "articleDetail": {
+        "conclusion": "ISSの外部冷却ループBは予備ポンプの起動後に正常稼働へ戻った。",
+        "facts": [
+          "メノン飛行士とクトリック飛行士は12月29日に6時間27分の船外活動を行った。",
+          "故障ポンプは12月27日に取り外され、左舷トラスの外部に保管された。"
+        ],
+        "background": [
+          "2系統ある外部冷却ループのうちBは12月21日に停止した。"
+        ],
+        "explanation": [
+          "飛行士が予備ポンプの4本の配管を接続し、地上チームがポンプを起動した。"
+        ],
+        "implications": [
+          "停止していた非重要系統と実験装置は数日かけて復電する計画。"
+        ],
+        "caveats": [
+          "NASAの発表は各装置の復電完了日を示していない。"
+        ],
+        "nextChecks": [
+          "NASAが非重要系統と実験装置の復電完了を発表すれば運用再開の範囲を確認できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ISSの運用チームは、ループBの正常稼働を受けて停止中の非重要系統と実験装置を数日かけて復電します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "停止した冷却系の復旧が船外活動と地上からの起動で確認されたためです。"
+      },
+      "englishVersion": {
+        "title": "ISS cooling loop B restored after spacewalk connects spare pump",
+        "summary": [
+          "NASA said on December 29 that the International Space Station's external cooling loop B was operating normally again. One of the station's two external loops had gone offline on December 21; astronauts completed installation of a spare pump and ground teams started it.",
+          "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk connected four fluid lines during a six-hour, 27-minute spacewalk. They also moved the failed pump, removed on December 27, to external storage on the station's port truss.",
+          "After the shutdown, operators deliberately powered down nonessential systems and payloads. With loop B running again, NASA said ground teams would spend the coming days restoring power to them."
+        ],
+        "comment": "Restoration required more than removing the failed pump. After the old module came off on December 27, the December 29 spacewalk connected four fluid lines to its replacement; ground teams then started the pump and confirmed normal loop B operation. The six-hour, 27-minute excursion also included moving the failed module to external storage and cleaning up the worksite. The station has two external cooling loops, and operators deliberately shut down nonessential systems and payloads after one went offline. Restarting the pump therefore restores cooling but is a separate step from returning those systems to service. NASA expects that power restoration to take place over the coming days."
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "NASAの本文と表示時刻を確認"
+      },
+      "narration": {
+        "script": [
+          "ISSの外部冷却ループBが、予備ポンプの取り付けと地上からの起動を経て正常運転に戻りました。",
+          "12月29日、メノン飛行士とクトリック飛行士が6時間27分の船外活動で予備ポンプに4本の配管を接続しました。停止後に電源を切っていた非重要系統や実験装置は、数日かけて復電する計画です。",
+          "NASAによると、今回の船外活動は、宇宙ステーションの組み立てや保守などを支える作業として通算289回目でした。"
+        ],
+        "sourceCheckedAt": "2026-12-31T23:11:37Z"
+      }
+    },
+    {
+      "id": "2027-01-01-hatena-bookmark-2026",
+      "title": "はてな年間ブックマーク、1位は離婚後の自己認識を記した投稿",
+      "sourceUrl": "https://hatenanews.com/articles/hatenabookmark2026",
+      "sourceName": "はてなニュース",
+      "publishedAt": "2026-12-28T12:00:00+09:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "生活・文化",
+        "ネット文化・ミーム"
+      ],
+      "frame": "general",
+      "channels": [
+        "hatena"
+      ],
+      "top5Rank": 5,
+      "summary": [
+        "はてなは12月28日、2026年のはてなブックマーク年間ランキング上位100件を発表した。1位は匿名投稿「離婚してから自分が性格悪いことに気づいた」。個人の生活を振り返る文章が、技術記事や公的な情報と並ぶ一覧の首位になった。",
+        "順位は2025年12月11日から2026年12月10日までのブックマーク数が多い順に付けた。2位は人生シミュレーションゲーム「80億分の1」。3位はClaude Codeの利用体験、4位は国立がん研究センターの患者向けガイド、6位はClaude Codeの解説記事だった。",
+        "この一覧ははてなブックマークでの保存数に基づく100件で、集計期間の終了は2026年12月10日である。技術の実践例に加えて、生活上の体験や医療情報も上位に入り、同じサービス内で異なる種類の情報が保存されたことを示している。"
+      ],
+      "comment": "年間ランキングは、記事の閲覧数ではなく、2025年12月11日から2026年12月10日までのはてなブックマーク数で並ぶ。1位には個人の生活を振り返る匿名投稿、2位には人生シミュレーションゲームが入り、3位と6位にはClaude Codeの記事が並んだ。4位には国立がん研究センターの患者向けガイドもある。技術系の話題だけを取り出すと生成AIの広がりが目立つ一方、首位と4位は私的な経験や実用的な医療情報にも保存が集まったことを示す。保存には後で読む、共有する、意見を付けるなど複数の動機があり、順位をそのまま好意や社会全体の関心度と同一視することはできない。異なる動機を含む一つのサービスの記録として見ると、技術の新規性と生活に関わる情報が同じ一覧に共存した一年と捉えられる。",
+      "articleDetail": {
+        "conclusion": "2026年のはてなブックマーク年間ランキングは離婚後の自己認識を記した匿名投稿が1位となった。",
+        "facts": [
+          "2位は人生シミュレーションゲーム、4位は国立がん研究センターのガイド。",
+          "Claude Code関連の記事は3位と6位に入った。"
+        ],
+        "background": [
+          "集計期間は2025年12月11日から2026年12月10日まで。"
+        ],
+        "explanation": [
+          "はてなは期間内のブックマーク数の多い順に上位100件を掲載した。"
+        ],
+        "implications": [
+          "読者は技術、生活、医療など異なる種類の記事を同じサービスの保存数で比較できる。"
+        ],
+        "caveats": [
+          "ブックマーク数は閲覧数や社会全体の好意を直接表す指標ではない。"
+        ],
+        "nextChecks": [
+          "はてなが次回の年間ランキングを公表すれば、集計期間を揃えて上位の変化を比べられる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "はてなブックマークの利用者は、2025年12月11日から2026年12月10日の保存数で並べた上位100件から、その期間に注目された記事を振り返れます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "生活上の投稿と技術記事が同じ集計の上位を占め、サービス内の関心の広がりを示しています。"
+      },
+      "englishVersion": {
+        "title": "Personal reflection leads Hatena Bookmark's 2026 annual ranking",
+        "summary": [
+          "Hatena published its top 100 annual Bookmark ranking on December 28. An anonymous post reflecting on personal behavior after divorce ranked first, ahead of technical articles and public information resources.",
+          "The list ranks articles by bookmarks collected from December 11, 2025 through December 10, 2026. The life simulation game 1 in 8 Billion placed second, a Claude Code account third, a National Cancer Center guide fourth, and a Claude Code guide sixth.",
+          "The top 100 measures bookmarking on one service through December 10, 2026. The list includes technical practice, personal experience and medical information, showing the range of material saved by its users."
+        ],
+        "comment": "The annual list orders articles by Hatena Bookmark counts from December 11, 2025 through December 10, 2026, rather than by page views. An anonymous personal reflection led the list, followed by a life simulation game; Claude Code articles placed third and sixth, and a National Cancer Center guide was fourth. The technical entries show interest in generative AI, while the first and fourth positions also point to attention to personal experience and practical health information. People bookmark for several reasons, including saving, sharing and commenting, so a ranking is not a direct measure of approval or of the whole population's interests. Within this service's record, new technical tools and everyday concerns shared the same list."
+      },
+      "mediaTrend": {
+        "formats": [
+          "その他"
+        ],
+        "origin": {
+          "status": "確認済み",
+          "platform": "はてなブックマーク",
+          "creatorName": "はてな",
+          "accountHandle": null,
+          "originalUrl": "https://hatenanews.com/articles/hatenabookmark2026",
+          "postedAt": "2026-12-28T12:00:00+09:00",
+          "explanation": "はてなが2025年12月11日から2026年12月10日までのブックマーク数を集計し、2026年12月28日にはてなニュースで上位100件を発表した。ランキング自体は同社による年次の集計である。"
+        },
+        "sourceMaterialAnalysis": "1位は離婚後の自己認識を記した匿名投稿で、2位は人生シミュレーションゲーム、3位と6位はClaude Codeに関する記事。4位には国立がん研究センターの患者向けガイドが入る。",
+        "sourceMaterials": [],
+        "musicAnalysis": "このランキングは記事などのブックマーク数を並べたものであり、特定の楽曲や音源の使用、流行を対象にした集計ではない。掲載元には音源の利用状況に関する集計も示されていない。",
+        "music": [],
+        "spread": [
+          {
+            "platform": "はてなニュース",
+            "observedAt": "2026-12-28T12:00:00+09:00",
+            "evidence": "はてなは2025年12月11日から2026年12月10日までのブックマーク数で上位100件を集計し、12月28日に年間ランキングとして公開した。",
+            "exampleUrl": "https://hatenanews.com/articles/hatenabookmark2026"
+          }
+        ],
+        "reactionSummary": "はてなは対象期間のブックマーク数を基準に順位を発表した。1位は匿名の生活体験に関する投稿で、3位と6位にはClaude Codeの記事が並び、4位には国立がん研究センターのガイドが入った。順位はそのサービス内での保存を表す。",
+        "neutralAssessment": "生活の経験、ゲーム、技術記事、医療情報が一つのリストに共存する。ブックマークの動機には保存や共有、意見の表明があり、順位だけで好意や社会全体の関心の大きさを断定することはできない。対象期間も12月10日までである。",
+        "rightsAndSafety": "匿名投稿をランキングの対象として紹介する際は、投稿者の身元を推測せず、私生活の詳細を必要以上に転載しない。掲載記事や画像の権利はそれぞれの権利者にあり、順位の紹介に必要な範囲を超えて本文を複製しない。"
+      },
+      "informationType": "ミーム・ネット文化",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "はてなの集計期間と順位を確認"
+      },
+      "narration": {
+        "script": [
+          "はてなが発表した2026年のはてなブックマーク年間ランキングで、離婚後の自己認識を記した匿名投稿が1位になりました。",
+          "集計対象は2025年12月11日から2026年12月10日までのブックマーク数です。2位は人生シミュレーションゲーム、4位は国立がん研究センターの患者向けガイドでした。",
+          "5位には、東京の街に貼られた謎のシールを取り上げた記事が入りました。この順位はサービス内の保存数に基づくもので、閲覧数や社会全体の支持を直接示すものではありません。"
+        ],
+        "sourceCheckedAt": "2026-12-31T23:11:37Z"
+      }
+    },
+    {
+      "id": "2027-01-01-us-prediction-market-law",
+      "title": "米国、戦争や死亡に結び付く予測契約を禁止　登録市場が対象",
+      "sourceUrl": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "sourceName": "Yahoo Finance",
+      "publishedAt": "2026-12-30T14:39:00-06:00",
+      "collectedAt": "2026-12-31T22:23:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "米国のトランプ大統領が、戦争や人の死亡に結び付く予測市場の契約を禁じるDEATH BETS Actに署名した。提案者のシフ、カーティス両上院議員によると、上下両院はそれぞれ全会一致で可決した。",
+        "商品取引所法を改正し、商品先物取引委員会（CFTC）の登録事業者がテロ、暗殺、戦争、米軍の軍事作戦を明示する対象契約を上場または清算することを禁じる。上場時に個人の死によって主に決着すると合理的に見込まれる契約も対象となる。",
+        "対象はCFTC登録事業者の契約で、提出者らはスポーツ契約の適法性や連邦法と州の賭博規制を巡る係争には影響しないと説明した。両上院議員は2026年3月に法案を提出し、従来は委員会の公益判断に委ねられていた戦争などの契約を明示的な禁止に変えた。"
+      ],
+      "comment": "商品取引所法の従来の仕組みでは、戦争、テロ、暗殺に関する契約を公益に反すると判断した場合にCFTCが禁止する権限を持っていた。提出者の説明では、米軍の軍事作戦や死亡への言及は従来の禁止項目になかった。新法は登録事業者による対象契約の上場と清算を禁じ、個人の死亡で主に決着すると上場時に見込まれる契約も明示する。一方、スポーツ契約の適法性と州規制との関係を巡る訴訟には影響しないと提出者は説明している。",
+      "articleDetail": {
+        "conclusion": "米国はCFTC登録事業者による戦争や個人の死亡などに結び付く予測契約の上場・清算を禁止した。",
+        "facts": [
+          "米連邦議会の上院と下院は、それぞれ法案を全会一致で可決した。",
+          "シフ、カーティス両上院議員は2026年3月に法案を提出した。"
+        ],
+        "background": [
+          "従来CFTCは戦争などの契約を公益に反すると判断すれば禁止できた。"
+        ],
+        "explanation": [
+          "法律は列挙された事象を明示する契約と、上場時に死亡で主に決着すると見込まれる契約を対象とする。"
+        ],
+        "implications": [
+          "CFTC登録事業者は対象契約を上場または清算できない。"
+        ],
+        "caveats": [
+          "スポーツ契約の適法性や連邦法と州法の関係を巡る訴訟には影響しない。"
+        ],
+        "nextChecks": [
+          "CFTCが規則で禁止対象となる類似活動を追加指定するか。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "CFTC登録市場の運営者は、戦争や死亡に結び付く対象契約を上場または清算する場合、新法の禁止を受けます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "議会両院を全会一致で通過した法律が、登録市場の契約対象を明示しているためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "restricted",
+        "checkedAt": "2026-12-31T22:23:00Z",
+        "note": "収集済み本文を確認、掲載元への再アクセスは不可。"
+      }
+    },
+    {
+      "id": "2027-01-01-grok-5-beta",
+      "title": "Grok 5がベータ公開　コード評価67.5%、APIは期間中半額",
+      "sourceUrl": "https://spacexsi.com/news/grok-5",
+      "sourceName": "SpaceX Super Intelligence",
+      "publishedAt": "2026-12-31T09:00:00+09:00",
+      "collectedAt": "2026-12-31T23:03:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "hacker-news"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "SpaceX Super Intelligenceは12月31日、コード作成やエンジニアリング、知識作業向けの新モデルGrok 5をベータ公開した。参加は申請制で、企業顧客は担当者にアクセスを相談できる。開発環境のGrok Buildからも試用できる。",
+        "同社の比較表では、Grok 5 Beta maxのCodeBench 4.1は67.5%で、前世代Grok 4.7 xhighの48.6%、GPT-6.3 Astra maxの67.7%と並ぶ。またTeslaBenchは85.3%で、Grok 4.7の68.9%を上回った。これらは提供元が掲載した評価値だ。",
+        "APIの標準料金は100万トークン当たり入力2ドル、出力6ドル、キャッシュ0.2ドルで、ベータ中は50%引き。100万トークンの長文脈はベータ後、標準料金の3倍で提供予定とした。一般提供日とベータ終了日は公表していない。"
+      ],
+      "comment": "Grok 4.7もコード作成と知識作業を対象としていたが、今回の比較ではCodeBench 4.1が48.6%から67.5%となり、同じ表のGPT-6.3 Astra maxとは0.2ポイント差だった。一方、Terminal-Bench 4.1ではGrok 5 Beta maxが67.7%、Claude Opus 5.6 maxが73.7%で、評価ごとに順位は異なる。Grok Botは主エージェントが専門ヘルパーを使い分ける構成で、同社はGrok 5の早期結果としてターン当たり約25〜40%、初回応答まで約60%高速化したと説明する。API料金は標準価格とベータ中の割引を分けて提示しており、開発者が利用できる面にはGrok Buildも含まれる。",
+      "articleDetail": {
+        "conclusion": "SpaceXSIはGrok 5 Betaを発表し、APIをベータ期間中は標準料金の半額で提供する。",
+        "facts": [
+          "CodeBench 4.1はBeta maxが67.5%、Grok 4.7 xhighが48.6%。",
+          "API標準価格は100万トークン当たり入力2ドル、出力6ドル、キャッシュ0.2ドル。"
+        ],
+        "background": [
+          "前世代Grok 4.7もコードと知識作業に重点を置いていた。"
+        ],
+        "explanation": [
+          "Grok Botは主エージェントがヘルパーに仕事を振り、モデルと推論量を調整する。"
+        ],
+        "implications": [
+          "開発者はGrok Buildと申請制ベータのAPIを利用でき、企業は担当者に相談できる。"
+        ],
+        "caveats": [
+          "比較値とBotの速度改善は提供元による評価。"
+        ],
+        "nextChecks": [
+          "SpaceXSIがベータ終了日と一般提供日を公表すれば、割引終了と利用範囲の判断が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "開発者と企業は、Grok 5の申請制ベータと半額のAPI料金を利用できる期間に、コードや知識作業向けの選択肢を得る。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "前世代や競合との複数の評価値とAPI料金を伴う新世代モデルの発表である。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T23:03:00Z",
+        "httpStatus": 200,
+        "note": "発表ページの料金と比較表を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-trellix-hx-kev",
+      "title": "Trellix HXの3脆弱性をKEVに追加　実悪用受け米機関に1月2日期限",
+      "sourceUrl": "https://www.trellix.com/trust/security-update-for-trellix-hx-appliances/",
+      "sourceName": "Trellix",
+      "publishedAt": "2026-12-30T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:26:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "米CISAは12月30日、Trellix HX Consoleの脆弱性3件を実際に悪用された脆弱性カタログ（KEV）へ追加した。米連邦民間行政機関の対処期限は2027年1月2日。Trellixは少数の顧客からの報告を受け、12月5日にゼロデイの悪用を確認したと説明している。",
+        "CVE-2026-13403は認証不要のPDF生成口にあるサーバー側リクエスト偽造で、任意コマンドの実行につながる。CVE-2026-107101はHostヘッダーによる認証回避、CVE-2026-107105は認可回避による任意ファイルのアップロードを可能にし、CISAは3件を連鎖できるとしている。",
+        "Trellixは12月12日からオンラインのHXに自動修正を配布した。HX Primary 10.0.5向けにはSecurity Content 999.108以上、Managed Defense顧客には999.208以上を示し、HX-DMZ 10.0.4と10.0.5には別のHotfix 1も必要としている。"
+      ],
+      "comment": "Trellixによると、悪用にはHXコントローラーのエージェント向けWebサービスへのネットワークアクセスが必要で、インターネットに公開された装置は到達され得る。ベンダーは12月7日に修正を出し、12日から自動配布を開始した。12月14日には追加の検出機能を含むSecurity Content 999.108と999.208を配布した。HX-DMZ向けは別の修正が必要であり、適用対象と必要なパッケージは装置の役割とバージョンで異なる。",
+      "articleDetail": {
+        "conclusion": "CISAは実悪用を根拠にTrellix HX Consoleの3件をKEVへ追加し、連邦機関の期限を2027年1月2日とした。",
+        "facts": [
+          "Trellixは12月5日、少数の顧客からの報告を受け悪用を確認した。",
+          "3件は12月30日にKEVへ追加された。"
+        ],
+        "background": [
+          "Trellixは12月12日からオンライン装置へ自動修正を配布した。"
+        ],
+        "explanation": [
+          "PDF生成口のSSRF、Hostヘッダーの認証回避、別経路からの認可回避を連鎖できる。"
+        ],
+        "implications": [
+          "HX-DMZ 10.0.4と10.0.5にはSecurity Contentに加えHotfix 1が必要とされる。"
+        ],
+        "caveats": [
+          "CISAはランサムウェア攻撃での利用を不明としている。"
+        ],
+        "nextChecks": [
+          "Trellixの追加の侵害指標や更新案内により、各HX装置の対処内容を更新する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Trellix HXの利用組織はエージェント向けWebサービスに攻撃者が到達できる場合に影響を受け、米連邦民間行政機関の対処期限は2027年1月2日です。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "実悪用の確認された3件が連鎖し得るとCISAが示しているためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:26:00Z",
+        "httpStatus": 200,
+        "note": "CISAの公式KEVフィードとTrellixの発表を照合"
+      }
+    },
+    {
+      "id": "2027-01-01-vcenter-kev-149566",
+      "title": "vCenterのCVE-2026-149566がKEV入り　連邦機関は1月2日までに対処",
+      "sourceUrl": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+      "sourceName": "Broadcom Support",
+      "publishedAt": "2026-12-30T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:28:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ",
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "米CISAは12月30日、VMware vCenterのCVE-2026-149566を実際に悪用された脆弱性カタログ（KEV）に追加し、米連邦民間行政機関に2027年1月2日までの対処を求めた。Broadcomは12月17日のVMSA-2026-0012で修正を公表し、18日に勧告を改訂している。",
+        "この脆弱性はsendmail処理のOSコマンド注入で、ネットワークアクセスと管理者権限を持つ攻撃者がvCenter上で任意コマンドを実行できる。BroadcomはCVSS v3基本値を7.2、深刻度をImportantと評価し、回避策はないとしている。",
+        "Broadcomが示す修正版はvCenter 9.1系が9.1.2.0100、9.0系が9.0.2.0400、8.0が8.0 U3n。VMware Cloud Foundation 5系ではvCenter 8.0 U3nへの非同期パッチを示し、製品系統に応じた更新経路を区別している。"
+      ],
+      "comment": "Broadcomの勧告では、CVE-2026-149566の悪用にはvCenterへのネットワークアクセスに加えて管理者権限が必要で、認証不要の侵入として記載されてはいない。修正マトリクスにはVCF／vSphere FoundationのvCenter 9.1系と9.0系、およびvCenter 8.0が別々に掲載されている。VCF 5系には8.0 U3nへの非同期パッチが指定される。CISAの1月2日は米連邦民間行政機関向けの期限であり、Broadcomが修正版を示した12月の勧告に実悪用という新しい事実が加わった。",
+      "articleDetail": {
+        "conclusion": "CISAはvCenterのCVE-2026-149566を実悪用に基づきKEVに追加し、連邦機関の期限を2027年1月2日とした。",
+        "facts": [
+          "Broadcomは12月17日にVMSA-2026-0012を公表し、翌18日に改訂した。",
+          "CISAは2026年12月30日に当該CVEをカタログへ追加した。"
+        ],
+        "background": [
+          "この脆弱性のCVSS v3基本値は7.2、深刻度はImportantとされる。"
+        ],
+        "explanation": [
+          "管理者権限とネットワークアクセスを持つ攻撃者はsendmail処理への注入で任意コマンドを実行できる。"
+        ],
+        "implications": [
+          "VCF 5系のvCenterは8.0 U3nへの非同期パッチが示されている。"
+        ],
+        "caveats": [
+          "Broadcomはこの脆弱性に対する回避策を示していない。"
+        ],
+        "nextChecks": [
+          "CISAによるランサムウェア利用の有無の更新とBroadcomの修正案内の改訂を確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "vCenterを運用する米連邦民間行政機関は実悪用を受け、2027年1月2日までにベンダーの対処を適用する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "管理基盤のコマンド注入が実悪用され、CISAが期限付きの対処を求めたためです。"
+      },
+      "vcfReview": {
+        "products": [
+          "VMware vCenter",
+          "VMware Cloud Foundation",
+          "VMware vSphere Foundation"
+        ],
+        "versions": [
+          "vCenter 9.1.x.x: 9.1.2.0100に修正",
+          "vCenter 9.0.x.x: 9.0.2.0400に修正",
+          "vCenter 8.0: 8.0 U3nに修正",
+          "VCF 5.x: vCenter 8.0 U3nへの非同期パッチ"
+        ],
+        "affectedUsers": "対象バージョンのvCenterを使用する組織とVCF／vSphere Foundation運用者。",
+        "operationalImpact": "管理者権限とネットワークアクセスを得た攻撃者がvCenter上でコマンドを実行できる。連邦民間行政機関の期限は2027年1月2日。",
+        "knownConstraints": [
+          "BroadcomはCVE-2026-149566の回避策はないと記載している。"
+        ],
+        "officialSources": [
+          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+          "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "CISAは12月30日にKEVへ追加し、対処期限を1月2日とした。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "BroadcomがVCFや各バージョンのvCenterに対する修正経路を改訂するか確認する。"
+        ]
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:28:00Z",
+        "httpStatus": 200,
+        "note": "CISA公式フィードとBroadcom勧告を照合"
+      },
+      "relatedArticleIds": [
+        "2026-12-18-vmsa-2026-0012"
+      ],
+      "followUp": {
+        "type": "substantive-update",
+        "previousArticleId": "2026-12-18-vmsa-2026-0012",
+        "originalEditionDate": "2026-12-18",
+        "checkedAt": "2027-01-01T07:00:00+09:00",
+        "developments": [
+          "CVE-2026-149566が12月30日にCISA KEVへ追加され、実悪用が確認された。",
+          "米連邦機関の対処期限は2027年1月2日に設定された。"
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-papercut-kev",
+      "title": "PaperCut NG/MFに標的攻撃、修正版を公開　4件がKEV入り",
+      "sourceUrl": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+      "sourceName": "PaperCut",
+      "publishedAt": "2026-12-29T10:00:00+11:00",
+      "collectedAt": "2026-12-31T22:28:14Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "PaperCutは12月29日、インターネットに公開された印刷管理サーバーへの標的攻撃の報告を受け、NG/MFの修正版26.0.8と25.0.15を公開した。米CISAは翌30日、関連する脆弱性4件を実悪用のある脆弱性カタログ（KEV）に追加した。",
+        "同社は複数の脆弱性を組み合わせることでアプリケーションサーバー上で遠隔コードを実行できると確認した。MFのCVE-2026-160619は細工したファイルを所定の場所に置ける攻撃者が、安全でないデシリアライズを通じてコードを実行でき、CVSS v4基本値は9.2とされる。",
+        "対象はWindows、Linux、macOSのNG/MF全バージョン。26.xは26.0.8、25.xは25.0.15または26.0.8が修正版で、24.x以前には修正がなく26.0.8への移行が示された。CISAが示す連邦機関の期限は2件が2027年1月2日、残る2件が1月13日である。"
+      ],
+      "comment": "PaperCutの説明では、攻撃者が複数の弱点を連鎖させると、アプリケーションサーバーの権限でコードを実行できる。CVE-2026-160619単独の説明には、細工したファイルを機微な場所に書き込める条件が付く。一方、CVE-2026-160616は認証済みの低権限ユーザーが外部APIを介して制限された設定を変更できる問題で、必要な権限が異なる。CISAはこの2件とCVE-2026-94182、160618を12月30日にKEVへ登録した。",
+      "articleDetail": {
+        "conclusion": "PaperCutは標的攻撃を受けNG/MFの修正版を公開し、CISAは関連する4件をKEVへ追加した。",
+        "facts": [
+          "26.x向け26.0.8と25.x向け25.0.15が公開された。",
+          "KEV登録のうち94182と160619の連邦機関期限は1月2日、160616と160618は1月13日である。"
+        ],
+        "background": [
+          "PaperCutは公開サーバーへの標的攻撃を報告され、複数の弱点を連鎖した遠隔コード実行を確認した。"
+        ],
+        "explanation": [
+          "MFの160619は、細工したファイルを配置できる攻撃者が安全でないデシリアライズを利用する。"
+        ],
+        "implications": [
+          "24.x以前には修正がなく、26.0.8への移行が示された。"
+        ],
+        "caveats": [
+          "公開後の次の攻撃波は12月30日17時10分AEDT時点で確認されていない。"
+        ],
+        "nextChecks": [
+          "PaperCutが修正版公開後の攻撃状況や追加修正について告知を更新するか。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "PaperCut NG/MFの利用組織は公開サーバーが標的となった条件で影響を受け、米連邦民間行政機関は対象CVEごとに1月2日または13日までに対処する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "ベンダーが標的攻撃と脆弱性の連鎖を確認し、CISAが4件を登録したためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:28:14Z",
+        "httpStatus": 200,
+        "note": "PaperCut告知とCISA公式KEVフィードを照合"
+      }
+    },
+    {
+      "id": "2027-01-01-google-testing-environment-breach",
+      "title": "GoogleのGemini試験環境に侵入、2モデルのコードを持ち出し",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "sourceName": "Google",
+      "publishedAt": "2026-12-29T23:00:00+09:00",
+      "collectedAt": "2026-12-31T23:03:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Googleは12月29日、Geminiモデルを置く独立したクラウド試験環境に12月24〜25日、外部から侵入されたと公表した。攻撃者は従業員の認証情報に関係する脆弱性を悪用し、Gemini 4 HydrogenとGemini 4 Carbonのコードのコピーを取得したという。",
+        "同社は攻撃者の試験環境へのアクセスを遮断した。モデルの改変や内部者の関与、顧客・ユーザー・学習データへの不正アクセスの兆候はないと説明し、未公開の次世代モデルを含む他のモデルへのアクセスも確認していない。",
+        "流出対象の2モデルは、Googleが広く提供しているモデルの各バージョンだ。同社によれば製品と業務は通常どおり稼働しており、法執行機関と侵入の調査および攻撃者の特定を進めている。"
+      ],
+      "comment": "Googleの説明では、侵入先はGeminiをホストする独立したクラウド試験環境で、持ち出されたのはHydrogenとCarbonという公開済みモデルのコードのコピーだった。侵入の起点は従業員の認証情報に関係する脆弱性だが、認証情報がどのように悪用されたかは明らかにしていない。Googleはモデル自体の改変や顧客・学習データへの不正アクセスを示す兆候はないとし、試験環境へのアクセスを遮断したとしている。同社はAI企業を狙うモデルのアクセス、蒸留、コード持ち出しの試みも観測しており、自動検知やアカウントへの迅速な措置を組み合わせていると説明した。 この環境には広く提供中のモデルが置かれていた一方、未公開の次世代モデルへの侵入を示す兆候は確認されていないとしている。",
+      "articleDetail": {
+        "conclusion": "Googleの独立したGemini試験環境に侵入があり、2モデルのコードのコピーが持ち出された。",
+        "facts": [
+          "侵入は2026年12月24〜25日で、29日に公表された。",
+          "対象はGemini 4 HydrogenとGemini 4 Carbonのコード。"
+        ],
+        "background": [
+          "両モデルは広く提供されており、試験環境でホストされていた。"
+        ],
+        "explanation": [
+          "攻撃者は従業員認証情報に関係する脆弱性を悪用して環境にアクセスした。"
+        ],
+        "implications": [
+          "Googleはアクセスを遮断し、製品と業務は通常稼働していると説明する。"
+        ],
+        "caveats": [
+          "顧客・ユーザー・学習データの不正アクセスやモデル改変の兆候はないという説明はGoogleの調査時点のもの。"
+        ],
+        "nextChecks": [
+          "Googleと法執行機関の調査で攻撃者や認証情報の悪用方法が特定されれば侵入経路の評価が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Geminiを利用する企業は、Googleの調査で顧客データやモデルへの影響が判明した場合、利用環境の判断を更新する必要がある。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "実際の試験環境侵入と2モデルのコード取得が当事者から公表された。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T23:03:00Z",
+        "httpStatus": 200,
+        "note": "Googleの事故説明を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-tokyo-cpi-december",
+      "title": "東京都区部の12月コア物価、前年比3.1%　前月から伸び拡大",
+      "sourceUrl": "https://newsdig.tbs.co.jp/articles/withbloomberg/3182849?display=1",
+      "sourceName": "TBS CROSS DIG with Bloomberg",
+      "publishedAt": "2026-12-25T08:46:00+09:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "総務省が12月25日に公表した東京都区部の12月消費者物価指数は、生鮮食品を除く総合が前年同月比3.1%上昇した。上昇率は11月の2.8%から0.3ポイント拡大し、18か月ぶりに3%台となった。",
+        "2025年を100とする指数は、生鮮食品を除く総合が104.0、総合が103.9だった。生鮮食品とエネルギーの双方を除く指数は103.5で、前年同月比2.6%上昇した。電気代や都市ガス代の上昇も全体を押し上げた。",
+        "今回の数値は全国に先立って公表される東京都区部の中旬速報であり、全国の12月の物価上昇率そのものではない。総合指数も前年同月比3.1%上昇し、生鮮食品を除く総合と同じ上昇率となった。"
+      ],
+      "comment": "消費者物価指数は、家計が購入する財やサービスの価格を、品目ごとの支出割合を使って集計する。12月の東京都区部では、対象から生鮮食品を除いた指数が前年同月比3.1%上昇し、11月の2.8%から伸びが広がった。総務省の速報では生鮮食品とエネルギーをともに除いた指数も2.6%上昇している。ブルームバーグの報道によると、電気代は11.6%、都市ガス代は18.5%上昇した。同じ東京都区部の総合指数も前年同月比3.1%上昇し、2025年を100とした指数値は103.9だった。",
+      "articleDetail": {
+        "conclusion": "東京都区部の12月の生鮮食品を除く消費者物価指数は前年同月比3.1%上昇した。",
+        "facts": [
+          "総合指数は2025年を100として103.9だった。",
+          "生鮮食品を除く総合の上昇率は11月の2.8%から0.3ポイント拡大した。"
+        ],
+        "background": [
+          "東京都区部の中旬速報は全国の結果に先立って公表される。"
+        ],
+        "explanation": [
+          "指数は家計の支出割合を重みとして品目別の価格変化を集計する。"
+        ],
+        "implications": [
+          "東京都区部の家計が購入する財やサービスの価格動向を示す。"
+        ],
+        "caveats": [
+          "中旬速報は全国の消費者物価指数とは対象地域が異なる。"
+        ],
+        "nextChecks": [
+          "総務省が12月分の確報を公表すれば、中旬速報からの変化を確認できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "東京都区部の家計は、生鮮食品を除く物価が前年同月比3.1%上昇した12月の価格を支払う。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "家計の支出に関わる価格を前年と比較できる公的統計です。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "掲載記事と総務省速報を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-miyazaki-governor-election",
+      "title": "宮崎知事選、東国原氏が現職破る　31万票で16年ぶり返り咲き",
+      "sourceUrl": "https://www.nippon.com/ja/articles/-/59600",
+      "sourceName": "nippon.com",
+      "publishedAt": "2026-12-28T00:35:00+09:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "12月27日に投開票された宮崎県知事選で、無所属の元知事、東国原英夫氏が現職の河野俊嗣氏らを破り、通算2回目の当選を果たした。2011年の退任から16年ぶりに知事へ返り咲く。",
+        "県選挙管理委員会の確定開票結果では、東国原氏が31万2870票、河野氏が19万2400票、新人の右松隆央氏が9759票だった。投票率は60.52%で、前回の56.69%を3.83ポイント上回った。",
+        "東国原氏は2007年から知事を1期務め、2022年の前回選挙にも出馬していた。今回の選挙では県内総生産を10年間で倍増させる公約を掲げ、人口減少対策や地域経済の活性化を訴えた。"
+      ],
+      "comment": "今回の知事選は任期満了に伴い、元職、現職、新人の無所属3人で争われた。県選管の確定開票結果では、候補者の得票総数51万5029票のうち東国原氏が31万2870票を得て、河野氏との差は12万470票だった。東国原氏は2007年から1期知事を務めた後、2012年に衆院議員となり、2022年にも知事選に立候補している。選挙戦では人口減少対策に加え、県内総生産を10年間で倍増させる公約を掲げた。",
+      "articleDetail": {
+        "conclusion": "東国原英夫氏が宮崎県知事選で現職らを破り、16年ぶりに返り咲いた。",
+        "facts": [
+          "東国原氏は31万2870票、河野氏は19万2400票を得た。",
+          "投票率は前回の56.69%から60.52%に上昇した。"
+        ],
+        "background": [
+          "東国原氏は2007年から1期知事を務め、2011年に退任した。"
+        ],
+        "explanation": [
+          "任期満了に伴う投票で3候補のうち東国原氏が最多票を得た。"
+        ],
+        "implications": [
+          "宮崎県では現職から元知事に知事が交代する。"
+        ],
+        "caveats": [
+          "候補者別得票数は宮崎県選挙管理委員会の確定開票結果に基づく。"
+        ],
+        "nextChecks": [
+          "東国原氏が就任後に公表する県内総生産倍増に向けた施策や予算が、公約の具体化を示す。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "宮崎県民は、12月27日の知事選で現職に代わり東国原氏を選んだ。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "宮崎県政の責任者が現職から元知事に交代する選挙結果です。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "掲載記事と県選管の結果を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-us-cuba-strikes",
+      "title": "米軍がハバナ港の施設を攻撃　キューバは外交関係断絶を宣言",
+      "sourceUrl": "https://newsdig.tbs.co.jp/articles/withbloomberg/3188777?display=1",
+      "sourceName": "TBS CROSS DIG with Bloomberg",
+      "publishedAt": "2026-12-28T16:41:00+09:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "トランプ米大統領は12月28日、米軍がキューバのハバナ港にある施設を攻撃したと発表した。キューバ政府は攻撃を非難し、外相が米国との外交関係断絶を宣言したと国連が安全保障理事会で報告した。",
+        "米大統領は施設で攻撃用ドローンが製造、組み立て、試験されていたと主張し、米テレビに精密誘導爆弾32発を使用したと語った。一方、キューバ大統領は米領土を攻撃する兵器の取得や開発を否定した。",
+        "攻撃対象はハバナ港付近の軍事施設で、米大統領はキューバが米国に攻撃的な行動を取れば、さらに強い攻撃を行うと警告した。国連側は双方に自制を求め、外交関係断絶が両国関係のさらなる悪化だと説明した。"
+      ],
+      "comment": "今回の攻撃を巡って、施設の役割について米国とキューバは異なる説明をしている。トランプ大統領は米国への直接的な脅威となり得る攻撃用ドローンの製造などが施設で行われていたと主張した。キューバのディアスカネル大統領は米領土を攻撃するための兵器を取得も開発もしていないと否定した。国連事務次長補は12月29日の安保理で、キューバ外相による外交関係断絶の発表を報告し、両国関係がさらに悪化したと述べた。",
+      "articleDetail": {
+        "conclusion": "米軍がハバナ港付近の施設を攻撃し、キューバは米国との外交関係断絶を宣言した。",
+        "facts": [
+          "トランプ氏は精密誘導爆弾32発を使用したと述べた。",
+          "キューバ外相が米国との外交関係断絶を発表したと国連が報告した。"
+        ],
+        "background": [
+          "米国とキューバの関係は1960年代初頭から緊張が続いてきた。"
+        ],
+        "explanation": [
+          "米大統領は施設を攻撃用ドローンに関わる脅威と位置づけた。"
+        ],
+        "implications": [
+          "米大統領はキューバが攻撃的行動に出た場合の追加攻撃を警告した。"
+        ],
+        "caveats": [
+          "米国への脅威に関する米国側の説明をキューバ大統領は否定している。"
+        ],
+        "nextChecks": [
+          "両政府が施設の用途を裏付ける証拠や外交関係の扱いを公表すれば、主張と影響の評価が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "米国とキューバの政府は、外交関係断絶の宣言後、米大統領が警告した反撃があれば追加攻撃の条件に直面する。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "軍事攻撃と外交関係断絶が両国の関係に直接影響するためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "掲載記事と国連安保理説明を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-comic-market-109",
+      "title": "コミックマーケット109、3日間で約41万人　改修下で出展枠を拡大",
+      "sourceUrl": "https://mantan-web.jp/article/20261231dog00m200016000a.html",
+      "sourceName": "MANTANWEB",
+      "publishedAt": "2026-12-31T16:31:00+09:00",
+      "collectedAt": "2027-01-01T00:00:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "生活・文化",
+        "エンタメ"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "同人誌即売会のコミックマーケット109が12月29〜31日に東京ビッグサイトで開かれ、3日間の来場者は約41万人だった。2日を超える会期は2019年冬の第97回以来、約7年ぶりとなった。",
+        "来場者は29日と30日がそれぞれ約14万人、31日が約13万人。3日間の参加スペースは約3万3000に上った。準備会はサークル申込の増加と会場改修によるホール減少を受け、出展枠を確保するため3日開催を決めた。",
+        "会場の東4〜6ホールは大規模改修工事のため使用できず、サークルは東1〜3・7ホールと西・南展示棟に配置された。次回のコミックマーケット110は2027年8月14、15日の2日間を予定している。"
+      ],
+      "comment": "準備会によると、2025年冬の第107回にはコロナ禍後最多となる3万数千のサークル申込があり、会場を調整して2日間で約1000スペースを増やした。第109回でも東京ビッグサイトの大規模改修で使えるホールが減る一方、冬の申込が多い近年の傾向を踏まえ、3日間の開催を決めた。今回は東4〜6ホールが使えず、出展サークルは東1〜3・7ホールと西・南展示棟に配置された。3日間の参加規模は約3万3000スペース、来場者は計約41万人だった。",
+      "articleDetail": {
+        "conclusion": "コミックマーケット109は3日間で約41万人が来場した。",
+        "facts": [
+          "12月29日と30日は各約14万人、31日は約13万人が来場した。",
+          "参加サークルは3日間で約3万3000スペースだった。"
+        ],
+        "background": [
+          "2025年冬の第107回はコロナ禍後最多の3万数千のサークル申込があった。"
+        ],
+        "explanation": [
+          "準備会は申込増加と会場改修による使用可能ホールの減少を受け、3日開催を決めた。"
+        ],
+        "implications": [
+          "出展サークルは改修中の東京ビッグサイトで3日間に分かれて参加した。"
+        ],
+        "caveats": [
+          "約41万人は3日間の各日の来場者を合計した数字である。"
+        ],
+        "nextChecks": [
+          "準備会はサークル申込数の推移を見て、今後の3日間開催を改めて検討するとしている。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "出展サークルは、会場改修でホールが減る中、12月29〜31日の3日間に分かれて参加した。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "3日間で約41万人が参加した大規模な同人誌即売会です。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2027-01-01T00:00:00Z",
+        "httpStatus": 200,
+        "note": "指定URL取得不能のため代替報道と準備会資料を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-nikkei-year-end-record",
+      "title": "日経平均の年末終値が初の6万円台、年間上げ幅は1万720円",
+      "sourceUrl": "https://www.sankei.com/article/20261230-GHHE2QIA2RKSRD54MEWE2N7XJI/",
+      "sourceName": "産経ニュース",
+      "publishedAt": "2026-12-30T17:17:00+09:00",
+      "collectedAt": "2026-12-31T22:35:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "東京株式市場の2026年最後の取引となった12月30日、日経平均株価は6万1060円46銭で引けた。年末終値として初めて6万円を超え、最高値の更新は3年連続となった。",
+        "前年末からの上昇幅は1万720円98銭で、年間の上げ幅として過去最大だった。大納会当日は6万564円52銭で始まり、6万507円19銭まで下げた後、前営業日比304円65銭高で取引を終えた。",
+        "日経平均は東証プライム市場から選んだ225銘柄の株価を使う指数で、連動する金融商品にも利用される。2026年は6月に7万2000円台を付けた後、秋以降は6万円を挟んで取引された。"
+      ],
+      "comment": "今回の最高値は年末の終値同士を比べた記録であり、年内の取引中に付けた最高水準を意味するものではない。産経新聞によると、日経平均は1月に5万1000円台で始まり、4月に6万円に到達、6月には7万2000円台を付けた。秋以降に値を下げたものの、前年末と比較した上昇額は1万720円98銭となった。指数は東証プライム市場の225銘柄から算出されるため、この値は個々の銘柄の騰落率そのものではない。",
+      "articleDetail": {
+        "conclusion": "日経平均は2026年の大納会を6万1060円46銭で終え、年末終値の最高値を3年連続で更新した。",
+        "facts": [
+          "年間の上げ幅は1万720円98銭で過去最大だった。",
+          "12月30日は前日比304円65銭高だった。"
+        ],
+        "background": [
+          "日経平均は東証プライム市場から選定した225銘柄の株価を用いる平均型の指数である。"
+        ],
+        "explanation": [
+          "年末終値の記録は、各年最後の取引日の終値を比較したものである。"
+        ],
+        "implications": [
+          "指数連動商品を利用する投資家にとって、年末の指数値はその商品の基準となる。"
+        ],
+        "caveats": [
+          "年末終値の最高値は、年内の取引時間中の最高値とは異なる。"
+        ],
+        "nextChecks": [
+          "2027年の取引再開後、日経平均の算出元が公表する指数値によって年初の水準が決まる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "日本株の投資家は、225銘柄から算出する指数の年末値を基準に、2027年の取引再開後の値動きを判断できます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "年末終値が初めて6万円台となり、年間上昇幅も過去最大だったためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:35:00Z",
+        "note": "産経記事の表示を転載経由で確認し、日経平均の算出元で終値を照合"
+      }
+    },
+    {
+      "id": "2027-01-01-smfg-yes-bank",
+      "title": "三井住友、イエス銀行を子会社化へ　公開買付けと拠点合併を組み合わせ",
+      "sourceUrl": "https://www.nippon.com/ja/articles/-/59690",
+      "sourceName": "時事通信（nippon.com）",
+      "publishedAt": "2026-12-30T21:03:00+09:00",
+      "collectedAt": "2026-12-31T22:36:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "三井住友フィナンシャルグループは12月30日、インドのイエス銀行を連結子会社化すると発表した。傘下の三井住友銀行が出資比率を現在の24.9%から62%以上へ引き上げる計画で、2027年中の完了を目指す。",
+        "公開買付けと第三者割当増資の引受けに加え、三井住友銀行のインド拠点をイエス銀行に合併し、その対価として株式を受け取る。新規出資は最大約8700億円で、株主と当局の承認が条件となる。",
+        "公表資料による総額約1兆3100億円には、今回の出資額に加えて、既存出資約2800億円と合併対象のインド拠点の資本金約1600億円が含まれる。同行は現地の個人や中小企業向けの金融サービスを強化する。"
+      ],
+      "comment": "三井住友銀行は2025年にイエス銀行へ24.9%を出資し、今回は支配権の確保を目指す。追加分は現金による株式取得だけでなく、ムンバイ支店とニューデリー、チェンナイ、ベンガルールの各出張所をイエス銀行に合併して株式を受け取る取引を含む。公表資料では新規出資の最大約8700億円に、既存出資とインド拠点の資本金を足して約1兆3100億円と示した。イエス銀行の国内顧客基盤と三井住友の国際ネットワークを組み合わせる計画である。",
+      "articleDetail": {
+        "conclusion": "三井住友銀行はイエス銀行への出資比率を62%以上に引き上げ、連結子会社化する計画を発表した。",
+        "facts": [
+          "2026年12月30日に関連契約を締結した。",
+          "今回の新規出資額は最大で約8700億円とされる。"
+        ],
+        "background": [
+          "三井住友銀行は2025年にイエス銀行へ24.9%出資した。"
+        ],
+        "explanation": [
+          "公開買付け、拠点合併の対価としての株式取得、第三者割当増資の引受けを組み合わせる。"
+        ],
+        "implications": [
+          "両行は当局などの承認を条件に、インドの顧客基盤と三井住友の国際網を組み合わせる。"
+        ],
+        "caveats": [
+          "約1兆3100億円には既存出資とインド拠点の資本金も含まれ、全額が今回の現金支出ではない。"
+        ],
+        "nextChecks": [
+          "2027年中の完了に向け、株主・当局の承認と公開買付けの結果で取得株数と最終出資額が決まる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "三井住友銀行とイエス銀行は、株主と当局の承認が得られれば、2027年中に拠点と顧客基盤を組み合わせる計画です。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "既存出資を含む投資規模が約1兆3100億円に上る海外銀行の子会社化計画のためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:36:00Z",
+        "httpStatus": 200,
+        "note": "掲載記事と三井住友の発表資料を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-record-awards-fourth-win",
+      "title": "ミセスがレコード大賞4年連続受賞、優秀作品賞10曲から選出",
+      "sourceUrl": "https://www.nikkansports.com/entertainment/news/202612300001463.html",
+      "sourceName": "日刊スポーツ",
+      "publishedAt": "2026-12-30T21:59:00+09:00",
+      "collectedAt": "2026-12-31T22:38:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "エンタメ",
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "3人組バンドMrs. GREEN APPLEの「Brand New」が12月30日、第68回日本レコード大賞を受賞した。2023年から4年続けての大賞で、公式サイトによると同賞史上初の4連覇となった。",
+        "日本作曲家協会は事前に優秀作品賞の10曲を発表し、東京の新国立劇場から生放送された最終審査会で大賞を決定した。受賞曲は映画「スパイダーマン：ブランド・ニュー・デイ」の日本版主題歌でもある。",
+        "過去3回の受賞曲は2023年が「ケセラセラ」、24年が「ライラック」、25年が「ダーリン」で、それぞれ別の楽曲だった。第68回ではバンドのアルバムも特別アルバム賞に選ばれている。"
+      ],
+      "comment": "日本レコード大賞は日本作曲家協会が主催し、事前に発表した優秀作品賞の中から、12月30日の生放送で大賞を決めた。今回選ばれた「Brand New」は映画の日本版主題歌であり、同協会は同じ年の特別アルバム賞にもバンドの作品を選んでいる。4年連続の記録は同一作品の継続受賞ではなく、「ケセラセラ」から毎年異なる4曲で大賞に選ばれた結果である。",
+      "articleDetail": {
+        "conclusion": "Mrs. GREEN APPLEは「Brand New」で日本レコード大賞を受賞し、史上初の4年連続大賞となった。",
+        "facts": [
+          "第68回の最終審査会は12月30日に東京の新国立劇場で行われた。",
+          "2023年から2025年も異なる楽曲で大賞を受賞した。"
+        ],
+        "background": [
+          "主催する日本作曲家協会は事前に優秀作品賞10曲を発表していた。"
+        ],
+        "explanation": [
+          "優秀作品賞に選ばれた作品から生放送の最終審査会で大賞を決めた。"
+        ],
+        "implications": [
+          "バンドは4曲の受賞によって大賞の連続受賞記録を4年に伸ばした。"
+        ],
+        "caveats": [
+          "連続受賞の記録は一つの作品が4年間受賞したことを意味しない。"
+        ],
+        "nextChecks": [
+          "次回の日本作曲家協会による受賞結果の発表で、連続受賞が続くかが決まる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Mrs. GREEN APPLEは、次回の大賞にも選ばれれば、今回4年に伸ばした連続受賞記録を更新します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "日本レコード大賞で初めて同じバンドが4年続けて大賞を獲得したためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:38:00Z",
+        "httpStatus": 200,
+        "note": "指定記事は取得できず、表示時刻の確認できる日刊スポーツと受賞者・主催者の公式情報で確認"
+      }
+    },
+    {
+      "id": "2027-01-01-russia-ukraine-new-year-truce",
+      "title": "ロシアとウクライナが年末停戦入り、捕虜は31日にも350人ずつ交換",
+      "sourceUrl": "https://kumanichi.com/articles/2074657",
+      "sourceName": "共同通信（熊本日日新聞）",
+      "publishedAt": "2027-01-01T05:20:00+09:00",
+      "collectedAt": "2026-12-31T22:39:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "ロシアとウクライナは、モスクワ時間12月31日午前0時1分から48時間の年末年始の一時停戦期間に入った。日本時間では31日午前6時1分に当たり、期間は2027年1月2日までとなる。",
+        "両国は12月31日、ベラルーシで捕虜を350人ずつ、計700人交換した。共同通信によると、12月15日以降の交換は計3404人となり、2022年のロシアによる全面侵攻以降で最大規模となった。",
+        "停戦期間入りと捕虜交換は別の取り決めである。ロイターによると両国は31日、互いに停戦違反があったと非難した。さらに1月6日から8日にも、ロシア正教のクリスマスに合わせた停戦が予定されている。"
+      ],
+      "comment": "今回の年末年始の停戦は、クリスマス期を含む複数の短期停戦の一つである。ウクライナ大統領府は12月、米国側との協議で12月24〜26日、31日〜1月2日、1月6〜8日の期間を挙げていた。捕虜交換について共同通信は、31日にベラルーシで双方350人ずつを引き渡し、12月15日以降の合計が3404人になったと報じた。ロイターは停戦中に双方が違反を非難したことも伝えている。",
+      "articleDetail": {
+        "conclusion": "ロシアとウクライナは12月31日から48時間の停戦期間に入り、同日に捕虜350人ずつを交換した。",
+        "facts": [
+          "捕虜の引き渡しはベラルーシで行われ、同日は双方計700人が交換された。",
+          "12月15日以降に交換された捕虜は計3404人となった。"
+        ],
+        "background": [
+          "年末年始の停戦はクリスマス期を含む複数の短期停戦の一つである。"
+        ],
+        "explanation": [
+          "捕虜交換と48時間の一時停戦は別々の取り決めとして進められた。"
+        ],
+        "implications": [
+          "交換対象となった捕虜は帰還し、家族と再会する機会を得た。"
+        ],
+        "caveats": [
+          "停戦期間入りは、双方が期間中の違反を認めていないことを意味しない。"
+        ],
+        "nextChecks": [
+          "1月2日の停戦期間終了までの履行状況と、1月6日から予定される次の停戦が焦点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ロシアとウクライナの捕虜と家族は、両国が1月7日ごろに予定する次の交換を実施すれば、さらに帰還の対象となります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "双方350人ずつの交換と48時間の停戦期間が同日に重なったためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:39:00Z",
+        "httpStatus": 200,
+        "note": "指定配信先が取得不能のため共同通信の後続記事と大統領府資料を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-kusatsu-shirane-alert",
+      "title": "本白根山の警戒レベル2に、火口から約1キロを立入規制",
+      "sourceUrl": "https://www.jma.go.jp/jma/press/2612/31a/kusatsushiranesan_20261231.html",
+      "sourceName": "気象庁",
+      "publishedAt": "2026-12-31T05:40:00+09:00",
+      "collectedAt": "2026-12-31T22:39:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "生活・文化",
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "気象庁は12月31日午前5時40分、草津白根山の本白根山について火口周辺警報を発表し、噴火警戒レベルを1から2の火口周辺規制に引き上げた。草津町は火口から1キロの範囲で立ち入りを規制した。",
+        "午前4時30分ごろから逢ノ峰付近のごく浅い場所を震源とする火山性地震と微動が増加したため、気象庁は火口からおおむね1キロに影響する噴火の可能性があると判断した。午前6時までに地震と微動はそれぞれ8回観測された。",
+        "気象庁は火口から約1キロで大きな噴石に警戒を呼びかけ、噴火時には風下で火山灰や小さな噴石が流されるおそれも示した。草津町は温泉街が火口から約5キロ離れていると説明している。"
+      ],
+      "comment": "気象庁の午前6時15分の解説では、火山性地震と微動の回数は午前4時30分から6時までの速報値で、いずれも8回だった。一方、表面現象やその他の観測項目には異常が見られていないとした。火口周辺警報は噴火が既に起きたという発表ではなく、約1キロに影響する噴火の可能性を踏まえたものである。草津町は警報を受けて火口周辺の入山を規制し、温泉街までの距離も公表した。",
+      "articleDetail": {
+        "conclusion": "気象庁は本白根山の噴火警戒レベルを2に引き上げ、火口から約1キロで大きな噴石への警戒を呼びかけた。",
+        "facts": [
+          "12月31日午前4時30分ごろから逢ノ峰付近の浅部で地震と微動が増加した。",
+          "午前6時までの地震と微動は速報値でそれぞれ8回だった。"
+        ],
+        "background": [
+          "気象庁は午前5時40分に火口周辺警報を発表した。"
+        ],
+        "explanation": [
+          "火山活動の高まりから、火口の周囲約1キロに影響する噴火の可能性があると判断した。"
+        ],
+        "implications": [
+          "草津町は火口から1キロの範囲で立ち入りと火口周辺の入山を規制した。"
+        ],
+        "caveats": [
+          "午前6時15分の解説時点で表面現象やその他の観測項目に異常はなかった。"
+        ],
+        "nextChecks": [
+          "気象庁は活動状況に変化があれば随時情報を発表し、警戒範囲の判断を更新する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "本白根山の火口周辺を訪れる人は、草津町の1キロ範囲の立入規制が続く間、火口周辺への入山を控える必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "火山性地震と微動の増加を受けて警戒レベルが変わり、火口周辺に具体的な規制が設けられたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:39:00Z",
+        "httpStatus": 200,
+        "note": "指定報道を取得できず、気象庁発表と草津町の規制情報を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-new-year-heavy-snow",
+      "title": "元日から日本海側で大雪の恐れ　北陸は3日昼までの24時間に100センチ予想",
+      "sourceUrl": "https://www.jma.go.jp/jma/press/2612/31b/20261231.html",
+      "sourceName": "気象庁",
+      "publishedAt": "2026-12-31T00:00:00+09:00",
+      "collectedAt": "2026-12-31T23:03:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "生活・文化",
+        "国内・国際"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "気象庁と国土交通省は12月31日、元日以降約1週間、北日本から西日本の日本海側を中心に大雪となり、積雪がかなり多くなる恐れがあると発表した。年始の帰省先からのUターンなどで交通への影響を呼びかけている。",
+        "気象庁の31日11時時点の予想では、1月3日正午までの24時間降雪量は多い所で北陸100センチ、東北、関東甲信、東海は各70センチ。低気圧が1〜2日に急速に発達しながら千島近海へ進み、その後は強い冬型となって寒気が流れ込む見込みだ。",
+        "北海道では1〜2日に猛吹雪の恐れがあり、吹きだまりによる立ち往生にも警戒が必要とした。九州から東日本の太平洋側でも、普段雪の少ない平地で積雪となる所がある見通し。積雪地域では公共交通の遅延や運休も想定される。"
+      ],
+      "comment": "気象庁の12月31日14時資料は、北陸周辺で1日午後から2日にかけ、日本海寒帯気団収束帯の影響で雪が強まり、短時間に積雪が急増する恐れを示している。地域別の多い所の予想は、2日正午までの24時間が北陸70センチ、次の24時間が100センチで、各期間の最大値が同じ地点に降るという意味ではない。北海道では雪を伴う非常に強い風で視界が悪くなり、車両が埋まるほどの吹きだまりも想定される。国土交通省は、道路の交通障害に加え公共交通の遅延や運休が帰省先からの移動に影響する可能性を挙げた。 強い寒気は約1週間流れ込む見込みで、北日本から西日本の日本海側では断続的な雪によって排雪が追いつかず、交通障害が発生する可能性もある。太平洋側の平地も積雪の範囲に含まれる。",
+      "articleDetail": {
+        "conclusion": "元日以降約1週間、日本海側を中心に大雪となる恐れがあり、北陸では3日正午までの24時間に多い所で100センチが予想された。",
+        "facts": [
+          "31日11時時点の3日正午までの24時間予想は東北、関東甲信、東海で各70センチ。",
+          "北海道では1〜2日に猛吹雪となる恐れがある。"
+        ],
+        "background": [
+          "発達する低気圧が千島近海へ進んだ後、日本付近は強い冬型となる見通し。"
+        ],
+        "explanation": [
+          "北陸周辺では日本海寒帯気団収束帯の影響で降雪が強まり、短時間に積雪が増える恐れがある。"
+        ],
+        "implications": [
+          "道路の立ち往生や公共交通の遅延・運休が年始のUターンや物流に影響し得る。"
+        ],
+        "caveats": [
+          "降雪量は31日11時時点の予想で、地域ごとの多い所を示す。"
+        ],
+        "nextChecks": [
+          "各地の気象台が更新する降雪予想や警報、道路管理者の通行止め情報で移動への影響が変わる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "帰省する人や運送事業者は、元日から約1週間の積雪や吹きだまりで道路や公共交通が乱れる場合、移動の判断が変わる。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "気象庁が複数地域の24時間降雪量と年始の交通への影響を具体的に示した。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T23:03:00Z",
+        "httpStatus": 200,
+        "note": "気象庁の緊急発表と添付資料を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-d532-kidney-research",
+      "title": "腎障害を抑えた化合物D-532、糖尿病モデルマウスで確認",
+      "sourceUrl": "https://prtimes.com/main/html/rd/p/000004518.000072793.html",
+      "sourceName": "岡山大学",
+      "publishedAt": "2026-12-31T09:10:00+09:00",
+      "collectedAt": "2026-12-31T22:40:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "東北大学と岡山大学などの研究グループは、糖尿病モデルマウスの腎障害を軽減する化合物D-532を見いだした。岡山大学が12月31日に紹介した研究で、論文は11月13日に米国科学アカデミー紀要に掲載されている。",
+        "研究では糖に応答して遺伝子の働きを調節する転写因子ChREBPに着目し、5861種類の化合物からその活性を抑えるD-532を選んだ。ChREBPの遺伝子を欠損させた糖尿病マウスでも腎障害の軽減が見られ、関連性を調べた。",
+        "D-532の投与実験は複数の糖尿病モデルマウスで行われ、ヒト由来の培養腎細胞では高糖濃度によって増える活性酸素が抑えられた。ヒトへの投与による治療効果と安全性はまだ確立していない。"
+      ],
+      "comment": "この研究は、血糖値そのものを下げる効果ではなく、糖に応答するタンパク質と腎障害の関係を調べたものだ。ChREBPを欠損させたマウスでは、通常のマウスと同程度の高血糖でも尿へのアルブミン漏出や腎組織の障害が軽くなった。化合物の探索では5861種類を調べ、ChREBPの働きを抑えるD-532を選択した。薬剤投与による結果は糖尿病モデルマウス、ヒト由来細胞での結果は培養条件下の活性酸素の変化である。",
+      "articleDetail": {
+        "conclusion": "D-532は糖尿病モデルマウスで腎障害を軽減した。",
+        "facts": [
+          "研究成果は2026年11月13日にPNASに掲載された。",
+          "ヒト由来の培養腎細胞では高糖濃度で増える活性酸素が抑えられた。"
+        ],
+        "background": [
+          "糖尿病関連腎臓病は現在の治療でも進行を十分に抑えられない場合がある。"
+        ],
+        "explanation": [
+          "研究チームは糖に応答する転写因子ChREBPの活性を抑える化合物を探索した。"
+        ],
+        "implications": [
+          "治療法の研究では、動物と培養細胞での結果をヒトへ適用できるかの検証が必要になる。"
+        ],
+        "caveats": [
+          "ヒトでの治療効果と安全性は確立していない。"
+        ],
+        "nextChecks": [
+          "研究グループによるヒトでの安全性や有効性を調べる臨床研究の発表が、適用可能性を判断する材料となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "糖尿病関連腎臓病の研究者は、D-532の効果と安全性がヒトで確認されれば治療候補としての判断を更新できます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "遺伝子欠損マウスと化合物投与の結果を組み合わせた研究で、対象は動物と培養細胞に限られています。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:40:00Z",
+        "httpStatus": 200,
+        "note": "岡山大学の配信を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-codex-ios-live-preview",
+      "title": "Codex Cloud、iPhone・iPadアプリをチャット横でプレビュー",
+      "sourceUrl": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446",
+      "sourceName": "OpenAI Developer Community",
+      "publishedAt": "2026-12-28T20:16:05Z",
+      "collectedAt": "2026-12-31T22:40:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "OpenAIはCodex CloudでiPhoneとiPad向けアプリを作り、チャット画面の横でライブプレビューできる機能を発表した。デスクトップとモバイルの双方から、作りたいiOSアプリを記述して操作と修正を繰り返せる。",
+        "利用者はCodexでクラウド環境を選び、アプリの内容を伝える。生成された画面をチャットに並べて操作し、その結果を見ながら変更できる構成で、発表によるとXcodeのセットアップは必要ない。iPhone上からの利用も想定している。",
+        "対象として発表されたのはChatGPT Plus、Pro、Businessの各プランで、プレビューはiPhoneとiPadのアプリ開発に対応する。発表はこの機能専用の追加価格や利用上限を明示していない。"
+      ],
+      "comment": "今回の変更は、クラウドで実行するコーディング作業に、操作可能なアプリ画面をチャットと並べて表示する部分を加えたものだ。利用者は作りたいiOSアプリを説明し、表示されたプレビューを操作しながら次の変更を依頼できる。OpenAIの案内ではXcodeのセットアップを要せず、デスクトップとモバイルのいずれからも利用できる。対象はChatGPT Plus、Pro、BusinessでCodexのクラウド環境を選ぶ利用者であり、プレビューの対応先はiPhoneとiPadである。",
+      "articleDetail": {
+        "conclusion": "Codex CloudにiPhone・iPadアプリの操作可能なライブプレビューが加わった。",
+        "facts": [
+          "デスクトップとモバイルからアプリを記述できる。",
+          "発表で挙げた対象プランはChatGPT Plus、Pro、Business。"
+        ],
+        "background": [
+          "Codex Cloudはコーディングタスクをクラウドで実行する環境を提供する。"
+        ],
+        "explanation": [
+          "チャットと並ぶプレビューを操作し、やり取りを続けながらアプリを変更できる。"
+        ],
+        "implications": [
+          "対象プランの利用者はクラウド環境を選ぶとXcodeのセットアップなしでプレビューできる。"
+        ],
+        "caveats": [
+          "発表はプレビュー専用の追加価格や利用上限を明示していない。"
+        ],
+        "nextChecks": [
+          "OpenAIが機能専用の利用上限や追加料金を公表すれば、対象プランの利用条件を具体化できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ChatGPT Plus、Pro、Businessの利用者は、Codexでクラウド環境を選ぶとiPhoneやiPad向けの画面を対話しながら確認できます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "対象プランと対応端末を明示した、クラウド開発環境の機能追加です。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:40:00Z",
+        "httpStatus": 200,
+        "note": "コミュニティ発表と投稿時刻を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-minicpm-o-5-5",
+      "title": "MiniCPM-o 5.5の重み公開、音声・映像とツール操作を並行",
+      "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o",
+      "sourceName": "OpenBMB GitHub",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:40:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "OpenBMBは12月29日、音声と映像を受け取りながら発話やツール呼び出しを行うモデルMiniCPM-o 5.5の重みとデプロイガイドを公開した。APIは先行して12月23日に提供を始めている。",
+        "モデルは総パラメータ35B、活性化約3BのMoE構成を採用する。映像、音声、推論とツール呼び出しを時分割で一つの時間軸に並べる方式で、開発元の評価値はOmni-StreamingEvalで76.6、FDB v1.5で86.4、FDB v3で60.0だった。",
+        "コードとモデル重みはApache 2.0で公開され、BF16重みはHugging FaceとModelScopeから入手できる。GGUFなどの量子化版も提供される一方、開発元はコンピューター操作を完結させるには背後の別モデルやエージェントとの組み合わせが必要と説明している。"
+      ],
+      "comment": "MiniCPM-o 5.5は、入力を聞き終えてから発話するだけでなく、映像や音声を処理しながら会話やツールの呼び出しを進める設計だ。開発元のOmniAgent-Flowは、映像、音声、推論、ツール呼び出しを一つの時間軸に時分割で配置する。公開された評価値は開発元によるもので、Omni-StreamingEvalが76.6、FDB v1.5が86.4、FDB v3が60.0。重みはBF16と量子化形式で配布され、コンピューター操作の完結には別のモデルやエージェントを組み合わせる。",
+      "articleDetail": {
+        "conclusion": "OpenBMBは全二重の音声・映像対話をうたうMiniCPM-o 5.5の重みを公開した。",
+        "facts": [
+          "35B-A3BのMoE構成を採用している。",
+          "APIは12月23日、重みとデプロイガイドは12月29日に公開された。"
+        ],
+        "background": [
+          "公開物にはBF16重みのほかGGUF、AWQ、GPTQ形式の量子化版がある。"
+        ],
+        "explanation": [
+          "映像、音声、発話、推論とツール呼び出しを時分割で一つの時間軸に並べる。"
+        ],
+        "implications": [
+          "開発者はApache 2.0のコードと重みを取得し、対応する推論環境で利用できる。"
+        ],
+        "caveats": [
+          "ベンチマークの数値は開発元が公表した評価結果である。"
+        ],
+        "nextChecks": [
+          "独立した評価者による同一条件の再測定が公表されれば、開発元の比較結果を照合できる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "開発者は、Hugging Faceなどから公開重みを取得し対応する推論環境を用意すれば、全二重の音声・映像処理を組み込めます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "重みとコードをApache 2.0で提供し、モデル規模と複数の評価値を開示しています。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:40:00Z",
+        "httpStatus": 200,
+        "note": "開発元の公開案内を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-sonicwall-sma-kev",
+      "title": "SonicWall SMA 1000の認証回避、CISAが実悪用リストに追加",
+      "sourceUrl": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+      "sourceName": "SonicWall PSIRT",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:40:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "米CISAは12月28日、SonicWall SMA 1000の管理APIにある認証回避脆弱性CVE-2026-152654を、実際に悪用された脆弱性の一覧KEVに追加した。米連邦民間行政機関の対応期限は12月31日とされた。",
+        "管理画面に到達できる未認証の攻撃者は機器の設定を読み取り、セキュリティに関わる設定を変更できる。SSHにも到達できる場合は基盤OSの制御を奪われる恐れがある。SonicWallの評価はCVSS 9.8で、重大度はCriticalだ。",
+        "メーカーによる対象はSMA 1000の6210、7210、8200vで、ファームウェア12.4.3-03670以前に影響し、修正版は12.4.3-04052。12.5.0は対象外とされる。メーカーの12月17日付通知では悪用の疑いを認識しつつ顧客への被害は未確認としていた。"
+      ],
+      "comment": "SonicWallの12月17日付通知によると、この問題では管理APIの認証を回避し、機器の設定を読み取るだけでなくセキュリティ設定も変更できる。機器自身のSSH設定も変更対象になるため、同社は管理画面とSSHのアクセス制限を上流のファイアウォールで行うよう説明している。これは露出を減らす措置であり、脆弱性自体の修正は12.4.3-04052への更新による。CISAは12月28日にKEVへ追加し、連邦機関に12月31日を期限として対応を求めた。",
+      "articleDetail": {
+        "conclusion": "CISAはSMA 1000の認証回避CVE-2026-152654をKEVに追加した。",
+        "facts": [
+          "メーカー公表のCVSSスコアは9.8で、修正版は12.4.3-04052。",
+          "米連邦民間行政機関の対応期限は2026年12月31日。"
+        ],
+        "background": [
+          "SonicWallは12月17日に製品通知を出し、悪用の疑いを認識したと説明した。"
+        ],
+        "explanation": [
+          "管理画面にアクセスできる未認証の攻撃者が管理APIを利用し設定を読み取り変更できる。"
+        ],
+        "implications": [
+          "対象機器の管理者は、修正版の適用と管理画面へのアクセス制限を区別して対応することになる。"
+        ],
+        "caveats": [
+          "メーカーの12月17日付通知では顧客への悪用は未確認とされている。"
+        ],
+        "nextChecks": [
+          "SonicWallやCISAが具体的な被害範囲や侵害指標を追加公表すれば、各組織の影響確認に使える。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "SMA 1000を運用する組織は、対象ファームウェアを使い管理画面が到達可能な場合、修正版への更新と侵害確認が必要になります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "境界機器の管理認証を回避でき、CISAが実悪用を根拠にKEVへ追加した脆弱性です。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:40:00Z",
+        "httpStatus": 200,
+        "note": "CISAのKEVフィードとSonicWall製品通知を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-mongodb-ops-manager-critical",
+      "title": "MongoDB Ops Managerに管理者アカウント乗っ取りの脆弱性、修正版を公開",
+      "sourceUrl": "https://www.mongodb.com/resources/products/alerts",
+      "sourceName": "MongoDB",
+      "publishedAt": "2026-12-22T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:45:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "MongoDBは12月22日、Ops Managerのパスワード再設定にある脆弱性CVE-2026-155101を公表した。条件を満たす環境では、認証されていない第三者が最高権限のGlobal Ownerを含む別のローカル利用者のパスワードを設定できる。",
+        "再設定処理におけるUnicodeの大文字・小文字の扱いの不一致が原因で、自己登録が有効な場合に影響する。自己登録は既定で有効である。MongoDBがCVE記録に登録したCVSS 3.1の基本値は9.8で、深刻度はCriticalとされる。",
+        "対象はOps Manager 8.0.0以上8.0.29未満と9.0.0以上9.0.3未満で、各系列の8.0.29と9.0.3が修正版となる。管理権限を奪われた場合、管理下の全組織とプロジェクトのデータの読み取りや変更につながり、元の利用者がアクセスを失う可能性もある。"
+      ],
+      "comment": "Ops Managerの脆弱性は、データベースの個別ユーザー権限ではなく、管理基盤のローカルアカウントを対象とする。自己登録が有効で、未認証者が管理画面へ到達できる環境では、パスワード再設定時のUnicodeの大文字・小文字処理の不一致が別ユーザーのパスワード変更につながる。対象にはGlobal Ownerも含まれるため、この権限を取得された場合の影響は一つのプロジェクトに限られず、全組織とプロジェクトのデータの読み取りや変更に及び得る。影響を受ける系列は8.0と9.0で、MongoDBはそれぞれ8.0.29、9.0.3を修正版として示している。",
+      "articleDetail": {
+        "conclusion": "Ops Managerの自己登録が有効な影響バージョンでは、未認証者がGlobal Ownerを含むローカルアカウントを乗っ取る可能性がある。",
+        "facts": [
+          "MongoDBは2026年12月22日にCVE-2026-155101を公表した。",
+          "8.0.29未満の8.0系列と9.0.3未満の9.0系列が対象である。"
+        ],
+        "background": [
+          "Ops Managerでは利用者の自己登録が既定で有効になっている。"
+        ],
+        "explanation": [
+          "パスワード再設定におけるUnicodeの大文字・小文字処理の不一致が、別ユーザーのパスワード設定を可能にする。"
+        ],
+        "implications": [
+          "Global Ownerが奪われると、全組織・プロジェクトのデータを読み書きされ、元の利用者がアクセスを失う可能性がある。"
+        ],
+        "caveats": [
+          "対象は自己登録が有効な環境で、攻撃者が管理画面に到達できる場合である。"
+        ],
+        "nextChecks": [
+          "MongoDBが実際の悪用や侵害された利用者について追加情報を公表するか確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Ops Managerの運用者は、自己登録が有効な対象バージョンで管理画面に未認証者が到達できる場合、管理基盤全体への影響を受ける。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "最高権限のローカルアカウントが対象となり、管理下の全組織とプロジェクトに影響し得るためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "reason": "対象期間開始前の日付精度を含む未掲載回収。前回公開35記事のID・title・sourceUrlを照合して未掲載を確認。",
+        "discoveredAt": "2026-12-31T22:45:00Z",
+        "currentNewsValue": "未認証で管理基盤全体に影響する重大な脆弱性で、修正版の適用対象を明らかにする未掲載分。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:45:00Z",
+        "httpStatus": 200,
+        "note": "MongoDBのアラートとCVE記録を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-ansible-galaxy-incident",
+      "title": "Ansible Galaxy、配布物を照合してダウンロード再開　全トークンを無効化",
+      "sourceUrl": "https://forum.ansible.com/t/galaxy-ansible-com-is-in-limited-functionality-mode/47041",
+      "sourceName": "Ansible Community Forum",
+      "publishedAt": "2026-12-31T00:30:00+09:00",
+      "collectedAt": "2026-12-31T22:50:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Ansible Community Galaxyの運営は、停止していたサービスを限定機能で再開した。12月30日15時30分UTCの更新では、CollectionとRoleのダウンロードを有効にする一方、アップロードは無効のままとした。",
+        "運営は本番データベース内の全CollectionとRoleをディスク上のコピーやチェックサムと照合し、データの破損や改ざんの証拠は見つからなかったと説明した。調査を続けながら、確認済みの配布物を取得できる状態に戻した。",
+        "停止中には全Web UIセッションとGalaxyNG GitHub Appの全セッション、全GALAXY_TOKENSを無効化した。利用者はトークンを再生成し、GitHubアプリ経由でログインする場合は再認可する必要がある。全面復旧の時刻は発表されていない。"
+      ],
+      "comment": "今回の復旧では、配布物を取得する機能と新たな配布物を登録する機能の扱いが分かれている。運営は本番データベースに保存された全CollectionとRoleを対象に、ディスク上のコピーとチェックサムを使って照合した。その結果として破損や改ざんの証拠は確認されず、ダウンロードを再開したが、アップロードは停止を継続した。セッションとトークンの無効化は配布物の照合とは別の措置であり、既存のGALAXY_TOKENSは再生成が必要となる。GitHubアプリを使ったログインも再認可が必要である。",
+      "articleDetail": {
+        "conclusion": "Ansible Community Galaxyは配布物の照合後、ダウンロードに限ってサービスを再開した。",
+        "facts": [
+          "CollectionとRoleのアップロードは引き続き無効である。",
+          "運営は全GALAXY_TOKENSを無効化した。"
+        ],
+        "background": [
+          "停止中にWeb UIとGalaxyNG GitHub Appの全セッションも無効化された。"
+        ],
+        "explanation": [
+          "本番データベース内の配布物をディスク上のコピーとチェックサムに照合し、破損や改ざんの証拠は見つからなかった。"
+        ],
+        "implications": [
+          "GitHubアプリによるログインには再認可が必要になる。"
+        ],
+        "caveats": [
+          "照合で証拠が見つからなかったという発表は、運営が実施した調査の範囲についての説明である。"
+        ],
+        "nextChecks": [
+          "Ansible運営が調査を完了しアップロードの再開時期を発表するかが全面復旧の判断を更新する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Ansible Galaxyの利用者は、無効化されたトークンを利用する場合、再生成して運用を再開する必要がある。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "配布物の取得が再開される一方、公開操作と認証に制約が残るためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:50:00Z",
+        "httpStatus": 200,
+        "note": "Ansible運営の12月30日更新を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-zerotier-controller-incident",
+      "title": "ZeroTierの不正アクセス、ホスト型コントローラー鍵に露出の可能性",
+      "sourceUrl": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "sourceName": "ZeroTier",
+      "publishedAt": "2026-12-25T10:00:00+09:00",
+      "collectedAt": "2026-12-31T22:52:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "ZeroTierは自社システムに2026年12月18日から22日まで不正アクセスがあり、同社がホストするネットワークのコントローラー鍵にもアクセスできた可能性があると公表した。鍵への実際のアクセスは確認されていない。",
+        "同社によると、鍵を入手した第三者はネットワーク設定の変更や未承認端末の追加を行える可能性がある。同社は認証情報とセキュリティ鍵の更新、脆弱性の修正、新サーバーの配備を実施した。",
+        "ZeroTierは既存のホスト型ネットワーク利用者に新しいネットワークを作成し、端末を移すよう案内している。12月24日午後5時PSTの通知後に作成したネットワークは新しい鍵を使う。自前のコントローラー鍵は同社に保管されていない。"
+      ],
+      "comment": "コントローラー鍵は、ZeroTierのネットワークにどの端末を参加させるかという管理側の操作に関わる。同社は鍵へのアクセスの証拠は見つかっていないとする一方、第三者が鍵を得た場合には設定の変更や端末の追加が可能になると説明した。今回の対象は同社が保管するホスト型の鍵であり、自前で運用するコントローラーの鍵は同社には保管されていない。通知後に新規作成したネットワークには新しい鍵が使われ、既存端末の移行先となる。",
+      "articleDetail": {
+        "conclusion": "ZeroTierの不正アクセスではホスト型コントローラー鍵が露出した可能性がある。",
+        "facts": [
+          "不正アクセス期間は12月18日から22日と説明された。",
+          "通知後の新規ネットワークには新しいホスト型鍵が使われる。"
+        ],
+        "background": [
+          "自前のコントローラー鍵はZeroTierに保管されていない。"
+        ],
+        "explanation": [
+          "鍵を得た第三者は設定変更や未承認端末の追加を行える可能性がある。"
+        ],
+        "implications": [
+          "ホスト型ネットワークの利用者には新しいネットワークへの端末移行が案内された。"
+        ],
+        "caveats": [
+          "鍵への実際のアクセスは確認されておらず、同社は証拠も見つけていない。"
+        ],
+        "nextChecks": [
+          "ZeroTierの継続調査で鍵への実際のアクセスや利用が確認されれば影響の評価が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ZeroTierのホスト型ネットワーク利用者は、通知前のネットワークを使う場合、新規ネットワークへの端末移行が必要になる。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "鍵が露出した場合に端末の参加設定に影響し、同社がネットワーク移行を案内したためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:52:00Z",
+        "httpStatus": 200,
+        "note": "ZeroTierの通知と公式FAQを確認"
+      }
+    },
+    {
+      "id": "2027-01-01-japan-pqc-transition",
+      "title": "政府、優先システムの耐量子暗号移行を2031年までに　年度内に工程表",
+      "sourceUrl": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html",
+      "sourceName": "首相官邸",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:52:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "高市首相は12月25日のサイバーセキュリティ戦略本部で、政府機関等の耐量子計算機暗号（PQC）への移行工程表を2026年度中に策定し、優先度の高い情報システムの移行を2031年までに進めるよう指示した。",
+        "各大臣には移行責任者を直ちに定めて体制を整え、優先度の高いシステムの特定と暗号の利用状況の把握に着手するよう求めた。安全保障上などの観点から特に前倒しが重要なシステムは、さらに早い移行を検討する。",
+        "デジタル庁は同日、同庁が管理する政府情報システムやマイナンバーカードの対策を加速するタスクフォースを設置した。優先順位、日程、暗号利用状況の把握方法を含む移行方針をまとめ、政府全体の工程表に知見を反映する。"
+      ],
+      "comment": "政府の指示は、まず優先対象と現在の暗号利用を把握し、それに基づいて移行を進める段取りを示している。2031年という時点は優先度の高い情報システムについて移行を進める目標であり、安全保障などの観点から特に重要なシステムには更なる前倒しの検討を求めた。デジタル庁のタスクフォースは政府情報システムに加え、本人確認手段であるマイナンバーカードも対象に含める。同庁は移行の優先順位や日程、利用状況の把握方法を方針に盛り込むとしている。",
+      "articleDetail": {
+        "conclusion": "政府は優先度の高い情報システムのPQC移行を2031年までに進めるよう指示した。",
+        "facts": [
+          "政府機関等の工程表は2026年度中に策定する。",
+          "デジタル庁は12月25日に移行タスクフォースを設置した。"
+        ],
+        "background": [
+          "同庁の対象には政府情報システムとマイナンバーカードが含まれる。"
+        ],
+        "explanation": [
+          "各大臣が責任者と体制を定め、優先対象と暗号利用状況の把握に着手する。"
+        ],
+        "implications": [
+          "安全保障などの観点で特に重要なシステムには更なる前倒しが検討される。"
+        ],
+        "caveats": [
+          "2031年の指示は優先度の高い情報システムについて移行を進めるものである。"
+        ],
+        "nextChecks": [
+          "政府が2026年度中の工程表で対象の優先順位や個別日程をどう具体化するかが判断材料になる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "政府機関等のシステム担当者は、優先対象の特定と暗号利用の把握に着手し、優先度の高いシステムの移行を2031年までに進める。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "政府の優先システムに具体的な時点と準備の指示が示されたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "reason": "対象期間開始前に公表された事案で、前回版に未掲載だったため今回回収した。",
+        "discoveredAt": "2026-12-31T22:52:00Z",
+        "currentNewsValue": "政府の優先システムの移行時点と年度内の工程表策定が新たに指示された。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:52:00Z",
+        "httpStatus": 200,
+        "note": "首相官邸の会議発言とデジタル庁の発表を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-mynaportal-related-incident",
+      "title": "電子申請への不正アクセスで約30万人分の情報漏えいの可能性　デジタル庁",
+      "sourceUrl": "https://www.digital.go.jp/press/20261225_01",
+      "sourceName": "デジタル庁",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:52:00Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "セキュリティ"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "デジタル庁は、マイナポータルから利用する電子申請システムと法人設立等ワンストップサービスへの不正アクセスで、約30万人分の個人情報が漏えいした可能性があると発表した。12月19日に検知し、同日中に両サービスを停止した。",
+        "対象は主に申請を完了せず中断した際のデータ等の一部で、氏名や住所など約30万人分に加え、内数としてマイナンバー約0.9万人分、申請書に記載した口座番号約1.1万人分が含まれる。預金額の情報は流出していないと同庁は説明している。",
+        "同庁によると、マイナポータル本体やマイナ保険証の仕組みへの不正アクセスはない。停止中の申請には窓口や郵送の方法を案内し、調査の全容把握後、2027年1月のできるだけ早い時期の復旧を目指す。"
+      ],
+      "comment": "漏えいの可能性がある約30万人は、マイナポータルの全利用者ではなく、電子申請と法人設立等ワンストップサービスに関連するデータの対象者数である。対象データには、申請を完了せずに中断した際の入力情報等が含まれる。約1.1万人分の口座番号は利用者が自治体などへの申請書に記載したもので、デジタル庁は預金額の情報は流出していないとしている。両サービスは12月19日から停止し、復旧まで窓口や郵送での手続きが案内されている。",
+      "articleDetail": {
+        "conclusion": "電子申請システムなどへの不正アクセスで約30万人分の個人情報が漏えいした可能性がある。",
+        "facts": [
+          "マイナンバー約0.9万人分と申請書記載の口座番号約1.1万人分が内数に含まれる。",
+          "デジタル庁は12月19日に不正アクセスを検知し同日中にサービスを停止した。"
+        ],
+        "background": [
+          "データには申請を完了せず中断した際の入力情報等が含まれる。"
+        ],
+        "explanation": [
+          "外部から申請システムへ不正アクセスがあり、保存された申請データの一部が漏えいした可能性がある。"
+        ],
+        "implications": [
+          "停止期間中の申請には窓口や郵送での手続きが案内されている。"
+        ],
+        "caveats": [
+          "同庁はマイナポータル本体やマイナ保険証の仕組みへの不正アクセスはないと説明した。"
+        ],
+        "nextChecks": [
+          "デジタル庁が対象者を特定して順次通知し、2027年1月の早期復旧に向けた調査結果を公表するかが焦点となる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "電子申請の利用者は、対象サービスの停止中、窓口や郵送で手続きを行う必要がある。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "約30万人分の情報に漏えいの可能性があり、申請サービスが停止したためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "reason": "対象期間開始前に公表された事案で、前回版に未掲載だったため今回回収した。",
+        "discoveredAt": "2026-12-31T22:52:00Z",
+        "currentNewsValue": "申請データ約30万人分の漏えい可能性とサービス停止の範囲が明らかになった。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:52:00Z",
+        "httpStatus": 200,
+        "note": "デジタル庁の発表とFAQを確認"
+      }
+    },
+    {
+      "id": "2027-01-01-vcfa-terraform-1-3",
+      "title": "VCF AutomationのTerraform Provider 1.3.0、Projectとネットワークの管理対象を拡大",
+      "sourceUrl": "https://github.com/vmware/terraform-provider-vcfa/releases/tag/v1.3.0",
+      "sourceName": "GitHub",
+      "publishedAt": "2026-12-31T03:20:05+09:00",
+      "collectedAt": "2026-12-31T22:54:20Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "VCF・VMware・競合",
+        "テクノロジー"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "VMwareのVCF Automation Terraform Provider 1.3.0は、Projectとアクセス権を持つユーザー・グループの管理を追加した。VPCやTransit Gatewayなどのネットワーク構成もTerraformのリソースとして扱えるようになった。",
+        "追加対象にはIP Block、VPC Connectivity Profile、Supervisor Namespace Classが含まれる。外部IDプロバイダーのユーザーやグループを組織へ取り込むリソースと、対応するデータソースも追加された。",
+        "Projectのmembersを設定すると、定義外で追加された割り当てはapply時に解除され、外部で削除された割り当ては復元される。membersを省略した場合はメンバーを管理しない。空リストを指定した場合は全割り当てを解除する。"
+      ],
+      "comment": "今回の追加は、Projectのオブジェクトだけでなく、その利用者とグループのロール割り当ても管理対象に含む。公式仕様ではmembersの指定が正本となり、画面などTerraform以外から追加した割り当ては次のapplyで解除される。一方でmembersを指定しなければ割り当ては管理されない。リリースには、地域ストレージポリシーの容量を表す旧_mb属性を非推奨とし、実際の単位であるMiBを示す_mib属性に置き換える変更も含まれる。",
+      "articleDetail": {
+        "conclusion": "Provider 1.3.0はProjectのメンバーとネットワーク構成をTerraformの管理対象に加えた。",
+        "facts": [
+          "外部IDプロバイダーからユーザーとグループを組織に取り込むリソースを追加した。",
+          "容量を示す旧_mb属性を非推奨にし、_mib属性を設けた。"
+        ],
+        "background": [
+          "Projectにはユーザーやグループごとにロールを割り当てられる。"
+        ],
+        "explanation": [
+          "membersを指定すると構成にない割り当てがapply時に解除される。"
+        ],
+        "implications": [
+          "管理者が空のmembersを指定するとProjectの全メンバーの割り当てが解除される。"
+        ],
+        "caveats": [
+          "membersを省略すればメンバーは管理されない。"
+        ],
+        "nextChecks": [
+          "VMwareによる次版の公開時に、管理対象や属性の変更を確認する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "VCF Automationの管理者は、Projectのmembersを指定してapplyする際に、既存のアクセス割り当てが定義に合わせて変わります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "Projectの権限とネットワークの管理対象が増え、メンバー指定時に既存の割り当てが変わるためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "vcfReview": {
+        "products": [
+          "VCF Automation Terraform Provider"
+        ],
+        "versions": [
+          "1.3.0"
+        ],
+        "affectedUsers": "VCF AutomationのProjectやネットワークをTerraformで構成管理する組織の管理者。",
+        "operationalImpact": "Projectのmembersを設定すると、Terraform以外から付けた割り当てはapplyで解除され、外部で解除した割り当ては復元される。",
+        "knownConstraints": [
+          "membersを省略すると割り当ては管理されず、空リストでは全割り当てを解除する。"
+        ],
+        "officialSources": [
+          "https://github.com/vmware/terraform-provider-vcfa/releases/tag/v1.3.0",
+          "https://github.com/vmware/terraform-provider-vcfa/blob/v1.3.0/docs/resources/project.md"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "Projectとそのメンバー、VPC、Transit Gatewayなどのリソースを追加した。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "VMwareが次版を公開した際、管理対象と既存属性に加えられた変更を確認する。"
+        ]
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:54:20Z",
+        "httpStatus": 200,
+        "note": "公式リリースとProject仕様を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-avi-22-1-end-of-service",
+      "title": "Avi 22.1.xがサービス終了、32.1.5への移行は複数段階に",
+      "sourceUrl": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/ReleaseAnnouncements/Avi-Load-Balancer-22-1-x-End-of-Life---End-of-Service-Announcement/38339",
+      "sourceName": "Broadcom",
+      "publishedAt": "2026-09-03T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:54:20Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "VCF・VMware・競合"
+      ],
+      "frame": "work",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Broadcomが9月に告知したAvi Load Balancer 22.1.xのサービス終了日、2026年12月31日が到来した。同社は22.1.xの導入環境に対し32.1.xへのアップグレードを推奨している。",
+        "公式の移行表では22.1.4〜22.1.7から32.1.5への直接アップグレードはサポートされない。32.1.4以降への移行元は30.2.1以上で、22.1.xからは複数段階のアップグレードが必要となる。",
+        "32.1.4以降が対応するNSX 4.xは4.2.5に限られ、4.0.0.0〜4.2.4は対象外だ。FIPSモードで32.1.5に移行する場合、管理ポータルのSSLプロファイルからTLS 1.0、1.1、1.2を除く必要がある。"
+      ],
+      "comment": "今回の期限は22.1.x系のサポート終了であり、32.1.5への直接移行を意味しない。Broadcomの表では22.1.4〜22.1.7から32.1.1〜32.1.3への移行は可能だが、32.1.4と32.1.5への直接移行は不可とされる。32.1.4以降はAPIクライアントのX-Avi-Versionにも30.2.1以上が必要で、それ未満のAPI呼び出しは失敗する。NSX連携と管理ポータルの設定も移行条件に含まれる。",
+      "articleDetail": {
+        "conclusion": "Avi 22.1.xのサービス終了日が到来し、32.1.5へは複数段階の移行が必要となる。",
+        "facts": [
+          "Broadcomは22.1.xのサポート終了日を2026年12月31日とした。",
+          "告知は移行先として32.1.xを推奨した。"
+        ],
+        "background": [
+          "32.1.4以降の最低移行元バージョンは30.2.1である。"
+        ],
+        "explanation": [
+          "FIPSモードでは管理ポータルのSSLプロファイルから旧TLSを除き、32.1.5でTLS 1.3を使う。"
+        ],
+        "implications": [
+          "NSX 4.x連携環境では32.1.4以降が対応する4.2.5が条件となる。"
+        ],
+        "caveats": [
+          "32.1.5への直接移行は22.1.4〜22.1.7からはサポートされない。"
+        ],
+        "nextChecks": [
+          "Broadcomが移行条件やサポート期間を更新した場合、公式告知と移行表を照合する。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "Avi 22.1.xの運用組織は、2026年12月31日のサービス終了後、移行元とNSXの対応条件に沿って32.1.xへの移行を進める必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "サービス終了の期限が到来し、後継版への経路や連携条件が運用に影響するためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-31T22:54:20Z",
+        "reason": "2026年9月公表の告知だが、サービス終了日が今週到来したため掲載する。",
+        "currentNewsValue": "2026年12月31日に22.1.xのサービス終了日を迎えた。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:54:20Z",
+        "httpStatus": 200,
+        "note": "Broadcomの告知と移行チェックリストを確認"
+      },
+      "vcfReview": {
+        "products": [
+          "Avi Load Balancer",
+          "VMware NSX"
+        ],
+        "versions": [
+          "22.1.x",
+          "32.1.5",
+          "4.2.5"
+        ],
+        "affectedUsers": "Avi Load Balancer 22.1.xを稼働させ、サポート終了後の移行を要する組織の運用者。",
+        "operationalImpact": "32.1.5への移行では中間バージョンを経由し、NSX連携やFIPSモードの管理ポータルのTLS設定も対応条件に合わせる必要がある。",
+        "knownConstraints": [
+          "22.1.4〜22.1.7から32.1.5への直接アップグレードはサポートされない。",
+          "32.1.4以降が対応するNSX 4.xは4.2.5に限られる。"
+        ],
+        "officialSources": [
+          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/ReleaseAnnouncements/Avi-Load-Balancer-22-1-x-End-of-Life---End-of-Service-Announcement/38339",
+          "https://techdocs.broadcom.com/us/en/vmware-security-load-balancing/avi-load-balancer/avi-load-balancer/32-1/vmware-avi-load-balancer-release-notes/checklist-for-upgrade-to-32-1-x.html"
+        ],
+        "fieldSources": [],
+        "evidenceClassification": {
+          "officialFacts": [
+            "22.1.xのサービス終了日は2026年12月31日で、32.1.xへの移行を推奨する。"
+          ],
+          "fieldReports": [],
+          "inference": []
+        },
+        "nextChecks": [
+          "Broadcomが移行表や製品ライフサイクル告知を更新した際に対象バージョンと期限を確認する。"
+        ]
+      }
+    },
+    {
+      "id": "2027-01-01-tamori-music-station",
+      "title": "タモリがMステ司会を卒業　2027年から草薙・谷両アナが担当",
+      "sourceUrl": "https://www.oricon.co.jp/news/2502637/full/",
+      "sourceName": "ORICON NEWS",
+      "publishedAt": "2026-12-25T22:52:00+09:00",
+      "collectedAt": "2026-12-31T22:54:20Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "エンタメ",
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "タモリは2026年12月25日放送のテレビ朝日系音楽番組「ミュージックステーション SUPER LIVE 2026」を最後に、番組の司会を卒業した。生放送中に本人が最後の出演となることを伝えた。",
+        "番組は1986年10月24日に始まり、初代司会は関口宏だった。タモリは1987年4月3日に2代目として就任し、司会を務めて40年目の節目を迎えていた。特番では歴代サブ司会者が集まり、下平さやかアナウンサーが卒業を伝えた。",
+        "番組終盤には、2027年から草薙和輝アナウンサーが谷胡桃アナウンサーと司会を務めると発表された。谷アナウンサーは2026年10月からサブMCを担当している。タモリは視聴者とスタッフに長年の支えへの感謝を述べた。"
+      ],
+      "comment": "番組の40周年と、タモリが司会に就いてからの期間は開始時点が異なる。番組開始は1986年10月で、タモリが初代の関口宏から引き継いだのは翌1987年4月だった。卒業を伝えた12月25日の特番には歴代サブMCが集まり、その放送の終盤に後任も紹介された。2027年の司会は、新たに加わる草薙和輝アナウンサーと、2026年10月にサブMCとなった谷胡桃アナウンサーの2人が務める。",
+      "articleDetail": {
+        "conclusion": "タモリは12月25日の放送でMステ司会を卒業し、2027年から草薙・谷両アナウンサーが担当する。",
+        "facts": [
+          "2026年の特番では歴代サブMCが集まった。",
+          "谷胡桃アナウンサーは同年10月からサブMCを務めていた。"
+        ],
+        "background": [
+          "番組は1986年に始まり、初代司会は関口宏だった。"
+        ],
+        "explanation": [
+          "タモリは1987年4月に2代目司会へ就き、2026年末の放送で卒業を伝えた。"
+        ],
+        "implications": [
+          "2027年の放送では草薙和輝、谷胡桃の両アナウンサーが司会を務める。"
+        ],
+        "caveats": [
+          "番組開始からの40周年とタモリの就任日は一致しない。"
+        ],
+        "nextChecks": [
+          "テレビ朝日が新司会体制の放送内容を発表した際、番組構成の詳細が明らかになる。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "ミュージックステーションの視聴者は、タモリが12月25日で卒業した後、2027年から草薙・谷両アナウンサーによる司会に接します。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "長年司会を務めたタモリの卒業と後任が同じ特番で発表されたためです。"
+      },
+      "informationType": "報道",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:54:20Z",
+        "httpStatus": 200,
+        "note": "配信元のORICON NEWS記事で放送中の発表と時刻を確認"
+      }
+    },
+    {
+      "id": "2027-01-01-llm-jp-live-v1",
+      "title": "NII、日本語の同時双方向音声対話モデルを公開　80ミリ秒単位で入出力",
+      "sourceUrl": "https://www.nii.ac.jp/news/release/2026/1225-2.html",
+      "sourceName": "国立情報学研究所",
+      "publishedAt": "2026-12-25T00:00:00+09:00",
+      "collectedAt": "2026-12-31T22:54:20Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "テクノロジー"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "国立情報学研究所のLLM-jpは、日本語の同時双方向音声対話モデルLLM-jp-Live-v1を公開した。話し手の音声を聞きながら応答し、相づちや割り込み、沈黙後の会話再開に対応する試作モデルである。",
+        "基盤は約80億パラメータのLLM-jp-4 8B Instructで、音声入力とテキスト・音声出力を80ミリ秒ごとに処理する。公開される学習済み部分は約9.6億パラメータで、基盤モデルなどの重みは初回実行時に別途取得する。",
+        "重みはHugging Faceで公開され、Apache 2.0の下で商用利用も可能だ。NIIによる人手の総合評価では、1220億パラメータのHaru-122Bとの有意差は認められなかった。モデルカードのテキスト評価平均は本モデル0.442、基盤モデル0.519だった。"
+      ],
+      "comment": "入力音声は逐次処理用に拡張したWhisper large-v3で表現に変換され、言語モデルの出力から音声生成器とMimiが音声を作る。学習では基盤の重みを固定し、追加パラメータと音声入出力部分を調整した。NIIは約5万時間の合成音声対話データなどを用い、対話品質の人手評価を実施した。モデルカードは、音声による質問ではテキスト入力より正答率が下がり、固有名詞や数字の聞き取りが特に苦手だと説明している。",
+      "articleDetail": {
+        "conclusion": "LLM-jp-Live-v1は日本語の同時双方向音声対話を行う試作モデルとして公開された。",
+        "facts": [
+          "公開済みの学習部分は約9.6億パラメータである。",
+          "Apache 2.0でHugging Faceから入手できる。"
+        ],
+        "background": [
+          "基盤には約80億パラメータのLLM-jp-4 8B Instructを使う。"
+        ],
+        "explanation": [
+          "80ミリ秒ごとに音声を受け取り、応答のテキストと音声を並行して生成する。"
+        ],
+        "implications": [
+          "研究者や開発者は公開重みと推論コードを利用でき、商用利用も可能である。"
+        ],
+        "caveats": [
+          "雑音や複数人の声がある環境の性能は十分に確かめられていない。"
+        ],
+        "nextChecks": [
+          "NIIが雑音や複数話者を含む環境の評価を公開すれば利用条件の理解が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "日本語音声対話の研究者や開発者は、公開された試作モデルの重みと推論コードをApache 2.0の条件で利用できます。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "80ミリ秒単位の同時入出力に対応する日本語モデルが商用利用可能な条件で公開されたためです。"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "lateInclusion": {
+        "discoveredAt": "2026-12-31T22:54:20Z",
+        "reason": "対象期間開始前の12月25日付の発表で、前回版に未掲載だったため今回掲載する。",
+        "currentNewsValue": "日本語の同時双方向音声対話モデルが商用利用可能な条件で重みを含め公開された。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:54:20Z",
+        "httpStatus": 200,
+        "note": "NII発表と公開モデルカードを確認"
+      }
+    },
+    {
+      "id": "2027-01-01-biological-clock-sampling",
+      "title": "血液の老化時計、採血時刻で推定年齢が変動　免疫細胞の構成が関連",
+      "sourceUrl": "https://gigazine.net/news/20261228-biological-age-change/",
+      "sourceName": "GIGAZINE",
+      "publishedAt": "2026-12-28T16:30:00+09:00",
+      "collectedAt": "2026-12-31T22:54:20Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "科学・医療"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "血液から生物学的年齢を推定する老化時計の値が、採血時刻によって一日の中で変わるという研究をGIGAZINEが12月28日に紹介した。研究は12月10日提出のプレプリントで、推定値の変動と体そのものの急速な老化は別である。",
+        "研究者は既存の時系列研究から得た2000件超のDNAメチル化・RNA試料に34種類の時計を適用した。31種類のメチル化時計のうち15種類に24時間周期が見られ、血液中の細胞構成を補正すると有意な周期は残らなかった。",
+        "15人の男性を含む一つの集団では、Hannum時計の平均推定値は午前3時より正午の方が1.56歳高かった。別の21人の睡眠時刻をずらした実験では、RNAに基づく3時計のピークが2.3〜4.2時間遅れた。"
+      ],
+      "comment": "老化時計は血液中の分子の特徴から年齢に関連する値を計算する。研究では、昼間に増える好中球など白血球の割合の変化が、メチル化時計の日内変動と結びついた。一方、RNA時計は午後に高く夜間に低い別の周期を示した。睡眠時刻を体内時計とずらした実験では24時間の平均推定年齢は有意に変わらなかったが、日内のピーク時刻は遅れた。同じ時計時刻の採血でも体内位相が異なると見かけの値が変わり得る。",
+      "articleDetail": {
+        "conclusion": "血液の老化時計による推定年齢は採血時刻に伴って変動し、免疫細胞の構成が関連した。",
+        "facts": [
+          "2000件超の時系列血液試料に34種類の時計を適用した。",
+          "メチル化時計31種類中15種類に24時間周期が見られた。"
+        ],
+        "background": [
+          "プレプリントは2026年12月10日に提出され、12月28日の紹介記事で取り上げられた。"
+        ],
+        "explanation": [
+          "血中の免疫細胞の割合が変化すると、それぞれの細胞の分子特徴が推定値に反映される。"
+        ],
+        "implications": [
+          "介入前後の血液を比較する研究では採血時刻と体内時計の位相が推定値に関わる。"
+        ],
+        "caveats": [
+          "観測された変動は推定年齢であり、実際の老化が数時間で同じ幅だけ進む証拠ではない。"
+        ],
+        "nextChecks": [
+          "研究者による査読後の発表や別集団での再現結果が出れば、適用範囲の判断が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "血液の老化時計を使う研究者は、採血時刻や睡眠によって体内位相が異なる場合、介入前後の推定値の比較にその影響を考慮する必要があります。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "複数の時計で日内変動が観測され、介入研究の比較条件に関わるためです。"
+      },
+      "informationType": "研究",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T22:54:20Z",
+        "httpStatus": 200,
+        "note": "紹介記事の時刻と研究プレプリントを確認"
+      }
+    },
+    {
+      "id": "2027-01-01-luup-accident-support",
+      "title": "LUUP、事故被害者の相談窓口を新設　相手不明でも利用者の特定へ",
+      "sourceUrl": "https://luup.sc/news/2026-12-29/",
+      "sourceName": "Luup",
+      "publishedAt": "2026-12-29T00:00:00+09:00",
+      "collectedAt": "2026-12-31T23:01:01Z",
+      "editionDate": "2027-01-01",
+      "categories": [
+        "生活・文化"
+      ],
+      "frame": "general",
+      "channels": [
+        "other"
+      ],
+      "top5Rank": null,
+      "summary": [
+        "Luupは12月29日、LUUPの車両による事故の被害者が直接相談できる窓口を設け、事故後の対応を改めたと発表した。同社は従来の対応が十分でなく、被害者に不安と負担をかけたとして謝罪した。",
+        "被害者からフォームで連絡を受けると、担当者が状況を確認して今後の進め方を案内する。事故相手が分からなくても相談でき、利用者が現場を離れた場合や連絡が取れない場合には、同社が利用者の特定と事実確認を進め、警察の捜査にも協力する。",
+        "LUUPの車両には賠償責任保険が付帯し、利用者から事故報告がない場合も同社が保険会社と連携する。補償手続きや利用者への対応は警察への届出や交通事故証明書などをもとに進めるとしており、けがの有無にかかわらず警察への届出を求めている。"
+      ],
+      "comment": "今回の変更は、LUUPの車両に関わる事故で、被害者が利用者本人と連絡を取れない場合にも事業者へ直接状況を伝えられるようにしたものだ。Luupは相談内容をもとに利用者の特定と事実確認を進め、警察への連絡と捜査協力も行う。車両に付帯する賠償責任保険については、利用者から事故の報告がなくても保険会社と連携すると説明している。事故対応の窓口と補償の進め方を明示したことは、被害者側の不安を減らす具体策として評価できる。同社は当日に届け出られなかった場合には、後日、現場を管轄する警察署に相談するよう案内している。",
+      "articleDetail": {
+        "conclusion": "Luupは事故の被害者が直接相談できる窓口を設け、相手が不明でも確認を進める。",
+        "facts": [
+          "同社は2026年12月29日、従来の被害者対応が十分でなかったと謝罪し、対応の見直しを発表した。",
+          "相談を受けた担当者が状況を確認し、その後の進め方を順次案内する。"
+        ],
+        "background": [
+          "LUUPの車両には賠償責任保険が付帯している。"
+        ],
+        "explanation": [
+          "利用者が現場を立ち去るか連絡不能の場合、同社が相談内容をもとに特定と事実確認を進め、警察に連絡して捜査に協力する。",
+          "利用者から事故報告がない場合も、同社が保険会社と連携して対応する。"
+        ],
+        "implications": [
+          "事故相手が分からない被害者もフォームを通じて同社に相談できる。"
+        ],
+        "caveats": [
+          "補償手続きや利用者への対応は、警察への届出や交通事故証明書などをもとに進める。"
+        ],
+        "nextChecks": [
+          "Luupが今後、利用者の特定や補償手続きに要する期間を公表すれば、被害者への案内の具体性が更新される。"
+        ]
+      },
+      "attentionAnalysis": {
+        "whyNotable": "LUUP車両の事故被害者は、事故相手が分からない場合でも新設窓口に直接相談できる。",
+        "currentReaction": null,
+        "assessment": "妥当",
+        "assessmentComment": "利用者が離脱した場合や連絡不能の場合にも、事業者が特定と警察・保険会社との連携を進めると公表したためです。"
+      },
+      "urlCheck": {
+        "status": "ok",
+        "checkedAt": "2026-12-31T23:01:01Z",
+        "httpStatus": 200,
+        "note": "Luup公式発表の本文を確認"
+      },
+      "informationType": "公式発表",
+      "editorialReview": {
+        "titleIsOriginal": true,
+        "quotation": {
+          "used": false
+        },
+        "mediaAssets": []
+      }
+    }
+  ]
+}
