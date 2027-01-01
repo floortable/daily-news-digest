@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { isSourceTitleOnlyFact } from './writing-validation';
 
 const anchorSchema = z.object({
-  sourceUrl: z.string().url(),
+  sourceUrl: z.url(),
   facts: z.array(z.string()),
   mechanism: z.string(),
   impact: z.string(),

@@ -8,14 +8,14 @@ import { monitoringRegistrySchema, validateMonitoringCoverage } from './monitori
 import { collectTitleBodyErrors } from './title-body-guard';
 import { collectAnchorContentErrors, collectCrossArticleAnchorErrors } from '../src/lib/anchor-validation';
 
-const finalLedgerSchema = z.object({
+const finalLedgerSchema = z.looseObject({
   version: z.number().int().positive(),
   date: z.iso.date(),
-  candidates: z.array(z.object({
+  candidates: z.array(z.looseObject({
     decision: z.enum(['included', 'deferred', 'not-relevant']),
     articleId: z.string().regex(/^\d{4}-\d{2}-\d{2}-[a-z0-9-]+$/).nullish(),
-  }).passthrough()),
-}).passthrough();
+  })),
+});
 
 const metaSchema = z.object({
   generatedAt: z.iso.datetime({ offset: true }),
@@ -43,9 +43,9 @@ function jstTimestamp(now: Date): string {
 }
 
 function rejectFutureMonitoringEntries(monitoringReview: unknown, now: Date): void {
-  const review = z.object({ entries: z.array(z.object({
+  const review = z.looseObject({ entries: z.array(z.looseObject({
     sourceId: z.string(), checkedAt: z.iso.datetime({ offset: true }),
-  }).passthrough()) }).passthrough().parse(monitoringReview);
+  })) }).parse(monitoringReview);
   for (const entry of review.entries) {
     if (new Date(entry.checkedAt).getTime() > now.getTime()) {
       throw new Error(`監視元 ${entry.sourceId} の checkedAt が assemble 実行時刻より未来です`);

@@ -10,9 +10,9 @@ import { collectSingleArticleGateErrors } from './title-body-guard';
 export type Missing = { kind: string; detail: string };
 export type CompleteResult = { date: string; complete: boolean; missing: Missing[] };
 
-const ledgerSchema = z.object({
-  candidates: z.array(z.object({ decision: z.string(), articleId: z.string().nullish() }).passthrough()),
-}).passthrough();
+const ledgerSchema = z.looseObject({
+  candidates: z.array(z.looseObject({ decision: z.string(), articleId: z.string().nullish() })),
+});
 
 async function exists(path: string): Promise<boolean> {
   try { await access(path); return true; } catch { return false; }

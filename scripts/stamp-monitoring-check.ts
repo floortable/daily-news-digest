@@ -12,9 +12,9 @@ function jstTimestamp(now: Date): string {
   return `${parts.year}-${parts.month}-${parts.day}T${parts.hour}:${parts.minute}:${parts.second}+09:00`;
 }
 
-const monitoringSchema = z.object({
-  monitoringReview: z.object({ entries: z.array(z.object({ sourceId: z.string(), checkedAt: z.string() }).passthrough()) }).passthrough(),
-}).passthrough();
+const monitoringSchema = z.looseObject({
+  monitoringReview: z.looseObject({ entries: z.array(z.looseObject({ sourceId: z.string(), checkedAt: z.string() })) }),
+});
 
 export async function stampMonitoringCheck(metaPath: string, sourceIds: string[], all: boolean, now = new Date()): Promise<string[]> {
   const raw = JSON.parse(await readFile(metaPath, 'utf8'));
